@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" font-family="Pretendard, sans-serif">
+<defs><marker id="a" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs>
+<rect width="800" height="380" fill="#ffffff"/>
+<text x="400" y="30" text-anchor="middle" font-size="20" fill="#1b3a6b" font-weight="bold">캐시 쇄도: 동시 만료와 만료 지터</text>
+<text x="240" y="65" text-anchor="middle" font-size="15" fill="#1b3a6b" font-weight="bold">지터 없음: 자정에 모두 만료</text>
+<line x1="70" y1="300" x2="410" y2="300" stroke="#5b6b7b" stroke-width="1.5"/>
+<line x1="70" y1="80" x2="70" y2="300" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="72.0" y="90.0" width="30.0" height="210.0" fill="#d9611c"/>
+<rect x="106.0" y="295.8" width="30.0" height="4.2" fill="#d9611c"/>
+<rect x="140.0" y="295.8" width="30.0" height="4.2" fill="#d9611c"/>
+<rect x="174.0" y="295.8" width="30.0" height="4.2" fill="#d9611c"/>
+<rect x="208.0" y="295.8" width="30.0" height="4.2" fill="#d9611c"/>
+<rect x="242.0" y="295.8" width="30.0" height="4.2" fill="#d9611c"/>
+<rect x="276.0" y="295.8" width="30.0" height="4.2" fill="#d9611c"/>
+<rect x="310.0" y="295.8" width="30.0" height="4.2" fill="#d9611c"/>
+<rect x="344.0" y="295.8" width="30.0" height="4.2" fill="#d9611c"/>
+<rect x="378.0" y="295.8" width="30.0" height="4.2" fill="#d9611c"/>
+<text x="240" y="325" text-anchor="middle" font-size="13" fill="#5b6b7b">시각(초) 00:00:00부터</text>
+<text x="62" y="90" text-anchor="end" font-size="12" fill="#5b6b7b">DB</text>
+<text x="62" y="106" text-anchor="end" font-size="12" fill="#5b6b7b">읽기</text>
+<text x="600" y="65" text-anchor="middle" font-size="15" fill="#1b3a6b" font-weight="bold">지터 0–10초: 부하가 퍼진다</text>
+<line x1="430" y1="300" x2="770" y2="300" stroke="#5b6b7b" stroke-width="1.5"/>
+<line x1="430" y1="80" x2="430" y2="300" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="432.0" y="276.9" width="30.0" height="23.1" fill="#14a38b"/>
+<rect x="466.0" y="281.1" width="30.0" height="18.9" fill="#14a38b"/>
+<rect x="500.0" y="279.0" width="30.0" height="21.0" fill="#14a38b"/>
+<rect x="534.0" y="274.8" width="30.0" height="25.2" fill="#14a38b"/>
+<rect x="568.0" y="279.0" width="30.0" height="21.0" fill="#14a38b"/>
+<rect x="602.0" y="281.1" width="30.0" height="18.9" fill="#14a38b"/>
+<rect x="636.0" y="276.9" width="30.0" height="23.1" fill="#14a38b"/>
+<rect x="670.0" y="283.2" width="30.0" height="16.8" fill="#14a38b"/>
+<rect x="704.0" y="279.0" width="30.0" height="21.0" fill="#14a38b"/>
+<rect x="738.0" y="279.0" width="30.0" height="21.0" fill="#14a38b"/>
+<text x="600" y="325" text-anchor="middle" font-size="13" fill="#5b6b7b">시각(초) 00:00:00부터</text>
+<text x="422" y="90" text-anchor="end" font-size="12" fill="#5b6b7b">DB</text>
+<text x="422" y="106" text-anchor="end" font-size="12" fill="#5b6b7b">읽기</text>
+<line x1="70" y1="100" x2="410" y2="100" stroke="#6c3483" stroke-dasharray="6 4" stroke-width="1.5"/>
+<text x="370" y="94" text-anchor="end" font-size="12" fill="#6c3483">DB 한계</text>
+<line x1="430" y1="100" x2="770" y2="100" stroke="#6c3483" stroke-dasharray="6 4" stroke-width="1.5"/>
+<text x="400" y="360" text-anchor="middle" font-size="14" fill="#5b6b7b">같은 키 1,000개가 만료될 때 초당 원본 읽기(개념도). 지터의 대가는 최대 10초 더 오래된 값이다.</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker></defs>
+<rect width="900" height="400" fill="white"/>
+<text x="450" y="28" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">새 지문 f=7A 의 두 후보 버킷 i₁, i₂ 가 모두 꽉 찼다 → 무작위 슬롯을 쫓아낸다</text>
+<text x="140" y="60" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">버킷 i₁ = h(x)</text>
+<rect x="40" y="70" width="50" height="40" fill="#c8ece5" stroke="#1b3a6b" stroke-width="1.2" rx="0"/>
+<text x="65" y="96" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">3C</text>
+<rect x="90" y="70" width="50" height="40" fill="#fbe0cf" stroke="#1b3a6b" stroke-width="1.2" rx="0"/>
+<text x="115" y="96" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">91</text>
+<rect x="140" y="70" width="50" height="40" fill="#c8ece5" stroke="#1b3a6b" stroke-width="1.2" rx="0"/>
+<text x="165" y="96" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">0E</text>
+<rect x="190" y="70" width="50" height="40" fill="#c8ece5" stroke="#1b3a6b" stroke-width="1.2" rx="0"/>
+<text x="215" y="96" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">B2</text>
+<text x="660" y="60" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">버킷 i₂ = i₁ ⊕ h(7A)</text>
+<rect x="560" y="70" width="50" height="40" fill="#c8ece5" stroke="#1b3a6b" stroke-width="1.2" rx="0"/>
+<text x="585" y="96" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">44</text>
+<rect x="610" y="70" width="50" height="40" fill="#c8ece5" stroke="#1b3a6b" stroke-width="1.2" rx="0"/>
+<text x="635" y="96" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">D0</text>
+<rect x="660" y="70" width="50" height="40" fill="#c8ece5" stroke="#1b3a6b" stroke-width="1.2" rx="0"/>
+<text x="685" y="96" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">5F</text>
+<rect x="710" y="70" width="50" height="40" fill="#c8ece5" stroke="#1b3a6b" stroke-width="1.2" rx="0"/>
+<text x="735" y="96" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">29</text>
+<line x1="160" y1="115" x2="250" y2="190" stroke="#d9611c" stroke-width="1.4" marker-end="url(#ao)"/>
+<text x="130" y="165" font-size="13" fill="#d9611c" text-anchor="end" font-weight="normal">7A 가 91 을 밀어냄</text>
+<text x="380" y="190" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">91 의 다른 버킷 = i₁ ⊕ h(91)</text>
+<rect x="280" y="200" width="50" height="40" fill="#c8ece5" stroke="#1b3a6b" stroke-width="1.2" rx="0"/>
+<text x="305" y="226" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">E3</text>
+<rect x="330" y="200" width="50" height="40" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.2" rx="0"/>
+<text x="355" y="226" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal"></text>
+<rect x="380" y="200" width="50" height="40" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.2" rx="0"/>
+<text x="405" y="226" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal"></text>
+<rect x="430" y="200" width="50" height="40" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.2" rx="0"/>
+<text x="455" y="226" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal"></text>
+<text x="450" y="290" font-size="13" fill="#14a38b" text-anchor="middle" font-weight="normal">지문만 알아도 다른 버킷 위치를 계산할 수 있다(부분 키 쿠쿠 해싱)</text>
+<text x="140" y="330" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">결과 i₁</text>
+<rect x="40" y="340" width="50" height="40" fill="#c8ece5" stroke="#1b3a6b" stroke-width="1.2" rx="0"/>
+<text x="65" y="366" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">3C</text>
+<rect x="90" y="340" width="50" height="40" fill="#fbe0cf" stroke="#1b3a6b" stroke-width="1.2" rx="0"/>
+<text x="115" y="366" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">7A</text>
+<rect x="140" y="340" width="50" height="40" fill="#c8ece5" stroke="#1b3a6b" stroke-width="1.2" rx="0"/>
+<text x="165" y="366" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">0E</text>
+<rect x="190" y="340" width="50" height="40" fill="#c8ece5" stroke="#1b3a6b" stroke-width="1.2" rx="0"/>
+<text x="215" y="366" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">B2</text>
+<text x="660" y="330" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">결과: 91 의 다른 버킷</text>
+<rect x="560" y="340" width="50" height="40" fill="#c8ece5" stroke="#1b3a6b" stroke-width="1.2" rx="0"/>
+<text x="585" y="366" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">E3</text>
+<rect x="610" y="340" width="50" height="40" fill="#fbe0cf" stroke="#1b3a6b" stroke-width="1.2" rx="0"/>
+<text x="635" y="366" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">91</text>
+<rect x="660" y="340" width="50" height="40" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.2" rx="0"/>
+<text x="685" y="366" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal"></text>
+<rect x="710" y="340" width="50" height="40" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.2" rx="0"/>
+<text x="735" y="366" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal"></text>
+</svg>

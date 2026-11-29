@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" font-family="Pretendard, sans-serif">
+<defs><marker id="a" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#5b6b7b"/></marker></defs>
+<rect width="800" height="440" fill="#ffffff"/>
+<text x="400" y="30" text-anchor="middle" font-size="20" fill="#1b3a6b" font-weight="bold">일관 해싱 링, 가상 노드, 선호 목록(N = 3)</text>
+<circle cx="260" cy="240" r="160" fill="none" stroke="#5b6b7b" stroke-width="3"/>
+<path d="M 318 91 A 160 160 0 0 1 418 215" fill="none" stroke="#b7950b" stroke-width="5" marker-end="url(#a)"/>
+<path d="M 420 262 A 160 160 0 0 1 385 340" fill="none" stroke="#b7950b" stroke-width="3" stroke-dasharray="5 4"/>
+<g font-size="14" font-weight="bold" fill="#ffffff">
+<circle cx="260" cy="80" r="16" fill="#1b3a6b"/><text x="260" y="85" text-anchor="middle">A</text>
+<circle cx="373" cy="127" r="16" fill="#14a38b"/><text x="373" y="132" text-anchor="middle">B</text>
+<circle cx="420" cy="240" r="16" fill="#d9611c"/><text x="420" y="245" text-anchor="middle">C</text>
+<circle cx="373" cy="353" r="16" fill="#1b3a6b"/><text x="373" y="358" text-anchor="middle">A</text>
+<circle cx="260" cy="400" r="16" fill="#6c3483"/><text x="260" y="405" text-anchor="middle">D</text>
+<circle cx="147" cy="353" r="16" fill="#14a38b"/><text x="147" y="358" text-anchor="middle">B</text>
+<circle cx="100" cy="240" r="16" fill="#6c3483"/><text x="100" y="245" text-anchor="middle">D</text>
+<circle cx="147" cy="127" r="16" fill="#d9611c"/><text x="147" y="132" text-anchor="middle">C</text>
+</g>
+<circle cx="318" cy="91" r="7" fill="#b7950b"/>
+<text x="310" y="70" font-size="14" fill="#b7950b" font-weight="bold">키 K</text>
+<g font-size="15">
+<rect x="480" y="80" width="290" height="300" rx="8" fill="#eef2f9"/>
+<text x="500" y="110" fill="#1b3a6b" font-weight="bold">시계 방향으로 걷는다</text>
+<text x="500" y="145" fill="#14a38b">1. B(코디네이터)</text>
+<text x="500" y="175" fill="#d9611c">2. C</text>
+<text x="500" y="205" fill="#5b6b7b">3. A (물리 노드가 다르므로 채택)</text>
+<text x="500" y="250" fill="#1b3a6b" font-weight="bold">가상 노드의 효과</text>
+<text x="500" y="280" fill="#5b6b7b">노드 하나가 링에 여러 번 나타나</text>
+<text x="500" y="305" fill="#5b6b7b">부하가 고르게 퍼지고, 노드를</text>
+<text x="500" y="330" fill="#5b6b7b">더하거나 빼도 약 1/N의 키만</text>
+<text x="500" y="355" fill="#5b6b7b">옮겨 간다.</text>
+</g>
+</svg>

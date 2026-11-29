@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 330" font-family="Pretendard, sans-serif"><defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker><marker id="at" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14a38b"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b3a6b"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e86c1"/></marker></defs><rect width="880" height="330" fill="#ffffff"/><text x="440" y="28" font-size="16" fill="#1b3a6b" text-anchor="middle" font-weight="bold">A, é, 한, 이모지(U+1F600)의 바이트: UTF-8은 1–4바이트, UTF-16은 2 또는 4바이트</text>
+<text x="20" y="80" font-size="13" fill="#5b6b7b" text-anchor="start">문자</text>
+<text x="20" y="140" font-size="13" fill="#5b6b7b" text-anchor="start">UTF-8</text>
+<text x="20" y="220" font-size="13" fill="#5b6b7b" text-anchor="start">UTF-16</text>
+<rect x="100" y="58" width="40" height="36" rx="3" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="120.0" y="81.04" font-size="14" fill="#fff" text-anchor="middle">A</text>
+<text x="120.0" y="108" font-size="11" fill="#5b6b7b" text-anchor="middle">U+0041</text>
+<rect x="100" y="120" width="40" height="32" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="120.0" y="140.68" font-size="13" fill="#1b3a6b" text-anchor="middle">41</text>
+<rect x="100" y="200" width="84" height="32" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="142.0" y="220.68" font-size="13" fill="#1b3a6b" text-anchor="middle">0041</text>
+<rect x="202" y="58" width="84" height="36" rx="3" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="244.0" y="81.04" font-size="14" fill="#fff" text-anchor="middle">é</text>
+<text x="244.0" y="108" font-size="11" fill="#5b6b7b" text-anchor="middle">U+00E9</text>
+<rect x="202" y="120" width="40" height="32" rx="3" fill="#eef2f9" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="222.0" y="140.68" font-size="13" fill="#1b3a6b" text-anchor="middle">C3</text>
+<rect x="246" y="120" width="40" height="32" rx="3" fill="#eef2f9" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="266.0" y="140.68" font-size="13" fill="#1b3a6b" text-anchor="middle">A9</text>
+<rect x="202" y="200" width="84" height="32" rx="3" fill="#eef2f9" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="244.0" y="220.68" font-size="13" fill="#1b3a6b" text-anchor="middle">00E9</text>
+<rect x="304" y="58" width="128" height="36" rx="3" fill="#14a38b" stroke="#14a38b" stroke-width="1.5"/>
+<text x="368.0" y="81.04" font-size="14" fill="#fff" text-anchor="middle">한</text>
+<text x="368.0" y="108" font-size="11" fill="#5b6b7b" text-anchor="middle">U+D55C</text>
+<rect x="304" y="120" width="40" height="32" rx="3" fill="#eef2f9" stroke="#14a38b" stroke-width="1.5"/>
+<text x="324.0" y="140.68" font-size="13" fill="#1b3a6b" text-anchor="middle">ED</text>
+<rect x="348" y="120" width="40" height="32" rx="3" fill="#eef2f9" stroke="#14a38b" stroke-width="1.5"/>
+<text x="368.0" y="140.68" font-size="13" fill="#1b3a6b" text-anchor="middle">95</text>
+<rect x="392" y="120" width="40" height="32" rx="3" fill="#eef2f9" stroke="#14a38b" stroke-width="1.5"/>
+<text x="412.0" y="140.68" font-size="13" fill="#1b3a6b" text-anchor="middle">9C</text>
+<rect x="304" y="200" width="84" height="32" rx="3" fill="#eef2f9" stroke="#14a38b" stroke-width="1.5"/>
+<text x="346.0" y="220.68" font-size="13" fill="#1b3a6b" text-anchor="middle">D55C</text>
+<rect x="450" y="58" width="172" height="36" rx="3" fill="#6c3483" stroke="#6c3483" stroke-width="1.5"/>
+<text x="536.0" y="81.04" font-size="14" fill="#fff" text-anchor="middle">웃는 얼굴 이모지</text>
+<text x="536.0" y="108" font-size="11" fill="#5b6b7b" text-anchor="middle">U+1F600</text>
+<rect x="450" y="120" width="40" height="32" rx="3" fill="#eef2f9" stroke="#6c3483" stroke-width="1.5"/>
+<text x="470.0" y="140.68" font-size="13" fill="#1b3a6b" text-anchor="middle">F0</text>
+<rect x="494" y="120" width="40" height="32" rx="3" fill="#eef2f9" stroke="#6c3483" stroke-width="1.5"/>
+<text x="514.0" y="140.68" font-size="13" fill="#1b3a6b" text-anchor="middle">9F</text>
+<rect x="538" y="120" width="40" height="32" rx="3" fill="#eef2f9" stroke="#6c3483" stroke-width="1.5"/>
+<text x="558.0" y="140.68" font-size="13" fill="#1b3a6b" text-anchor="middle">98</text>
+<rect x="582" y="120" width="40" height="32" rx="3" fill="#eef2f9" stroke="#6c3483" stroke-width="1.5"/>
+<text x="602.0" y="140.68" font-size="13" fill="#1b3a6b" text-anchor="middle">80</text>
+<rect x="450" y="200" width="84" height="32" rx="3" fill="#eef2f9" stroke="#6c3483" stroke-width="1.5"/>
+<text x="492.0" y="220.68" font-size="13" fill="#1b3a6b" text-anchor="middle">D83D</text>
+<rect x="538" y="200" width="84" height="32" rx="3" fill="#eef2f9" stroke="#6c3483" stroke-width="1.5"/>
+<text x="580.0" y="220.68" font-size="13" fill="#1b3a6b" text-anchor="middle">DE00</text>
+<text x="440" y="278" font-size="13" fill="#d9611c" text-anchor="middle">UTF-8: 1+2+3+4 = 10바이트,  UTF-16: 2+2+2+4 = 10바이트,  문자(코드 포인트)는 4개</text>
+<text x="440" y="304" font-size="12" fill="#5b6b7b" text-anchor="middle">이모지는 UTF-16에서 대리 쌍(surrogate pair) D83D DE00 두 단위로 쪼개진다</text></svg>

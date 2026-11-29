@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 786" font-family="Pretendard, sans-serif">
+<defs><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs>
+<rect width="800" height="786" fill="#ffffff"/>
+<text x="400" y="28" text-anchor="middle" font-size="18" font-weight="700" fill="#1b3a6b">데이터 구조 선택 흐름도: 위에서부터 차례로 묻는다</text>
+<rect x="20" y="40" width="250" height="24" rx="12" fill="#1b3a6b"/>
+<text x="145" y="57" text-anchor="middle" font-size="13" fill="#fff" font-weight="700">시작: 접근 패턴을 적는다</text>
+<line x1="145" y1="64" x2="145" y2="78" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#b)"/>
+<rect x="20" y="80" width="250" height="46" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="145" y="108" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1b3a6b">키로 값을 찾는가?</text>
+<line x1="270" y1="103" x2="318" y2="103" stroke="#14a38b" stroke-width="2" marker-end="url(#b)"/>
+<text x="294" y="97" text-anchor="middle" font-size="11" fill="#14a38b" font-weight="700">예</text>
+<rect x="320" y="84" width="140" height="38" rx="6" fill="#fff" stroke="#b7950b" stroke-width="1.5"/>
+<text x="390" y="108" text-anchor="middle" font-size="11.5" fill="#5b6b7b">순서·범위 질의도?</text>
+<line x1="460" y1="94" x2="508" y2="90" stroke="#14a38b" stroke-width="1.5" marker-end="url(#b)"/>
+<line x1="460" y1="112" x2="508" y2="116" stroke="#d9611c" stroke-width="1.5" marker-end="url(#b)"/>
+<text x="484" y="86" font-size="10" fill="#14a38b">예</text>
+<text x="478" y="126" font-size="10" fill="#d9611c">아니오</text>
+<rect x="510" y="78" width="270" height="22" rx="4" fill="#14a38b"/>
+<text x="645" y="93" text-anchor="middle" font-size="12" fill="#fff" font-weight="700">BTreeMap (21장)</text>
+<rect x="510" y="106" width="270" height="22" rx="4" fill="#2e86c1"/>
+<text x="645" y="121" text-anchor="middle" font-size="12" fill="#fff" font-weight="700">HashMap / SwissTable (12–14장)</text>
+<line x1="145" y1="138" x2="145" y2="152" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#b)"/>
+<text x="153" y="148" font-size="10" fill="#d9611c">아니오</text>
+<rect x="20" y="154" width="250" height="46" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="145" y="182" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1b3a6b">가장 작은(큰) 것을 반복해 꺼내는가?</text>
+<line x1="270" y1="177" x2="318" y2="177" stroke="#14a38b" stroke-width="2" marker-end="url(#b)"/>
+<text x="294" y="171" text-anchor="middle" font-size="11" fill="#14a38b" font-weight="700">예</text>
+<rect x="320" y="158" width="140" height="38" rx="6" fill="#fff" stroke="#b7950b" stroke-width="1.5"/>
+<text x="390" y="182" text-anchor="middle" font-size="11.5" fill="#5b6b7b">키 감소가 잦은가?</text>
+<line x1="460" y1="168" x2="508" y2="164" stroke="#14a38b" stroke-width="1.5" marker-end="url(#b)"/>
+<line x1="460" y1="186" x2="508" y2="190" stroke="#d9611c" stroke-width="1.5" marker-end="url(#b)"/>
+<text x="484" y="160" font-size="10" fill="#14a38b">예</text>
+<text x="478" y="200" font-size="10" fill="#d9611c">아니오</text>
+<rect x="510" y="152" width="270" height="22" rx="4" fill="#14a38b"/>
+<text x="645" y="167" text-anchor="middle" font-size="12" fill="#fff" font-weight="700">인덱스 힙·페어링 힙 (25·26장)</text>
+<rect x="510" y="180" width="270" height="22" rx="4" fill="#2e86c1"/>
+<text x="645" y="195" text-anchor="middle" font-size="12" fill="#fff" font-weight="700">BinaryHeap (24장)</text>
+<line x1="145" y1="212" x2="145" y2="226" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#b)"/>
+<text x="153" y="222" font-size="10" fill="#d9611c">아니오</text>
+<rect x="20" y="228" width="250" height="46" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="145" y="256" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1b3a6b">양 끝에서만 넣고 빼는가?</text>
+<line x1="270" y1="251" x2="318" y2="251" stroke="#14a38b" stroke-width="2" marker-end="url(#b)"/>
+<text x="294" y="245" text-anchor="middle" font-size="11" fill="#14a38b" font-weight="700">예</text>
+<rect x="320" y="232" width="140" height="38" rx="6" fill="#fff" stroke="#b7950b" stroke-width="1.5"/>
+<text x="390" y="256" text-anchor="middle" font-size="11.5" fill="#5b6b7b">한쪽 끝만?</text>
+<line x1="460" y1="242" x2="508" y2="238" stroke="#14a38b" stroke-width="1.5" marker-end="url(#b)"/>
+<line x1="460" y1="260" x2="508" y2="264" stroke="#d9611c" stroke-width="1.5" marker-end="url(#b)"/>
+<text x="484" y="234" font-size="10" fill="#14a38b">예</text>
+<text x="478" y="274" font-size="10" fill="#d9611c">아니오</text>
+<rect x="510" y="226" width="270" height="22" rx="4" fill="#14a38b"/>
+<text x="645" y="241" text-anchor="middle" font-size="12" fill="#fff" font-weight="700">Vec를 스택으로 (7장)</text>
+<rect x="510" y="254" width="270" height="22" rx="4" fill="#2e86c1"/>
+<text x="645" y="269" text-anchor="middle" font-size="12" fill="#fff" font-weight="700">VecDeque·링 버퍼 (8장)</text>
+<line x1="145" y1="286" x2="145" y2="300" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#b)"/>
+<text x="153" y="296" font-size="10" fill="#d9611c">아니오</text>
+<rect x="20" y="302" width="250" height="46" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="145" y="330" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1b3a6b">구간 합·최솟값을 묻는가?</text>
+<line x1="270" y1="325" x2="318" y2="325" stroke="#14a38b" stroke-width="2" marker-end="url(#b)"/>
+<text x="294" y="319" text-anchor="middle" font-size="11" fill="#14a38b" font-weight="700">예</text>
+<rect x="320" y="306" width="140" height="38" rx="6" fill="#fff" stroke="#b7950b" stroke-width="1.5"/>
+<text x="390" y="330" text-anchor="middle" font-size="11.5" fill="#5b6b7b">값이 바뀌는가?</text>
+<line x1="460" y1="316" x2="508" y2="312" stroke="#14a38b" stroke-width="1.5" marker-end="url(#b)"/>
+<line x1="460" y1="334" x2="508" y2="338" stroke="#d9611c" stroke-width="1.5" marker-end="url(#b)"/>
+<text x="484" y="308" font-size="10" fill="#14a38b">예</text>
+<text x="478" y="348" font-size="10" fill="#d9611c">아니오</text>
+<rect x="510" y="300" width="270" height="22" rx="4" fill="#14a38b"/>
+<text x="645" y="315" text-anchor="middle" font-size="12" fill="#fff" font-weight="700">펜윅·세그먼트 트리 (29·30장)</text>
+<rect x="510" y="328" width="270" height="22" rx="4" fill="#2e86c1"/>
+<text x="645" y="343" text-anchor="middle" font-size="12" fill="#fff" font-weight="700">누적 합·희소 테이블 (28장)</text>
+<line x1="145" y1="360" x2="145" y2="374" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#b)"/>
+<text x="153" y="370" font-size="10" fill="#d9611c">아니오</text>
+<rect x="20" y="376" width="250" height="46" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="145" y="404" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1b3a6b">연결 관계(그래프)인가?</text>
+<line x1="270" y1="399" x2="318" y2="399" stroke="#14a38b" stroke-width="2" marker-end="url(#b)"/>
+<text x="294" y="393" text-anchor="middle" font-size="11" fill="#14a38b" font-weight="700">예</text>
+<rect x="320" y="380" width="140" height="38" rx="6" fill="#fff" stroke="#b7950b" stroke-width="1.5"/>
+<text x="390" y="404" text-anchor="middle" font-size="11.5" fill="#5b6b7b">연결 여부만 묻는가?</text>
+<line x1="460" y1="390" x2="508" y2="386" stroke="#14a38b" stroke-width="1.5" marker-end="url(#b)"/>
+<line x1="460" y1="408" x2="508" y2="412" stroke="#d9611c" stroke-width="1.5" marker-end="url(#b)"/>
+<text x="484" y="382" font-size="10" fill="#14a38b">예</text>
+<text x="478" y="422" font-size="10" fill="#d9611c">아니오</text>
+<rect x="510" y="374" width="270" height="22" rx="4" fill="#14a38b"/>
+<text x="645" y="389" text-anchor="middle" font-size="12" fill="#fff" font-weight="700">유니온–파인드 (33장)</text>
+<rect x="510" y="402" width="270" height="22" rx="4" fill="#2e86c1"/>
+<text x="645" y="417" text-anchor="middle" font-size="12" fill="#fff" font-weight="700">CSR·인접 리스트 (32장)</text>
+<line x1="145" y1="434" x2="145" y2="448" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#b)"/>
+<text x="153" y="444" font-size="10" fill="#d9611c">아니오</text>
+<rect x="20" y="450" width="250" height="46" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="145" y="478" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1b3a6b">문자열 접두사·부분 문자열?</text>
+<line x1="270" y1="473" x2="318" y2="473" stroke="#14a38b" stroke-width="2" marker-end="url(#b)"/>
+<text x="294" y="467" text-anchor="middle" font-size="11" fill="#14a38b" font-weight="700">예</text>
+<rect x="320" y="454" width="140" height="38" rx="6" fill="#fff" stroke="#b7950b" stroke-width="1.5"/>
+<text x="390" y="478" text-anchor="middle" font-size="11.5" fill="#5b6b7b">접두사(자동 완성)?</text>
+<line x1="460" y1="464" x2="508" y2="460" stroke="#14a38b" stroke-width="1.5" marker-end="url(#b)"/>
+<line x1="460" y1="482" x2="508" y2="486" stroke="#d9611c" stroke-width="1.5" marker-end="url(#b)"/>
+<text x="484" y="456" font-size="10" fill="#14a38b">예</text>
+<text x="478" y="496" font-size="10" fill="#d9611c">아니오</text>
+<rect x="510" y="448" width="270" height="22" rx="4" fill="#14a38b"/>
+<text x="645" y="463" text-anchor="middle" font-size="12" fill="#fff" font-weight="700">트라이·FST (36·40장)</text>
+<rect x="510" y="476" width="270" height="22" rx="4" fill="#2e86c1"/>
+<text x="645" y="491" text-anchor="middle" font-size="12" fill="#fff" font-weight="700">접미사 배열·FM (37·38장)</text>
+<line x1="145" y1="508" x2="145" y2="522" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#b)"/>
+<text x="153" y="518" font-size="10" fill="#d9611c">아니오</text>
+<rect x="20" y="524" width="250" height="46" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="145" y="552" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1b3a6b">좌표·벡터 근접 질의?</text>
+<line x1="270" y1="547" x2="318" y2="547" stroke="#14a38b" stroke-width="2" marker-end="url(#b)"/>
+<text x="294" y="541" text-anchor="middle" font-size="11" fill="#14a38b" font-weight="700">예</text>
+<rect x="320" y="528" width="140" height="38" rx="6" fill="#fff" stroke="#b7950b" stroke-width="1.5"/>
+<text x="390" y="552" text-anchor="middle" font-size="11.5" fill="#5b6b7b">고차원(임베딩)?</text>
+<line x1="460" y1="538" x2="508" y2="534" stroke="#14a38b" stroke-width="1.5" marker-end="url(#b)"/>
+<line x1="460" y1="556" x2="508" y2="560" stroke="#d9611c" stroke-width="1.5" marker-end="url(#b)"/>
+<text x="484" y="530" font-size="10" fill="#14a38b">예</text>
+<text x="478" y="570" font-size="10" fill="#d9611c">아니오</text>
+<rect x="510" y="522" width="270" height="22" rx="4" fill="#14a38b"/>
+<text x="645" y="537" text-anchor="middle" font-size="12" fill="#fff" font-weight="700">HNSW·IVF-PQ (45장)</text>
+<rect x="510" y="550" width="270" height="22" rx="4" fill="#2e86c1"/>
+<text x="645" y="565" text-anchor="middle" font-size="12" fill="#fff" font-weight="700">k-d·R-트리·격자 (41–44장)</text>
+<line x1="145" y1="582" x2="145" y2="596" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#b)"/>
+<text x="153" y="592" font-size="10" fill="#d9611c">아니오</text>
+<rect x="20" y="598" width="250" height="46" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="145" y="626" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1b3a6b">조금 틀려도 되는가(근사)?</text>
+<line x1="270" y1="621" x2="318" y2="621" stroke="#14a38b" stroke-width="2" marker-end="url(#b)"/>
+<text x="294" y="615" text-anchor="middle" font-size="11" fill="#14a38b" font-weight="700">예</text>
+<rect x="320" y="602" width="140" height="38" rx="6" fill="#fff" stroke="#b7950b" stroke-width="1.5"/>
+<text x="390" y="626" text-anchor="middle" font-size="11.5" fill="#5b6b7b">있다/없다만?</text>
+<line x1="460" y1="612" x2="508" y2="608" stroke="#14a38b" stroke-width="1.5" marker-end="url(#b)"/>
+<line x1="460" y1="630" x2="508" y2="634" stroke="#d9611c" stroke-width="1.5" marker-end="url(#b)"/>
+<text x="484" y="604" font-size="10" fill="#14a38b">예</text>
+<text x="478" y="644" font-size="10" fill="#d9611c">아니오</text>
+<rect x="510" y="596" width="270" height="22" rx="4" fill="#14a38b"/>
+<text x="645" y="611" text-anchor="middle" font-size="12" fill="#fff" font-weight="700">블룸·XOR 필터 (46·47장)</text>
+<rect x="510" y="624" width="270" height="22" rx="4" fill="#2e86c1"/>
+<text x="645" y="639" text-anchor="middle" font-size="12" fill="#fff" font-weight="700">CMS·HLL (48·49장)</text>
+<line x1="145" y1="656" x2="145" y2="670" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#b)"/>
+<text x="153" y="666" font-size="10" fill="#d9611c">아니오</text>
+<rect x="20" y="672" width="250" height="46" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="145" y="700" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1b3a6b">여러 스레드가 함께 쓰는가?</text>
+<line x1="270" y1="695" x2="318" y2="695" stroke="#14a38b" stroke-width="2" marker-end="url(#b)"/>
+<text x="294" y="689" text-anchor="middle" font-size="11" fill="#14a38b" font-weight="700">예</text>
+<rect x="320" y="676" width="140" height="38" rx="6" fill="#fff" stroke="#b7950b" stroke-width="1.5"/>
+<text x="390" y="700" text-anchor="middle" font-size="11.5" fill="#5b6b7b">읽기가 압도적?</text>
+<line x1="460" y1="686" x2="508" y2="682" stroke="#14a38b" stroke-width="1.5" marker-end="url(#b)"/>
+<line x1="460" y1="704" x2="508" y2="708" stroke="#d9611c" stroke-width="1.5" marker-end="url(#b)"/>
+<text x="484" y="678" font-size="10" fill="#14a38b">예</text>
+<text x="478" y="718" font-size="10" fill="#d9611c">아니오</text>
+<rect x="510" y="670" width="270" height="22" rx="4" fill="#14a38b"/>
+<text x="645" y="685" text-anchor="middle" font-size="12" fill="#fff" font-weight="700">RCU·에포크 (56장)</text>
+<rect x="510" y="698" width="270" height="22" rx="4" fill="#2e86c1"/>
+<text x="645" y="713" text-anchor="middle" font-size="12" fill="#fff" font-weight="700">DashMap·락프리 큐 (54–57장)</text>
+<line x1="145" y1="718" x2="145" y2="740" stroke="#d9611c" stroke-width="1.5" marker-end="url(#b)"/>
+<text x="155" y="732" font-size="10" fill="#d9611c">모두 아니오</text>
+<rect x="20" y="742" width="760" height="34" rx="6" fill="#6c3483"/>
+<text x="400" y="764" text-anchor="middle" font-size="13" fill="#fff" font-weight="700">Vec 하나로 시작하고, 측정한 뒤 바꾼다 (5장, 76장)</text>
+</svg>

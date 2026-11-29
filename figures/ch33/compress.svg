@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" font-family="Pretendard, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1b3a6b"/></marker>
+    <marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker>
+  </defs>
+  <rect width="800" height="340" fill="#ffffff"/>
+  <text x="400" y="26" font-size="18" text-anchor="middle" fill="#1b3a6b" font-weight="bold">find(e)의 경로 압축: 지나간 모든 노드가 루트를 직접 가리킨다</text>
+  <text x="170" y="60" font-size="15" text-anchor="middle" fill="#1b3a6b" font-weight="bold">압축 전</text>
+  <g stroke="#1b3a6b" stroke-width="1.6" marker-end="url(#a)">
+    <line x1="170" y1="114" x2="170" y2="94"/><line x1="170" y1="164" x2="170" y2="144"/><line x1="170" y1="214" x2="170" y2="194"/><line x1="170" y1="264" x2="170" y2="244"/>
+    <line x1="230" y1="164" x2="182" y2="140"/><line x1="110" y1="214" x2="158" y2="190"/>
+  </g>
+  <g font-size="14" text-anchor="middle">
+    <circle cx="170" cy="80" r="14" fill="#d4efe9" stroke="#14a38b" stroke-width="2"/><text x="170" y="85">r</text>
+    <circle cx="170" cy="130" r="14" fill="#fdebd9" stroke="#d9611c" stroke-width="2"/><text x="170" y="135">b</text>
+    <circle cx="170" cy="180" r="14" fill="#fdebd9" stroke="#d9611c" stroke-width="2"/><text x="170" y="185">c</text>
+    <circle cx="170" cy="230" r="14" fill="#fdebd9" stroke="#d9611c" stroke-width="2"/><text x="170" y="235">d</text>
+    <circle cx="170" cy="280" r="14" fill="#fdebd9" stroke="#d9611c" stroke-width="2"/><text x="170" y="285">e</text>
+    <circle cx="240" cy="175" r="14" fill="#fff" stroke="#1b3a6b" stroke-width="2"/><text x="240" y="180">x</text>
+    <circle cx="100" cy="225" r="14" fill="#fff" stroke="#1b3a6b" stroke-width="2"/><text x="100" y="230">y</text>
+  </g>
+  <text x="170" y="320" font-size="13" text-anchor="middle" fill="#5b6b7b">e에서 루트까지 간선 4개</text>
+  <!-- middle arrow drawn -->
+  <path d="M330,180 L430,180" stroke="#5b6b7b" stroke-width="3" marker-end="url(#a)"/>
+  <text x="380" y="165" font-size="13" text-anchor="middle" fill="#5b6b7b">find(e)</text>
+  <text x="600" y="60" font-size="15" text-anchor="middle" fill="#1b3a6b" font-weight="bold">압축 후</text>
+  <g stroke="#d9611c" stroke-width="1.8" marker-end="url(#o)">
+    <line x1="510" y1="166" x2="590" y2="92"/><line x1="560" y1="166" x2="595" y2="95"/><line x1="640" y1="166" x2="605" y2="95"/><line x1="690" y1="166" x2="610" y2="92"/>
+  </g>
+  <g stroke="#1b3a6b" stroke-width="1.6" marker-end="url(#a)"><line x1="510" y1="250" x2="510" y2="196"/><line x1="560" y1="250" x2="560" y2="196"/></g>
+  <g font-size="14" text-anchor="middle">
+    <circle cx="600" cy="80" r="14" fill="#d4efe9" stroke="#14a38b" stroke-width="2"/><text x="600" y="85">r</text>
+    <circle cx="510" cy="180" r="14" fill="#fdebd9" stroke="#d9611c" stroke-width="2"/><text x="510" y="185">b</text>
+    <circle cx="560" cy="180" r="14" fill="#fdebd9" stroke="#d9611c" stroke-width="2"/><text x="560" y="185">c</text>
+    <circle cx="640" cy="180" r="14" fill="#fdebd9" stroke="#d9611c" stroke-width="2"/><text x="640" y="185">d</text>
+    <circle cx="690" cy="180" r="14" fill="#fdebd9" stroke="#d9611c" stroke-width="2"/><text x="690" y="185">e</text>
+    <circle cx="510" cy="265" r="14" fill="#fff" stroke="#1b3a6b" stroke-width="2"/><text x="510" y="270">x</text>
+    <circle cx="560" cy="265" r="14" fill="#fff" stroke="#1b3a6b" stroke-width="2"/><text x="560" y="270">y</text>
+  </g>
+  <text x="600" y="320" font-size="13" text-anchor="middle" fill="#5b6b7b">x, y도 덕분에 루트까지 두 칸이 되었다</text>
+</svg>

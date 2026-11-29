@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" font-family="Pretendard, sans-serif">
+<defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1b3a6b"/></marker>
+<marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker></defs>
+<rect width="900" height="360" fill="#fff"/>
+<text x="450" y="28" font-size="19" font-weight="bold" text-anchor="middle" fill="#1b3a6b">해제 후 사용(use-after-free)의 네 장면</text>
+<g font-size="14">
+<!-- panel 1 -->
+<rect x="15" y="50" width="205" height="290" rx="8" fill="#eef2f9"/>
+<text x="117" y="75" text-anchor="middle" font-weight="bold" fill="#1b3a6b">① 할당</text>
+<rect x="35" y="100" width="70" height="34" rx="4" fill="#fff" stroke="#2e86c1" stroke-width="2"/><text x="70" y="122" text-anchor="middle" fill="#2e86c1">p</text>
+<rect x="45" y="200" width="150" height="70" rx="4" fill="#fff" stroke="#1b3a6b" stroke-width="2"/>
+<text x="120" y="228" text-anchor="middle" fill="#1b3a6b">세션 객체</text><text x="120" y="252" text-anchor="middle" font-size="12" fill="#5b6b7b">vtable·권한=user</text>
+<line x1="70" y1="134" x2="100" y2="196" stroke="#1b3a6b" stroke-width="2" marker-end="url(#m)"/>
+<!-- panel 2 -->
+<rect x="235" y="50" width="205" height="290" rx="8" fill="#eef2f9"/>
+<text x="337" y="75" text-anchor="middle" font-weight="bold" fill="#1b3a6b">② free(p)</text>
+<rect x="255" y="100" width="70" height="34" rx="4" fill="#fff" stroke="#2e86c1" stroke-width="2"/><text x="290" y="122" text-anchor="middle" fill="#2e86c1">p</text>
+<rect x="265" y="200" width="150" height="70" rx="4" fill="#fff" stroke="#5b6b7b" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="340" y="232" text-anchor="middle" fill="#5b6b7b">빈 칸(자유 목록)</text>
+<line x1="290" y1="134" x2="320" y2="196" stroke="#d9611c" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#o)"/>
+<text x="337" y="305" text-anchor="middle" font-size="13" fill="#d9611c">p는 여전히 같은 주소</text>
+<!-- panel 3 -->
+<rect x="455" y="50" width="205" height="290" rx="8" fill="#eef2f9"/>
+<text x="557" y="75" text-anchor="middle" font-weight="bold" fill="#1b3a6b">③ 공격자 할당</text>
+<rect x="475" y="100" width="70" height="34" rx="4" fill="#fff" stroke="#2e86c1" stroke-width="2"/><text x="510" y="122" text-anchor="middle" fill="#2e86c1">p</text>
+<rect x="575" y="100" width="70" height="34" rx="4" fill="#fff" stroke="#6c3483" stroke-width="2"/><text x="610" y="122" text-anchor="middle" fill="#6c3483">q</text>
+<rect x="485" y="200" width="150" height="70" rx="4" fill="#fff" stroke="#6c3483" stroke-width="2"/>
+<text x="560" y="228" text-anchor="middle" fill="#6c3483">공격자 문자열</text><text x="560" y="252" text-anchor="middle" font-size="12" fill="#5b6b7b">가짜 vtable·admin</text>
+<line x1="510" y1="134" x2="530" y2="196" stroke="#d9611c" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#o)"/>
+<line x1="610" y1="134" x2="590" y2="196" stroke="#6c3483" stroke-width="2" marker-end="url(#m)"/>
+<text x="557" y="305" text-anchor="middle" font-size="13" fill="#5b6b7b">같은 크기라 같은 칸 재사용</text>
+<!-- panel 4 -->
+<rect x="675" y="50" width="210" height="290" rx="8" fill="#eef2f9"/>
+<text x="780" y="75" text-anchor="middle" font-weight="bold" fill="#1b3a6b">④ p-&gt;check()</text>
+<rect x="695" y="100" width="70" height="34" rx="4" fill="#fff" stroke="#2e86c1" stroke-width="2"/><text x="730" y="122" text-anchor="middle" fill="#2e86c1">p</text>
+<rect x="705" y="200" width="150" height="70" rx="4" fill="#fde9dc" stroke="#d9611c" stroke-width="2"/>
+<text x="780" y="228" text-anchor="middle" fill="#d9611c">가짜 함수 호출</text><text x="780" y="252" text-anchor="middle" font-size="12" fill="#d9611c">권한 상승</text>
+<line x1="730" y1="134" x2="760" y2="196" stroke="#d9611c" stroke-width="2.5" marker-end="url(#o)"/>
+</g>
+</svg>

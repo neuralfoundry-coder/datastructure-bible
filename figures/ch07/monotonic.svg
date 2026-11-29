@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 320" font-family="Pretendard, sans-serif"><defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker><marker id="at" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14a38b"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b3a6b"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e86c1"/></marker></defs><rect width="880" height="320" fill="#ffffff"/><text x="440" y="28" font-size="16" fill="#1b3a6b" text-anchor="middle" font-weight="bold">단조 스택으로 '오른쪽 첫 번째 더 큰 값' 구하기: a = [2, 1, 2, 4, 3]</text>
+<text x="100" y="62" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">i = 0 (a[i]=2)</text>
+<rect x="60" y="160" width="80" height="40" rx="3" fill="#14a38b" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="100.0" y="185.04" font-size="14" fill="#fff" text-anchor="middle">0: 2</text>
+<line x1="50" y1="204" x2="150" y2="204" stroke="#1b3a6b" stroke-width="2"/>
+<text x="100" y="228" font-size="12" fill="#5b6b7b" text-anchor="middle">결정됨:</text>
+<text x="270" y="62" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">i = 1 (a[i]=1)</text>
+<rect x="230" y="160" width="80" height="40" rx="3" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="270.0" y="185.04" font-size="14" fill="#fff" text-anchor="middle">0: 2</text>
+<rect x="230" y="114" width="80" height="40" rx="3" fill="#14a38b" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="270.0" y="139.04" font-size="14" fill="#fff" text-anchor="middle">1: 1</text>
+<line x1="220" y1="204" x2="320" y2="204" stroke="#1b3a6b" stroke-width="2"/>
+<text x="270" y="228" font-size="12" fill="#5b6b7b" text-anchor="middle">결정됨:</text>
+<text x="440" y="62" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">i = 2 (a[i]=2)</text>
+<rect x="400" y="160" width="80" height="40" rx="3" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="440.0" y="185.04" font-size="14" fill="#fff" text-anchor="middle">0: 2</text>
+<rect x="400" y="114" width="80" height="40" rx="3" fill="#14a38b" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="440.0" y="139.04" font-size="14" fill="#fff" text-anchor="middle">2: 2</text>
+<line x1="390" y1="204" x2="490" y2="204" stroke="#1b3a6b" stroke-width="2"/>
+<text x="440" y="228" font-size="12" fill="#5b6b7b" text-anchor="middle">결정됨:</text>
+<text x="440" y="248" font-size="13" fill="#d9611c" text-anchor="middle" font-weight="bold">ans[1] = 2</text>
+<text x="610" y="62" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">i = 3 (a[i]=4)</text>
+<rect x="570" y="160" width="80" height="40" rx="3" fill="#14a38b" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="610.0" y="185.04" font-size="14" fill="#fff" text-anchor="middle">3: 4</text>
+<line x1="560" y1="204" x2="660" y2="204" stroke="#1b3a6b" stroke-width="2"/>
+<text x="610" y="228" font-size="12" fill="#5b6b7b" text-anchor="middle">결정됨:</text>
+<text x="610" y="248" font-size="13" fill="#d9611c" text-anchor="middle" font-weight="bold">ans[0] = 3</text>
+<text x="610" y="266" font-size="13" fill="#d9611c" text-anchor="middle" font-weight="bold">ans[2] = 3</text>
+<text x="780" y="62" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">i = 4 (a[i]=3)</text>
+<rect x="740" y="160" width="80" height="40" rx="3" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="780.0" y="185.04" font-size="14" fill="#fff" text-anchor="middle">3: 4</text>
+<rect x="740" y="114" width="80" height="40" rx="3" fill="#14a38b" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="780.0" y="139.04" font-size="14" fill="#fff" text-anchor="middle">4: 3</text>
+<line x1="730" y1="204" x2="830" y2="204" stroke="#1b3a6b" stroke-width="2"/>
+<text x="780" y="228" font-size="12" fill="#5b6b7b" text-anchor="middle">결정됨:</text>
+<text x="440" y="310" font-size="12" fill="#5b6b7b" text-anchor="middle">스택 안의 값은 아래에서 위로 감소한다. 더 큰 값이 오면 작은 값들이 튀어나오며 답이 정해진다.</text></svg>

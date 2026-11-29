@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" font-family="Pretendard, sans-serif">
+<rect width="800" height="330" fill="#ffffff"/>
+<text x="400" y="26" text-anchor="middle" font-size="17" font-weight="bold" fill="#1b3a6b">성장 배율과 해제된 블록 재사용</text>
+<g font-size="13">
+<text x="30" y="70" font-weight="bold" fill="#d9611c">배율 2</text>
+<rect x="110" y="55" width="16" height="24" fill="#5b6b7b" fill-opacity="0.35"/><rect x="126" y="55" width="32" height="24" fill="#5b6b7b" fill-opacity="0.35"/><rect x="158" y="55" width="64" height="24" fill="#5b6b7b" fill-opacity="0.35"/>
+<rect x="222" y="55" width="128" height="24" fill="#d9611c" fill-opacity="0.6"/>
+<text x="360" y="72" fill="#333">해제된 1+2+4 = 7, 다음 요청 16: 앞 공간에 영영 못 들어감</text>
+<text x="30" y="150" font-weight="bold" fill="#14a38b">배율 1.5</text>
+<rect x="110" y="135" width="16" height="24" fill="#5b6b7b" fill-opacity="0.35"/><rect x="126" y="135" width="24" height="24" fill="#5b6b7b" fill-opacity="0.35"/><rect x="150" y="135" width="36" height="24" fill="#5b6b7b" fill-opacity="0.35"/><rect x="186" y="135" width="54" height="24" fill="#5b6b7b" fill-opacity="0.35"/>
+<rect x="240" y="135" width="81" height="24" fill="#14a38b" fill-opacity="0.6"/>
+<text x="340" y="152" fill="#333">해제된 앞 블록 합이 언젠가 새 요청보다 커짐</text>
+<text x="110" y="185" fill="#5b6b7b">회색: 이전에 해제한 블록(연속이라 가정)   색: 현재 블록</text>
+</g>
+<rect x="40" y="215" width="720" height="95" rx="6" fill="#eef2f9"/>
+<g font-size="13" text-anchor="middle" fill="#1b3a6b">
+<text x="400" y="240">배율 r에서 앞선 블록들의 합 1 + r + ... + r^(k−1) 이 다음 요청 r^(k+1) 이상이 될 수 있으려면</text>
+<text x="400" y="262">r이 황금비 φ ≈ 1.618 보다 작아야 한다(현재 블록을 아직 해제하지 못한 상황).</text>
+<text x="400" y="290" fill="#5b6b7b">작은 배율: 메모리 재사용과 낭비 감소  |  큰 배율: 재할당·복사 횟수 감소</text>
+</g>
+</svg>

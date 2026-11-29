@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" font-family="Pretendard, sans-serif"><defs><marker id="aP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1b3a6b"/></marker><marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14a38b"/></marker><marker id="aO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker><marker id="aB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e86c1"/></marker><marker id="aY" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b7950b"/></marker><marker id="aV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6c3483"/></marker><marker id="aL" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#eef2f9"/></marker><marker id="aK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs><rect width="880" height="420" fill="white"/><text x="440" y="30" font-size="17" fill="#1b3a6b" text-anchor="middle" font-weight="bold">락 하나(왼쪽)와 락 분할(오른쪽): 해시 상위 비트로 조각을 고른다</text>
+<rect x="40" y="70" width="300" height="300" rx="6" fill="#fff" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="130" y="85" width="120" height="34" rx="6" fill="#fdebe0" stroke="#d9611c" stroke-width="1.5"/>
+<text x="190.0" y="106.9" font-size="14" fill="#d9611c" text-anchor="middle">락 1개</text>
+<rect x="70" y="135" width="240" height="22" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="190.0" y="150.2" font-size="12" fill="#1b3a6b" text-anchor="middle">버킷 0</text>
+<rect x="70" y="163" width="240" height="22" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="190.0" y="178.2" font-size="12" fill="#1b3a6b" text-anchor="middle">버킷 1</text>
+<rect x="70" y="191" width="240" height="22" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="190.0" y="206.2" font-size="12" fill="#1b3a6b" text-anchor="middle">버킷 2</text>
+<rect x="70" y="219" width="240" height="22" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="190.0" y="234.2" font-size="12" fill="#1b3a6b" text-anchor="middle">버킷 3</text>
+<rect x="70" y="247" width="240" height="22" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="190.0" y="262.2" font-size="12" fill="#1b3a6b" text-anchor="middle">버킷 4</text>
+<rect x="70" y="275" width="240" height="22" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="190.0" y="290.2" font-size="12" fill="#1b3a6b" text-anchor="middle">버킷 5</text>
+<rect x="70" y="303" width="240" height="22" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="190.0" y="318.2" font-size="12" fill="#1b3a6b" text-anchor="middle">버킷 6</text>
+<rect x="70" y="331" width="240" height="22" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="190.0" y="346.2" font-size="12" fill="#1b3a6b" text-anchor="middle">버킷 7</text>
+<circle cx="20" cy="150" r="0" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<circle cx="20" cy="230" r="0" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<circle cx="20" cy="310" r="0" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="190" y="395" font-size="13" fill="#d9611c" text-anchor="middle">스레드 8개가 모두 한 줄로 기다린다</text>
+<rect x="400" y="70" width="108" height="300" rx="6" fill="#fff" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="414" y="85" width="80" height="34" rx="6" fill="#d5f2ec" stroke="#14a38b" stroke-width="1.5"/>
+<text x="454.0" y="106.9" font-size="14" fill="#14a38b" text-anchor="middle">락 0</text>
+<rect x="412" y="140" width="84" height="36" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="454.0" y="162.2" font-size="12" fill="#1b3a6b" text-anchor="middle">버킷</text>
+<rect x="412" y="190" width="84" height="36" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="454.0" y="212.2" font-size="12" fill="#1b3a6b" text-anchor="middle">버킷</text>
+<rect x="412" y="240" width="84" height="36" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="454.0" y="262.2" font-size="12" fill="#1b3a6b" text-anchor="middle">버킷</text>
+<rect x="412" y="290" width="84" height="36" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="454.0" y="312.2" font-size="12" fill="#1b3a6b" text-anchor="middle">버킷</text>
+<text x="454" y="358" font-size="13" fill="#5b6b7b" text-anchor="middle">조각 0</text>
+<rect x="518" y="70" width="108" height="300" rx="6" fill="#fff" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="532" y="85" width="80" height="34" rx="6" fill="#d5f2ec" stroke="#14a38b" stroke-width="1.5"/>
+<text x="572.0" y="106.9" font-size="14" fill="#14a38b" text-anchor="middle">락 1</text>
+<rect x="530" y="140" width="84" height="36" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="572.0" y="162.2" font-size="12" fill="#1b3a6b" text-anchor="middle">버킷</text>
+<rect x="530" y="190" width="84" height="36" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="572.0" y="212.2" font-size="12" fill="#1b3a6b" text-anchor="middle">버킷</text>
+<rect x="530" y="240" width="84" height="36" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="572.0" y="262.2" font-size="12" fill="#1b3a6b" text-anchor="middle">버킷</text>
+<rect x="530" y="290" width="84" height="36" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="572.0" y="312.2" font-size="12" fill="#1b3a6b" text-anchor="middle">버킷</text>
+<text x="572" y="358" font-size="13" fill="#5b6b7b" text-anchor="middle">조각 1</text>
+<rect x="636" y="70" width="108" height="300" rx="6" fill="#fff" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="650" y="85" width="80" height="34" rx="6" fill="#d5f2ec" stroke="#14a38b" stroke-width="1.5"/>
+<text x="690.0" y="106.9" font-size="14" fill="#14a38b" text-anchor="middle">락 2</text>
+<rect x="648" y="140" width="84" height="36" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="690.0" y="162.2" font-size="12" fill="#1b3a6b" text-anchor="middle">버킷</text>
+<rect x="648" y="190" width="84" height="36" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="690.0" y="212.2" font-size="12" fill="#1b3a6b" text-anchor="middle">버킷</text>
+<rect x="648" y="240" width="84" height="36" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="690.0" y="262.2" font-size="12" fill="#1b3a6b" text-anchor="middle">버킷</text>
+<rect x="648" y="290" width="84" height="36" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="690.0" y="312.2" font-size="12" fill="#1b3a6b" text-anchor="middle">버킷</text>
+<text x="690" y="358" font-size="13" fill="#5b6b7b" text-anchor="middle">조각 2</text>
+<rect x="754" y="70" width="108" height="300" rx="6" fill="#fff" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="768" y="85" width="80" height="34" rx="6" fill="#d5f2ec" stroke="#14a38b" stroke-width="1.5"/>
+<text x="808.0" y="106.9" font-size="14" fill="#14a38b" text-anchor="middle">락 3</text>
+<rect x="766" y="140" width="84" height="36" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="808.0" y="162.2" font-size="12" fill="#1b3a6b" text-anchor="middle">버킷</text>
+<rect x="766" y="190" width="84" height="36" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="808.0" y="212.2" font-size="12" fill="#1b3a6b" text-anchor="middle">버킷</text>
+<rect x="766" y="240" width="84" height="36" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="808.0" y="262.2" font-size="12" fill="#1b3a6b" text-anchor="middle">버킷</text>
+<rect x="766" y="290" width="84" height="36" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="808.0" y="312.2" font-size="12" fill="#1b3a6b" text-anchor="middle">버킷</text>
+<text x="808" y="358" font-size="13" fill="#5b6b7b" text-anchor="middle">조각 3</text>
+<text x="636" y="395" font-size="13" fill="#14a38b" text-anchor="middle">다른 조각의 연산은 동시에 진행된다</text>
+<text x="636" y="58" font-size="13" fill="#1b3a6b" text-anchor="middle">조각 = hash(key) 상위 2비트</text></svg>

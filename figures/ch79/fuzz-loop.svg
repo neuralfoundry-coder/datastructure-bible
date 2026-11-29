@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" font-family="Pretendard, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs>
+<rect width="800" height="360" fill="#fff"/>
+<text x="400" y="26" text-anchor="middle" font-size="18" font-weight="bold" fill="#1b3a6b">커버리지 유도 퍼징의 순환과 반례 축소</text>
+<g font-size="14" text-anchor="middle">
+<rect x="40" y="70" width="150" height="56" rx="8" fill="#1b3a6b"/><text x="115" y="94" fill="#fff">말뭉치</text><text x="115" y="113" fill="#fff" font-size="12">흥미로운 입력 모음</text>
+<rect x="250" y="70" width="150" height="56" rx="8" fill="#2e86c1"/><text x="325" y="94" fill="#fff">변이</text><text x="325" y="113" fill="#fff" font-size="12">비트 뒤집기·잘라 붙이기</text>
+<rect x="460" y="70" width="150" height="56" rx="8" fill="#14a38b"/><text x="535" y="94" fill="#fff">계측된 실행</text><text x="535" y="113" fill="#fff" font-size="12">분기 커버리지 수집</text>
+<rect x="460" y="200" width="150" height="56" rx="8" fill="#b7950b"/><text x="535" y="224" fill="#fff">새 분기를 밟았나?</text><text x="535" y="243" fill="#fff" font-size="12">예이면 말뭉치에 추가</text>
+<rect x="660" y="70" width="120" height="56" rx="8" fill="#d9611c"/><text x="720" y="94" fill="#fff">충돌·단언 실패</text><text x="720" y="113" fill="#fff" font-size="12">UB·패닉·불일치</text>
+<rect x="660" y="200" width="120" height="56" rx="8" fill="#6c3483"/><text x="720" y="224" fill="#fff">축소</text><text x="720" y="243" fill="#fff" font-size="12">최소 반례</text>
+</g>
+<g stroke="#5b6b7b" stroke-width="2" fill="none" marker-end="url(#a)">
+<line x1="190" y1="98" x2="248" y2="98"/><line x1="400" y1="98" x2="458" y2="98"/>
+<line x1="535" y1="126" x2="535" y2="198"/><line x1="610" y1="98" x2="658" y2="98"/><line x1="720" y1="126" x2="720" y2="198"/>
+<path d="M460,228 L115,228 L115,128"/>
+</g>
+<text x="290" y="222" font-size="12" fill="#5b6b7b" text-anchor="middle">새 커버리지 입력을 되먹임</text>
+<rect x="40" y="285" width="740" height="56" rx="6" fill="#eef2f9"/>
+<text x="410" y="308" text-anchor="middle" font-size="13" fill="#1b3a6b">축소 예(이 장 crate의 실제 결과): 무작위 20개 연산이 [PushBack(0), PushFront(0)] 두 개로 줄어든다</text>
+<text x="410" y="328" text-anchor="middle" font-size="13" fill="#1b3a6b">사람이 읽을 수 있는 두 줄짜리 반례가 디버깅 시간을 결정한다</text>
+</svg>

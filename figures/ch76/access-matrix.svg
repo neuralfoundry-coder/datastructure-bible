@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" font-family="Pretendard, sans-serif">
+<rect width="900" height="470" fill="#ffffff"/>
+<text x="450" y="30" font-size="20" font-weight="bold" text-anchor="middle" fill="#1b3a6b">접근 패턴에 따른 후보 구조</text>
+<g font-size="14">
+<rect x="20" y="50" width="200" height="40" fill="#1b3a6b"/><text x="120" y="76" fill="#fff" text-anchor="middle" font-weight="bold">패턴 질문</text>
+<rect x="220" y="50" width="330" height="40" fill="#1b3a6b"/><text x="385" y="76" fill="#fff" text-anchor="middle" font-weight="bold">예라면</text>
+<rect x="550" y="50" width="330" height="40" fill="#1b3a6b"/><text x="715" y="76" fill="#fff" text-anchor="middle" font-weight="bold">아니라면</text>
+</g>
+<g font-size="14">
+<rect x="20" y="90" width="860" height="60" fill="#eef2f9"/>
+<text x="30" y="125" fill="#1b3a6b" font-weight="bold">범위·순서 질의가 있나</text>
+<text x="230" y="115" fill="#14a38b">B-트리, 정렬 배열, 스킵 리스트</text><text x="230" y="137" fill="#5b6b7b" font-size="12">(21·22·59장)</text>
+<text x="560" y="115" fill="#2e86c1">해시 표(개방 주소·스위스 표)</text><text x="560" y="137" fill="#5b6b7b" font-size="12">(12–14장)</text>
+<rect x="20" y="150" width="860" height="60" fill="#ffffff"/>
+<text x="30" y="185" fill="#1b3a6b" font-weight="bold">쓰기가 읽기보다 많나</text>
+<text x="230" y="175" fill="#14a38b">LSM 트리, 로그 구조, 버퍼링</text><text x="230" y="197" fill="#5b6b7b" font-size="12">(60·62장)</text>
+<text x="560" y="175" fill="#2e86c1">제자리 갱신 B+트리, 읽기 최적화 색인</text><text x="560" y="197" fill="#5b6b7b" font-size="12">(59장)</text>
+<rect x="20" y="210" width="860" height="60" fill="#eef2f9"/>
+<text x="30" y="245" fill="#1b3a6b" font-weight="bold">소수 키에 몰리나(지프)</text>
+<text x="230" y="235" fill="#14a38b">앞단 캐시, 핫/콜드 분리</text><text x="230" y="257" fill="#5b6b7b" font-size="12">적중률을 먼저 잰다</text>
+<text x="560" y="235" fill="#2e86c1">캐시 없이 균일한 구조</text><text x="560" y="257" fill="#5b6b7b" font-size="12">캐시는 순수 비용</text>
+<rect x="20" y="270" width="860" height="60" fill="#ffffff"/>
+<text x="30" y="305" fill="#1b3a6b" font-weight="bold">틀린 양성을 견디나</text>
+<text x="230" y="295" fill="#14a38b">블룸·쿠쿠 필터 + 정확 확인</text><text x="230" y="317" fill="#5b6b7b" font-size="12">(46·47장)</text>
+<text x="560" y="295" fill="#2e86c1">정확한 집합</text><text x="560" y="317" fill="#5b6b7b" font-size="12">메모리를 더 쓴다</text>
+<rect x="20" y="330" width="860" height="60" fill="#eef2f9"/>
+<text x="30" y="365" fill="#1b3a6b" font-weight="bold">여러 스레드가 함께 쓰나</text>
+<text x="230" y="355" fill="#14a38b">샤딩, 락프리, RCU 스냅숏</text><text x="230" y="377" fill="#5b6b7b" font-size="12">(54–57장)</text>
+<text x="560" y="355" fill="#2e86c1">단일 소유 + 메시지 전달</text><text x="560" y="377" fill="#5b6b7b" font-size="12">가장 단순하다</text>
+<rect x="20" y="390" width="860" height="60" fill="#ffffff"/>
+<text x="30" y="425" fill="#1b3a6b" font-weight="bold">입력을 공격자가 고르나</text>
+<text x="230" y="415" fill="#d9611c">최악 보장 구조, 비밀 시드, 상한</text><text x="230" y="437" fill="#5b6b7b" font-size="12">(78장)</text>
+<text x="560" y="415" fill="#2e86c1">평균 최적 구조도 괜찮다</text><text x="560" y="437" fill="#5b6b7b" font-size="12">단, 가정을 문서로 남긴다</text>
+</g>
+<line x1="220" y1="50" x2="220" y2="450" stroke="#5b6b7b"/><line x1="550" y1="50" x2="550" y2="450" stroke="#5b6b7b"/>
+<rect x="20" y="50" width="860" height="400" fill="none" stroke="#1b3a6b" stroke-width="1.5"/>
+</svg>

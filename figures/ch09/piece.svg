@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 330" font-family="Pretendard, sans-serif"><defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker><marker id="at" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14a38b"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b3a6b"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e86c1"/></marker></defs><rect width="880" height="330" fill="#ffffff"/><text x="440" y="28" font-size="16" fill="#1b3a6b" text-anchor="middle" font-weight="bold">피스 테이블: 원본과 추가 버퍼는 변하지 않고, 조각 목록만 바뀐다</text>
+<text x="20" y="70" font-size="13" fill="#1b3a6b" text-anchor="start" font-weight="bold">원본 버퍼</text>
+<rect x="120" y="52" width="28" height="28" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="134.0" y="70.68" font-size="13" fill="#1b3a6b" text-anchor="middle">t</text>
+<rect x="150" y="52" width="28" height="28" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="164.0" y="70.68" font-size="13" fill="#1b3a6b" text-anchor="middle">h</text>
+<rect x="180" y="52" width="28" height="28" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="194.0" y="70.68" font-size="13" fill="#1b3a6b" text-anchor="middle">e</text>
+<rect x="210" y="52" width="28" height="28" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="224.0" y="70.68" font-size="13" fill="#1b3a6b" text-anchor="middle">_</text>
+<rect x="240" y="52" width="28" height="28" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="254.0" y="70.68" font-size="13" fill="#1b3a6b" text-anchor="middle">q</text>
+<rect x="270" y="52" width="28" height="28" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="284.0" y="70.68" font-size="13" fill="#1b3a6b" text-anchor="middle">u</text>
+<rect x="300" y="52" width="28" height="28" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="314.0" y="70.68" font-size="13" fill="#1b3a6b" text-anchor="middle">i</text>
+<rect x="330" y="52" width="28" height="28" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="344.0" y="70.68" font-size="13" fill="#1b3a6b" text-anchor="middle">c</text>
+<rect x="360" y="52" width="28" height="28" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="374.0" y="70.68" font-size="13" fill="#1b3a6b" text-anchor="middle">k</text>
+<rect x="390" y="52" width="28" height="28" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="404.0" y="70.68" font-size="13" fill="#1b3a6b" text-anchor="middle">_</text>
+<rect x="420" y="52" width="28" height="28" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="434.0" y="70.68" font-size="13" fill="#1b3a6b" text-anchor="middle">f</text>
+<rect x="450" y="52" width="28" height="28" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="464.0" y="70.68" font-size="13" fill="#1b3a6b" text-anchor="middle">o</text>
+<rect x="480" y="52" width="28" height="28" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="494.0" y="70.68" font-size="13" fill="#1b3a6b" text-anchor="middle">x</text>
+<text x="20" y="118" font-size="13" fill="#14a38b" text-anchor="start" font-weight="bold">추가 버퍼</text>
+<rect x="120" y="100" width="28" height="28" rx="3" fill="#e6f6f2" stroke="#14a38b" stroke-width="1.5"/>
+<text x="134.0" y="118.68" font-size="13" fill="#14a38b" text-anchor="middle">b</text>
+<rect x="150" y="100" width="28" height="28" rx="3" fill="#e6f6f2" stroke="#14a38b" stroke-width="1.5"/>
+<text x="164.0" y="118.68" font-size="13" fill="#14a38b" text-anchor="middle">r</text>
+<rect x="180" y="100" width="28" height="28" rx="3" fill="#e6f6f2" stroke="#14a38b" stroke-width="1.5"/>
+<text x="194.0" y="118.68" font-size="13" fill="#14a38b" text-anchor="middle">o</text>
+<rect x="210" y="100" width="28" height="28" rx="3" fill="#e6f6f2" stroke="#14a38b" stroke-width="1.5"/>
+<text x="224.0" y="118.68" font-size="13" fill="#14a38b" text-anchor="middle">w</text>
+<rect x="240" y="100" width="28" height="28" rx="3" fill="#e6f6f2" stroke="#14a38b" stroke-width="1.5"/>
+<text x="254.0" y="118.68" font-size="13" fill="#14a38b" text-anchor="middle">n</text>
+<rect x="270" y="100" width="28" height="28" rx="3" fill="#e6f6f2" stroke="#14a38b" stroke-width="1.5"/>
+<text x="284.0" y="118.68" font-size="13" fill="#14a38b" text-anchor="middle">_</text>
+<text x="20" y="170" font-size="13" fill="#d9611c" text-anchor="start" font-weight="bold">조각 목록</text>
+<rect x="120" y="150" width="170" height="50" rx="3" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="205" y="172" font-size="13" fill="#fff" text-anchor="middle">원본, 시작 0, 길이 10</text>
+<text x="205" y="192" font-size="12" fill="#fff" text-anchor="middle">"the quick "</text>
+<rect x="310" y="150" width="170" height="50" rx="3" fill="#14a38b" stroke="#14a38b" stroke-width="1.5"/>
+<text x="395" y="172" font-size="13" fill="#fff" text-anchor="middle">추가, 시작 0, 길이 6</text>
+<text x="395" y="192" font-size="12" fill="#fff" text-anchor="middle">"brown "</text>
+<rect x="500" y="150" width="170" height="50" rx="3" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="585" y="172" font-size="13" fill="#fff" text-anchor="middle">원본, 시작 10, 길이 3</text>
+<text x="585" y="192" font-size="12" fill="#fff" text-anchor="middle">"fox"</text>
+<text x="440" y="240" font-size="15" fill="#d9611c" text-anchor="middle" font-weight="bold">문서 = 조각을 차례로 이은 것 = "the quick brown fox"</text>
+<text x="440" y="270" font-size="12" fill="#5b6b7b" text-anchor="middle">10번 위치에 "brown "을 넣으려면: 추가 버퍼 끝에 덧붙이고, 원본 조각을 둘로 자른 뒤 사이에 새 조각을 끼운다.</text>
+<text x="440" y="292" font-size="12" fill="#5b6b7b" text-anchor="middle">실행 취소는 조각 목록만 되돌리면 된다. 원본 파일은 한 바이트도 복사하지 않는다.</text></svg>

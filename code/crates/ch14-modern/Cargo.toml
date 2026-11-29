@@ -1,0 +1,8 @@
+[package]
+name = "ch14-modern"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+
+[workspace]

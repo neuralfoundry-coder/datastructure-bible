@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" font-family="Pretendard, sans-serif">
+<rect width="800" height="380" fill="#fff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#d9611c"/></marker></defs>
+<text x="400" y="26" text-anchor="middle" font-size="17" font-weight="bold" fill="#1b3a6b">CLOCK 교체: 바늘이 돌며 참조 비트를 지운다</text>
+<text x="140" y="70" text-anchor="middle" font-size="13" font-weight="bold" fill="#1b3a6b">(1) 시작: 바늘은 0</text>
+<circle cx="140" cy="200" r="80" fill="none" stroke="#eef2f9" stroke-width="14"/>
+<rect x="116" y="102" width="48" height="36" rx="5" fill="#1b3a6b"/>
+<text x="140" y="119" text-anchor="middle" font-size="12" fill="#fff">P7</text>
+<text x="140" y="133" text-anchor="middle" font-size="11" fill="#fff">ref=1</text>
+<rect x="185" y="142" width="48" height="36" rx="5" fill="#1b3a6b"/>
+<text x="209" y="159" text-anchor="middle" font-size="12" fill="#fff">P2</text>
+<text x="209" y="173" text-anchor="middle" font-size="11" fill="#fff">ref=1</text>
+<rect x="185" y="222" width="48" height="36" rx="5" fill="#5b6b7b"/>
+<text x="209" y="239" text-anchor="middle" font-size="12" fill="#fff">P9</text>
+<text x="209" y="253" text-anchor="middle" font-size="11" fill="#fff">ref=0</text>
+<rect x="116" y="262" width="48" height="36" rx="5" fill="#1b3a6b"/>
+<text x="140" y="279" text-anchor="middle" font-size="12" fill="#fff">P4</text>
+<text x="140" y="293" text-anchor="middle" font-size="11" fill="#fff">ref=1</text>
+<rect x="47" y="222" width="48" height="36" rx="5" fill="#5b6b7b"/>
+<text x="71" y="239" text-anchor="middle" font-size="12" fill="#fff">P1</text>
+<text x="71" y="253" text-anchor="middle" font-size="11" fill="#fff">ref=0</text>
+<rect x="47" y="142" width="48" height="36" rx="5" fill="#1b3a6b"/>
+<text x="71" y="159" text-anchor="middle" font-size="12" fill="#fff">P5</text>
+<text x="71" y="173" text-anchor="middle" font-size="11" fill="#fff">ref=1</text>
+<line x1="140" y1="200" x2="140" y2="150" stroke="#d9611c" stroke-width="3" marker-end="url(#a)"/>
+<circle cx="140" cy="200" r="5" fill="#d9611c"/>
+<text x="400" y="70" text-anchor="middle" font-size="13" font-weight="bold" fill="#1b3a6b">(2) 0, 1의 비트를 내리고 2를 쫓아냄</text>
+<circle cx="400" cy="200" r="80" fill="none" stroke="#eef2f9" stroke-width="14"/>
+<rect x="376" y="102" width="48" height="36" rx="5" fill="#5b6b7b"/>
+<text x="400" y="119" text-anchor="middle" font-size="12" fill="#fff">P7</text>
+<text x="400" y="133" text-anchor="middle" font-size="11" fill="#fff">ref=0</text>
+<rect x="445" y="142" width="48" height="36" rx="5" fill="#5b6b7b"/>
+<text x="469" y="159" text-anchor="middle" font-size="12" fill="#fff">P2</text>
+<text x="469" y="173" text-anchor="middle" font-size="11" fill="#fff">ref=0</text>
+<rect x="445" y="222" width="48" height="36" rx="5" fill="#d9611c"/>
+<text x="469" y="239" text-anchor="middle" font-size="12" fill="#fff">새</text>
+<text x="469" y="253" text-anchor="middle" font-size="11" fill="#fff">ref=1</text>
+<rect x="376" y="262" width="48" height="36" rx="5" fill="#1b3a6b"/>
+<text x="400" y="279" text-anchor="middle" font-size="12" fill="#fff">P4</text>
+<text x="400" y="293" text-anchor="middle" font-size="11" fill="#fff">ref=1</text>
+<rect x="307" y="222" width="48" height="36" rx="5" fill="#5b6b7b"/>
+<text x="331" y="239" text-anchor="middle" font-size="12" fill="#fff">P1</text>
+<text x="331" y="253" text-anchor="middle" font-size="11" fill="#fff">ref=0</text>
+<rect x="307" y="142" width="48" height="36" rx="5" fill="#1b3a6b"/>
+<text x="331" y="159" text-anchor="middle" font-size="12" fill="#fff">P5</text>
+<text x="331" y="173" text-anchor="middle" font-size="11" fill="#fff">ref=1</text>
+<line x1="400" y1="200" x2="400" y2="250" stroke="#d9611c" stroke-width="3" marker-end="url(#a)"/>
+<circle cx="400" cy="200" r="5" fill="#d9611c"/>
+<text x="660" y="70" text-anchor="middle" font-size="13" font-weight="bold" fill="#1b3a6b">(3) 다음 요청: 3 비트 내림, 4 쫓아냄</text>
+<circle cx="660" cy="200" r="80" fill="none" stroke="#eef2f9" stroke-width="14"/>
+<rect x="636" y="102" width="48" height="36" rx="5" fill="#5b6b7b"/>
+<text x="660" y="119" text-anchor="middle" font-size="12" fill="#fff">P7</text>
+<text x="660" y="133" text-anchor="middle" font-size="11" fill="#fff">ref=0</text>
+<rect x="705" y="142" width="48" height="36" rx="5" fill="#5b6b7b"/>
+<text x="729" y="159" text-anchor="middle" font-size="12" fill="#fff">P2</text>
+<text x="729" y="173" text-anchor="middle" font-size="11" fill="#fff">ref=0</text>
+<rect x="705" y="222" width="48" height="36" rx="5" fill="#d9611c"/>
+<text x="729" y="239" text-anchor="middle" font-size="12" fill="#fff">새</text>
+<text x="729" y="253" text-anchor="middle" font-size="11" fill="#fff">ref=1</text>
+<rect x="636" y="262" width="48" height="36" rx="5" fill="#5b6b7b"/>
+<text x="660" y="279" text-anchor="middle" font-size="12" fill="#fff">P4</text>
+<text x="660" y="293" text-anchor="middle" font-size="11" fill="#fff">ref=0</text>
+<rect x="567" y="222" width="48" height="36" rx="5" fill="#d9611c"/>
+<text x="591" y="239" text-anchor="middle" font-size="12" fill="#fff">새</text>
+<text x="591" y="253" text-anchor="middle" font-size="11" fill="#fff">ref=1</text>
+<rect x="567" y="142" width="48" height="36" rx="5" fill="#1b3a6b"/>
+<text x="591" y="159" text-anchor="middle" font-size="12" fill="#fff">P5</text>
+<text x="591" y="173" text-anchor="middle" font-size="11" fill="#fff">ref=1</text>
+<line x1="660" y1="200" x2="617" y2="175" stroke="#d9611c" stroke-width="3" marker-end="url(#a)"/>
+<circle cx="660" cy="200" r="5" fill="#d9611c"/>
+<text x="400" y="330" text-anchor="middle" font-size="13" fill="#5b6b7b">진한 칸 = 최근에 쓰여 참조 비트가 1, 회색 = 0. 적중 시에는 비트만 켜므로 잠금이 거의 필요 없다</text>
+<text x="400" y="352" text-anchor="middle" font-size="13" fill="#5b6b7b">LRU는 적중마다 리스트를 고쳐야 하지만 CLOCK은 쫓아낼 때만 바늘을 움직인다</text>
+</svg>

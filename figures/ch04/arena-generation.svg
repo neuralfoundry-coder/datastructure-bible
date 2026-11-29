@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" font-family="Pretendard, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1b3a6b"/></marker></defs>
+<rect width="800" height="330" fill="#ffffff"/>
+<g font-size="14">
+<text x="20" y="40" font-size="15" font-weight="bold" fill="#1b3a6b">(1) insert ×3</text>
+<g transform="translate(200,18)">
+<rect x="0" y="0" width="130" height="40" fill="#eef2f9" stroke="#1b3a6b"/><text x="65" y="26" text-anchor="middle">0: A (세대 0)</text>
+<rect x="130" y="0" width="130" height="40" fill="#eef2f9" stroke="#1b3a6b"/><text x="195" y="26" text-anchor="middle">1: B (세대 0)</text>
+<rect x="260" y="0" width="130" height="40" fill="#eef2f9" stroke="#1b3a6b"/><text x="325" y="26" text-anchor="middle">2: C (세대 0)</text>
+</g>
+<text x="20" y="130" font-size="15" font-weight="bold" fill="#1b3a6b">(2) remove(1,0)</text>
+<g transform="translate(200,108)">
+<rect x="0" y="0" width="130" height="40" fill="#eef2f9" stroke="#1b3a6b"/><text x="65" y="26" text-anchor="middle">0: A (세대 0)</text>
+<rect x="130" y="0" width="130" height="40" fill="#f3f3f3" stroke="#5b6b7b" stroke-dasharray="5 3"/><text x="195" y="26" text-anchor="middle" fill="#5b6b7b">1: 빈 칸 (세대 1)</text>
+<rect x="260" y="0" width="130" height="40" fill="#eef2f9" stroke="#1b3a6b"/><text x="325" y="26" text-anchor="middle">2: C (세대 0)</text>
+</g>
+<text x="620" y="133" fill="#5b6b7b">free_head = 1</text>
+<text x="20" y="220" font-size="15" font-weight="bold" fill="#1b3a6b">(3) insert D</text>
+<g transform="translate(200,198)">
+<rect x="0" y="0" width="130" height="40" fill="#eef2f9" stroke="#1b3a6b"/><text x="65" y="26" text-anchor="middle">0: A (세대 0)</text>
+<rect x="130" y="0" width="130" height="40" fill="#e3f5f1" stroke="#14a38b" stroke-width="2"/><text x="195" y="26" text-anchor="middle" fill="#14a38b">1: D (세대 1)</text>
+<rect x="260" y="0" width="130" height="40" fill="#eef2f9" stroke="#1b3a6b"/><text x="325" y="26" text-anchor="middle">2: C (세대 0)</text>
+</g>
+<rect x="40" y="265" width="330" height="50" rx="6" fill="#fdf0e8" stroke="#d9611c"/>
+<text x="205" y="287" text-anchor="middle" fill="#d9611c">낡은 핸들 (1, 세대 0)로 get</text>
+<text x="205" y="306" text-anchor="middle" fill="#d9611c">세대 불일치: None</text>
+<rect x="430" y="265" width="330" height="50" rx="6" fill="#e3f5f1" stroke="#14a38b"/>
+<text x="595" y="287" text-anchor="middle" fill="#14a38b">새 핸들 (1, 세대 1)로 get</text>
+<text x="595" y="306" text-anchor="middle" fill="#14a38b">세대 일치: Some(D)</text>
+<path d="M205,265 L320,240" stroke="#d9611c" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M595,265 L400,240" stroke="#14a38b" stroke-width="1.8" marker-end="url(#a)"/>
+</g>
+</svg>

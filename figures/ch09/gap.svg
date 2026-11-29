@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" font-family="Pretendard, sans-serif"><defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker><marker id="at" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14a38b"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b3a6b"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e86c1"/></marker></defs><rect width="880" height="300" fill="#ffffff"/><text x="440" y="28" font-size="16" fill="#1b3a6b" text-anchor="middle" font-weight="bold">갭 버퍼: 커서 위치에 빈칸(갭)을 모아 두고 그 안에 타이핑한다</text>
+<text x="20" y="64" font-size="13" fill="#1b3a6b" text-anchor="start" font-weight="bold">① "HELLO WORLD", 커서 끝</text>
+<rect x="20" y="74" width="38" height="34" rx="3" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="39.0" y="96.04" font-size="14" fill="#fff" text-anchor="middle">H</text>
+<rect x="62" y="74" width="38" height="34" rx="3" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="81.0" y="96.04" font-size="14" fill="#fff" text-anchor="middle">E</text>
+<rect x="104" y="74" width="38" height="34" rx="3" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="123.0" y="96.04" font-size="14" fill="#fff" text-anchor="middle">L</text>
+<rect x="146" y="74" width="38" height="34" rx="3" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="165.0" y="96.04" font-size="14" fill="#fff" text-anchor="middle">L</text>
+<rect x="188" y="74" width="38" height="34" rx="3" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="207.0" y="96.04" font-size="14" fill="#fff" text-anchor="middle">O</text>
+<rect x="230" y="74" width="38" height="34" rx="3" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="249.0" y="96.04" font-size="14" fill="#fff" text-anchor="middle">_</text>
+<rect x="272" y="74" width="38" height="34" rx="3" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="291.0" y="96.04" font-size="14" fill="#fff" text-anchor="middle">W</text>
+<rect x="314" y="74" width="38" height="34" rx="3" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="333.0" y="96.04" font-size="14" fill="#fff" text-anchor="middle">O</text>
+<rect x="356" y="74" width="38" height="34" rx="3" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="375.0" y="96.04" font-size="14" fill="#fff" text-anchor="middle">R</text>
+<rect x="398" y="74" width="38" height="34" rx="3" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="417.0" y="96.04" font-size="14" fill="#fff" text-anchor="middle">L</text>
+<rect x="440" y="74" width="38" height="34" rx="3" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="459.0" y="96.04" font-size="14" fill="#fff" text-anchor="middle">D</text>
+<rect x="482" y="74" width="38" height="34" rx="3" fill="#ffffff" stroke="#d9611c" stroke-width="1.5"/>
+<text x="501.0" y="96.04" font-size="14" fill="#fff" text-anchor="middle"></text>
+<rect x="524" y="74" width="38" height="34" rx="3" fill="#ffffff" stroke="#d9611c" stroke-width="1.5"/>
+<text x="543.0" y="96.04" font-size="14" fill="#fff" text-anchor="middle"></text>
+<rect x="566" y="74" width="38" height="34" rx="3" fill="#ffffff" stroke="#d9611c" stroke-width="1.5"/>
+<text x="585.0" y="96.04" font-size="14" fill="#fff" text-anchor="middle"></text>
+<rect x="608" y="74" width="38" height="34" rx="3" fill="#ffffff" stroke="#d9611c" stroke-width="1.5"/>
+<text x="627.0" y="96.04" font-size="14" fill="#fff" text-anchor="middle"></text>
+<text x="20" y="140" font-size="13" fill="#1b3a6b" text-anchor="start" font-weight="bold">② 커서를 5로 이동 (갭 이동 = 복사 6칸)</text>
+<rect x="20" y="150" width="38" height="34" rx="3" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="39.0" y="172.04" font-size="14" fill="#fff" text-anchor="middle">H</text>
+<rect x="62" y="150" width="38" height="34" rx="3" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="81.0" y="172.04" font-size="14" fill="#fff" text-anchor="middle">E</text>
+<rect x="104" y="150" width="38" height="34" rx="3" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="123.0" y="172.04" font-size="14" fill="#fff" text-anchor="middle">L</text>
+<rect x="146" y="150" width="38" height="34" rx="3" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="165.0" y="172.04" font-size="14" fill="#fff" text-anchor="middle">L</text>
+<rect x="188" y="150" width="38" height="34" rx="3" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="207.0" y="172.04" font-size="14" fill="#fff" text-anchor="middle">O</text>
+<rect x="230" y="150" width="38" height="34" rx="3" fill="#ffffff" stroke="#d9611c" stroke-width="1.5"/>
+<text x="249.0" y="172.04" font-size="14" fill="#fff" text-anchor="middle"></text>
+<rect x="272" y="150" width="38" height="34" rx="3" fill="#ffffff" stroke="#d9611c" stroke-width="1.5"/>
+<text x="291.0" y="172.04" font-size="14" fill="#fff" text-anchor="middle"></text>
+<rect x="314" y="150" width="38" height="34" rx="3" fill="#ffffff" stroke="#d9611c" stroke-width="1.5"/>
+<text x="333.0" y="172.04" font-size="14" fill="#fff" text-anchor="middle"></text>
+<rect x="356" y="150" width="38" height="34" rx="3" fill="#ffffff" stroke="#d9611c" stroke-width="1.5"/>
+<text x="375.0" y="172.04" font-size="14" fill="#fff" text-anchor="middle"></text>
+<rect x="398" y="150" width="38" height="34" rx="3" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="417.0" y="172.04" font-size="14" fill="#fff" text-anchor="middle">_</text>
+<rect x="440" y="150" width="38" height="34" rx="3" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="459.0" y="172.04" font-size="14" fill="#fff" text-anchor="middle">W</text>
+<rect x="482" y="150" width="38" height="34" rx="3" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="501.0" y="172.04" font-size="14" fill="#fff" text-anchor="middle">O</text>
+<rect x="524" y="150" width="38" height="34" rx="3" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="543.0" y="172.04" font-size="14" fill="#fff" text-anchor="middle">R</text>
+<rect x="566" y="150" width="38" height="34" rx="3" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="585.0" y="172.04" font-size="14" fill="#fff" text-anchor="middle">L</text>
+<rect x="608" y="150" width="38" height="34" rx="3" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="627.0" y="172.04" font-size="14" fill="#fff" text-anchor="middle">D</text>
+<text x="20" y="216" font-size="13" fill="#1b3a6b" text-anchor="start" font-weight="bold">③ "," 입력 (O(1))</text>
+<rect x="20" y="226" width="38" height="34" rx="3" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="39.0" y="248.04" font-size="14" fill="#fff" text-anchor="middle">H</text>
+<rect x="62" y="226" width="38" height="34" rx="3" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="81.0" y="248.04" font-size="14" fill="#fff" text-anchor="middle">E</text>
+<rect x="104" y="226" width="38" height="34" rx="3" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="123.0" y="248.04" font-size="14" fill="#fff" text-anchor="middle">L</text>
+<rect x="146" y="226" width="38" height="34" rx="3" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="165.0" y="248.04" font-size="14" fill="#fff" text-anchor="middle">L</text>
+<rect x="188" y="226" width="38" height="34" rx="3" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="207.0" y="248.04" font-size="14" fill="#fff" text-anchor="middle">O</text>
+<rect x="230" y="226" width="38" height="34" rx="3" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="249.0" y="248.04" font-size="14" fill="#fff" text-anchor="middle">,</text>
+<rect x="272" y="226" width="38" height="34" rx="3" fill="#ffffff" stroke="#d9611c" stroke-width="1.5"/>
+<text x="291.0" y="248.04" font-size="14" fill="#fff" text-anchor="middle"></text>
+<rect x="314" y="226" width="38" height="34" rx="3" fill="#ffffff" stroke="#d9611c" stroke-width="1.5"/>
+<text x="333.0" y="248.04" font-size="14" fill="#fff" text-anchor="middle"></text>
+<rect x="356" y="226" width="38" height="34" rx="3" fill="#ffffff" stroke="#d9611c" stroke-width="1.5"/>
+<text x="375.0" y="248.04" font-size="14" fill="#fff" text-anchor="middle"></text>
+<rect x="398" y="226" width="38" height="34" rx="3" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="417.0" y="248.04" font-size="14" fill="#fff" text-anchor="middle">_</text>
+<rect x="440" y="226" width="38" height="34" rx="3" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="459.0" y="248.04" font-size="14" fill="#fff" text-anchor="middle">W</text>
+<rect x="482" y="226" width="38" height="34" rx="3" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="501.0" y="248.04" font-size="14" fill="#fff" text-anchor="middle">O</text>
+<rect x="524" y="226" width="38" height="34" rx="3" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="543.0" y="248.04" font-size="14" fill="#fff" text-anchor="middle">R</text>
+<rect x="566" y="226" width="38" height="34" rx="3" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="585.0" y="248.04" font-size="14" fill="#fff" text-anchor="middle">L</text>
+<rect x="608" y="226" width="38" height="34" rx="3" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="627.0" y="248.04" font-size="14" fill="#fff" text-anchor="middle">D</text>
+<text x="440" y="290" font-size="12" fill="#5b6b7b" text-anchor="middle">주황 테두리 칸이 갭. 갭 앞은 버퍼 앞쪽, 갭 뒤는 버퍼 끝쪽에 붙어 있다.</text></svg>

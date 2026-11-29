@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" font-family="Pretendard, sans-serif">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs>
+  <rect width="800" height="330" fill="#ffffff"/>
+  <text x="400" y="28" font-size="18" text-anchor="middle" fill="#1b3a6b" font-weight="bold">간격 부호화 + varint: 정점 1000의 이웃 목록</text>
+  <text x="30" y="80" font-size="14" fill="#1b3a6b" font-weight="bold">정렬된 이웃</text>
+  <g font-size="14" text-anchor="middle" font-family="Menlo, monospace">
+    <rect x="170" y="58" width="90" height="34" fill="#eef2f9" stroke="#1b3a6b"/><text x="215" y="80">998</text>
+    <rect x="270" y="58" width="90" height="34" fill="#eef2f9" stroke="#1b3a6b"/><text x="315" y="80">1001</text>
+    <rect x="370" y="58" width="90" height="34" fill="#eef2f9" stroke="#1b3a6b"/><text x="415" y="80">1002</text>
+    <rect x="470" y="58" width="90" height="34" fill="#eef2f9" stroke="#1b3a6b"/><text x="515" y="80">1010</text>
+    <rect x="570" y="58" width="90" height="34" fill="#eef2f9" stroke="#1b3a6b"/><text x="615" y="80">1300</text>
+  </g>
+  <text x="680" y="80" font-size="13" fill="#5b6b7b">4바이트 × 5</text>
+  <g stroke="#5b6b7b" marker-end="url(#a)"><line x1="215" y1="94" x2="215" y2="128"/><line x1="315" y1="94" x2="315" y2="128"/><line x1="415" y1="94" x2="415" y2="128"/><line x1="515" y1="94" x2="515" y2="128"/><line x1="615" y1="94" x2="615" y2="128"/></g>
+  <text x="30" y="152" font-size="14" fill="#1b3a6b" font-weight="bold">간격</text>
+  <g font-size="14" text-anchor="middle" font-family="Menlo, monospace">
+    <rect x="170" y="130" width="90" height="34" fill="#fdebd9" stroke="#d9611c"/><text x="215" y="152">z(-2)=3</text>
+    <rect x="270" y="130" width="90" height="34" fill="#d4efe9" stroke="#14a38b"/><text x="315" y="152">2</text>
+    <rect x="370" y="130" width="90" height="34" fill="#d4efe9" stroke="#14a38b"/><text x="415" y="152">0</text>
+    <rect x="470" y="130" width="90" height="34" fill="#d4efe9" stroke="#14a38b"/><text x="515" y="152">7</text>
+    <rect x="570" y="130" width="90" height="34" fill="#d4efe9" stroke="#14a38b"/><text x="615" y="152">289</text>
+  </g>
+  <g font-size="12" fill="#5b6b7b" text-anchor="middle"><text x="215" y="180">첫 값: v0 - u 를 지그재그</text><text x="465" y="180">그다음: v(i) - v(i-1) - 1</text></g>
+  <text x="30" y="232" font-size="14" fill="#1b3a6b" font-weight="bold">varint 바이트</text>
+  <g font-size="13" text-anchor="middle" font-family="Menlo, monospace">
+    <rect x="170" y="210" width="60" height="34" fill="#eef2f9" stroke="#1b3a6b"/><text x="200" y="232">03</text>
+    <rect x="235" y="210" width="60" height="34" fill="#eef2f9" stroke="#1b3a6b"/><text x="265" y="232">02</text>
+    <rect x="300" y="210" width="60" height="34" fill="#eef2f9" stroke="#1b3a6b"/><text x="330" y="232">00</text>
+    <rect x="365" y="210" width="60" height="34" fill="#eef2f9" stroke="#1b3a6b"/><text x="395" y="232">07</text>
+    <rect x="430" y="210" width="60" height="34" fill="#e8daef" stroke="#6c3483"/><text x="460" y="232">A1</text>
+    <rect x="495" y="210" width="60" height="34" fill="#e8daef" stroke="#6c3483"/><text x="525" y="232">02</text>
+  </g>
+  <text x="580" y="232" font-size="13" fill="#5b6b7b">6바이트 (20 대비 30%)</text>
+  <text x="400" y="285" font-size="14" text-anchor="middle" fill="#1b3a6b">289 = 0b10_0100001 : 아래 7비트 0x21 에 이어짐 표시 0x80 을 더해 A1, 나머지 2 는 02</text>
+  <text x="400" y="310" font-size="14" text-anchor="middle" fill="#5b6b7b">이웃 번호가 가까울수록(지역성) 간격이 작아지고 바이트가 준다</text>
+</svg>

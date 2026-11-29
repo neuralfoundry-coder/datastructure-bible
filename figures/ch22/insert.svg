@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" font-family="Pretendard, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker></defs>
+<rect width="880" height="440" fill="#ffffff"/>
+<text x="60" y="26" font-size="15" fill="#1b3a6b" font-weight="bold">① 삽입 전: 22가 들어갈 자리를 찾으며 층마다 마지막 노드(update)를 기록 (주황 = 22를 넘어서 내려간 지점)</text>
+<rect x="60" y="130" width="36" height="22" rx="3" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1"/>
+<rect x="60" y="100" width="36" height="22" rx="3" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1"/>
+<rect x="60" y="70" width="36" height="22" rx="3" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1"/>
+<rect x="60" y="40" width="36" height="22" rx="3" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1"/>
+<text x="78" y="170" font-size="14" text-anchor="middle" fill="#1b3a6b">머리</text>
+<rect x="132" y="130" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<text x="150" y="170" font-size="14" text-anchor="middle" fill="#1b3a6b">3</text>
+<rect x="204" y="130" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<rect x="204" y="100" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<text x="222" y="170" font-size="14" text-anchor="middle" fill="#1b3a6b">7</text>
+<rect x="276" y="130" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<text x="294" y="170" font-size="14" text-anchor="middle" fill="#1b3a6b">12</text>
+<rect x="348" y="130" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<rect x="348" y="100" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<rect x="348" y="70" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<rect x="348" y="40" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<text x="366" y="170" font-size="14" text-anchor="middle" fill="#1b3a6b">19</text>
+<rect x="420" y="130" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<text x="438" y="170" font-size="14" text-anchor="middle" fill="#1b3a6b">25</text>
+<rect x="492" y="130" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<rect x="492" y="100" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<text x="510" y="170" font-size="14" text-anchor="middle" fill="#1b3a6b">31</text>
+<rect x="564" y="130" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<rect x="564" y="100" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<rect x="564" y="70" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<text x="582" y="170" font-size="14" text-anchor="middle" fill="#1b3a6b">40</text>
+<rect x="636" y="130" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<text x="654" y="170" font-size="14" text-anchor="middle" fill="#1b3a6b">48</text>
+<rect x="708" y="130" width="36" height="22" rx="3" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1"/>
+<rect x="708" y="100" width="36" height="22" rx="3" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1"/>
+<rect x="708" y="70" width="36" height="22" rx="3" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1"/>
+<rect x="708" y="40" width="36" height="22" rx="3" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1"/>
+<text x="726" y="170" font-size="14" text-anchor="middle" fill="#1b3a6b">끝</text>
+<line x1="96" y1="141" x2="130" y2="141" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="168" y1="141" x2="202" y2="141" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="240" y1="141" x2="274" y2="141" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="312" y1="141" x2="346" y2="141" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="384" y1="141" x2="418" y2="141" stroke="#d9611c" stroke-width="2.4" marker-end="url(#b)"/>
+<line x1="456" y1="141" x2="490" y2="141" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="528" y1="141" x2="562" y2="141" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="600" y1="141" x2="634" y2="141" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="672" y1="141" x2="706" y2="141" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="96" y1="111" x2="202" y2="111" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="240" y1="111" x2="346" y2="111" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="384" y1="111" x2="490" y2="111" stroke="#d9611c" stroke-width="2.4" marker-end="url(#b)"/>
+<line x1="528" y1="111" x2="562" y2="111" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="600" y1="111" x2="706" y2="111" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="96" y1="81" x2="346" y2="81" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="384" y1="81" x2="562" y2="81" stroke="#d9611c" stroke-width="2.4" marker-end="url(#b)"/>
+<line x1="600" y1="81" x2="706" y2="81" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="96" y1="51" x2="346" y2="51" stroke="#d9611c" stroke-width="2.4" marker-end="url(#b)"/>
+<line x1="384" y1="51" x2="706" y2="51" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="50" y="146" font-size="12" text-anchor="end" fill="#5b6b7b">L0</text>
+<text x="50" y="116" font-size="12" text-anchor="end" fill="#5b6b7b">L1</text>
+<text x="50" y="86" font-size="12" text-anchor="end" fill="#5b6b7b">L2</text>
+<text x="50" y="56" font-size="12" text-anchor="end" fill="#5b6b7b">L3</text><text x="60" y="236" font-size="15" fill="#1b3a6b" font-weight="bold">② 삽입 후: 동전 던지기로 높이 3. L0–L2 링크만 22를 거치도록 고친다</text>
+<rect x="60" y="340" width="36" height="22" rx="3" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1"/>
+<rect x="60" y="310" width="36" height="22" rx="3" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1"/>
+<rect x="60" y="280" width="36" height="22" rx="3" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1"/>
+<rect x="60" y="250" width="36" height="22" rx="3" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1"/>
+<text x="78" y="380" font-size="14" text-anchor="middle" fill="#1b3a6b">머리</text>
+<rect x="132" y="340" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<text x="150" y="380" font-size="14" text-anchor="middle" fill="#1b3a6b">3</text>
+<rect x="204" y="340" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<rect x="204" y="310" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<text x="222" y="380" font-size="14" text-anchor="middle" fill="#1b3a6b">7</text>
+<rect x="276" y="340" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<text x="294" y="380" font-size="14" text-anchor="middle" fill="#1b3a6b">12</text>
+<rect x="348" y="340" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<rect x="348" y="310" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<rect x="348" y="280" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<rect x="348" y="250" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<text x="366" y="380" font-size="14" text-anchor="middle" fill="#1b3a6b">19</text>
+<rect x="420" y="340" width="36" height="22" rx="3" fill="#d9611c" stroke="#1b3a6b" stroke-width="1"/>
+<rect x="420" y="310" width="36" height="22" rx="3" fill="#d9611c" stroke="#1b3a6b" stroke-width="1"/>
+<rect x="420" y="280" width="36" height="22" rx="3" fill="#d9611c" stroke="#1b3a6b" stroke-width="1"/>
+<text x="438" y="380" font-size="14" text-anchor="middle" fill="#1b3a6b">22</text>
+<rect x="492" y="340" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<text x="510" y="380" font-size="14" text-anchor="middle" fill="#1b3a6b">25</text>
+<rect x="564" y="340" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<rect x="564" y="310" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<text x="582" y="380" font-size="14" text-anchor="middle" fill="#1b3a6b">31</text>
+<rect x="636" y="340" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<rect x="636" y="310" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<rect x="636" y="280" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<text x="654" y="380" font-size="14" text-anchor="middle" fill="#1b3a6b">40</text>
+<rect x="708" y="340" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<text x="726" y="380" font-size="14" text-anchor="middle" fill="#1b3a6b">48</text>
+<rect x="780" y="340" width="36" height="22" rx="3" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1"/>
+<rect x="780" y="310" width="36" height="22" rx="3" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1"/>
+<rect x="780" y="280" width="36" height="22" rx="3" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1"/>
+<rect x="780" y="250" width="36" height="22" rx="3" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1"/>
+<text x="798" y="380" font-size="14" text-anchor="middle" fill="#1b3a6b">끝</text>
+<line x1="96" y1="351" x2="130" y2="351" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="168" y1="351" x2="202" y2="351" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="240" y1="351" x2="274" y2="351" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="312" y1="351" x2="346" y2="351" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="384" y1="351" x2="418" y2="351" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="456" y1="351" x2="490" y2="351" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="528" y1="351" x2="562" y2="351" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="600" y1="351" x2="634" y2="351" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="672" y1="351" x2="706" y2="351" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="744" y1="351" x2="778" y2="351" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="96" y1="321" x2="202" y2="321" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="240" y1="321" x2="346" y2="321" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="384" y1="321" x2="418" y2="321" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="456" y1="321" x2="562" y2="321" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="600" y1="321" x2="634" y2="321" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="672" y1="321" x2="778" y2="321" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="96" y1="291" x2="346" y2="291" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="384" y1="291" x2="418" y2="291" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="456" y1="291" x2="634" y2="291" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="672" y1="291" x2="778" y2="291" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="96" y1="261" x2="346" y2="261" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="384" y1="261" x2="778" y2="261" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="50" y="356" font-size="12" text-anchor="end" fill="#5b6b7b">L0</text>
+<text x="50" y="326" font-size="12" text-anchor="end" fill="#5b6b7b">L1</text>
+<text x="50" y="296" font-size="12" text-anchor="end" fill="#5b6b7b">L2</text>
+<text x="50" y="266" font-size="12" text-anchor="end" fill="#5b6b7b">L3</text></svg>

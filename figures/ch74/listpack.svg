@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="Pretendard, sans-serif">
+<defs><marker id="a" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs>
+<rect width="800" height="400" fill="#ffffff"/>
+<text x="400" y="30" text-anchor="middle" font-size="20" fill="#1b3a6b" font-weight="bold">집락(ziplist)의 연쇄 갱신과 리스트팩(listpack)</text>
+<g font-size="13">
+<text x="20" y="70" fill="#1b3a6b" font-weight="bold" font-size="15">집락: 항목마다 "앞 항목 길이(prevlen)"를 적는다</text>
+<rect x="20" y="85" width="70" height="40" fill="#5b6b7b"/><text x="55" y="110" text-anchor="middle" fill="#fff">헤더</text>
+<rect x="90" y="85" width="40" height="40" fill="#d9611c"/><text x="110" y="110" text-anchor="middle" fill="#fff">1B</text>
+<rect x="130" y="85" width="110" height="40" fill="#eef2f9" stroke="#1b3a6b"/><text x="185" y="110" text-anchor="middle" fill="#1b3a6b">항목 e1(253B)</text>
+<rect x="240" y="85" width="40" height="40" fill="#d9611c"/><text x="260" y="110" text-anchor="middle" fill="#fff">1B</text>
+<rect x="280" y="85" width="110" height="40" fill="#eef2f9" stroke="#1b3a6b"/><text x="335" y="110" text-anchor="middle" fill="#1b3a6b">항목 e2(253B)</text>
+<rect x="390" y="85" width="40" height="40" fill="#d9611c"/><text x="410" y="110" text-anchor="middle" fill="#fff">1B</text>
+<rect x="430" y="85" width="110" height="40" fill="#eef2f9" stroke="#1b3a6b"/><text x="485" y="110" text-anchor="middle" fill="#1b3a6b">항목 e3(253B)</text>
+<text x="560" y="100" fill="#5b6b7b">prevlen은 254 미만이면 1바이트,</text>
+<text x="560" y="120" fill="#5b6b7b">그 이상이면 5바이트</text>
+<text x="20" y="165" fill="#d9611c" font-weight="bold">e1이 커지면 -&gt; e2의 prevlen 1B-&gt;5B -&gt; e2가 254B를 넘음 -&gt; e3의 prevlen도 5B -&gt; ...</text>
+<path d="M 185 135 C 200 150, 240 150, 258 135" stroke="#d9611c" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M 335 135 C 350 150, 390 150, 408 135" stroke="#d9611c" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<text x="20" y="225" fill="#1b3a6b" font-weight="bold" font-size="15">리스트팩: 항목마다 "자기 길이(backlen)"를 뒤에 적는다</text>
+<rect x="20" y="240" width="70" height="40" fill="#5b6b7b"/><text x="55" y="265" text-anchor="middle" fill="#fff">헤더</text>
+<rect x="90" y="240" width="40" height="40" fill="#2e86c1"/><text x="110" y="265" text-anchor="middle" fill="#fff">enc</text>
+<rect x="130" y="240" width="90" height="40" fill="#eef2f9" stroke="#1b3a6b"/><text x="175" y="265" text-anchor="middle" fill="#1b3a6b">데이터</text>
+<rect x="220" y="240" width="45" height="40" fill="#14a38b"/><text x="242" y="265" text-anchor="middle" fill="#fff">back</text>
+<rect x="265" y="240" width="40" height="40" fill="#2e86c1"/><text x="285" y="265" text-anchor="middle" fill="#fff">enc</text>
+<rect x="305" y="240" width="90" height="40" fill="#eef2f9" stroke="#1b3a6b"/><text x="350" y="265" text-anchor="middle" fill="#1b3a6b">데이터</text>
+<rect x="395" y="240" width="45" height="40" fill="#14a38b"/><text x="417" y="265" text-anchor="middle" fill="#fff">back</text>
+<rect x="440" y="240" width="40" height="40" fill="#5b6b7b"/><text x="460" y="265" text-anchor="middle" fill="#fff">끝</text>
+<path d="M 417 290 C 400 320, 300 320, 268 290" stroke="#14a38b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<text x="250" y="340" fill="#14a38b">backlen을 뒤에서 읽어 이전 항목 시작으로 건너뛴다(역방향 순회)</text>
+<text x="20" y="375" fill="#5b6b7b">한 항목이 커져도 그 항목의 backlen만 바뀐다. 이웃의 헤더는 그대로이므로 연쇄 갱신이 없다.</text>
+</g>
+</svg>

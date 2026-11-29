@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" font-family="Pretendard, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs>
+<rect width="800" height="300" fill="white"/>
+<text x="400" y="28" font-size="17" fill="#1b3a6b" text-anchor="middle" font-weight="bold">영속 리스트: 꼬리를 공유하므로 push·pop이 O(1)</text>
+<rect x="520" y="130" width="60" height="36" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="550" y="154" font-size="15" fill="#1b3a6b" text-anchor="middle" font-weight="bold">1</text>
+<rect x="400" y="130" width="60" height="36" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="430" y="154" font-size="15" fill="#1b3a6b" text-anchor="middle" font-weight="bold">2</text>
+<line x1="460" y1="148" x2="518" y2="148" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="600" y="152" font-size="14" fill="#5b6b7b" text-anchor="middle" font-weight="normal">nil</text>
+<line x1="580" y1="148" x2="590" y2="148" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="280" y="70" width="60" height="36" rx="4" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="310" y="94" font-size="15" fill="white" text-anchor="middle" font-weight="bold">3</text>
+<line x1="340" y1="88" x2="398" y2="140" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#ah)"/>
+<rect x="280" y="190" width="60" height="36" rx="4" fill="#d9611c" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="310" y="214" font-size="15" fill="white" text-anchor="middle" font-weight="bold">9</text>
+<line x1="340" y1="208" x2="398" y2="156" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#ah)"/>
+<rect x="160" y="70" width="60" height="36" rx="4" fill="#14a38b" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="190" y="94" font-size="15" fill="white" text-anchor="middle" font-weight="bold">7</text>
+<line x1="220" y1="88" x2="278" y2="88" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="300" y="60" font-size="13" fill="#2e86c1" text-anchor="start" font-weight="normal">b = a.push(3)</text>
+<text x="190" y="214" font-size="13" fill="#d9611c" text-anchor="start" font-weight="normal">c = a.push(9)</text>
+<text x="150" y="60" font-size="13" fill="#14a38b" text-anchor="start" font-weight="normal">d = b.push(7)</text>
+<text x="430" y="190" font-size="13" fill="#1b3a6b" text-anchor="start" font-weight="normal">a = [2, 1]</text>
+<line x1="430" y1="180" x2="430" y2="168" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="400" y="270" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">네 버전 a, b, c, d가 노드 다섯 개를 나눠 가진다. 어느 버전도 다른 버전을 바꾸지 않는다.</text>
+</svg>

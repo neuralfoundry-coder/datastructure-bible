@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" font-family="Pretendard, sans-serif"><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs><rect width="900" height="400" fill="white"/><text x="450" y="24" font-size="15" fill="#1b3a6b" text-anchor="middle" font-weight="bold">트립: 키는 BST 순서, 우선순위(아래 숫자)는 최대 힙</text>
+<circle cx="210" cy="80" r="19" fill="#1b3a6b" stroke="white" stroke-width="1.5"/>
+<text x="210" y="85.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">H</text>
+<text x="210" y="114" font-size="12" fill="#d9611c" text-anchor="middle" font-weight="normal">93</text>
+<circle cx="110" cy="160" r="19" fill="#1b3a6b" stroke="white" stroke-width="1.5"/>
+<text x="110" y="165.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">C</text>
+<text x="110" y="194" font-size="12" fill="#d9611c" text-anchor="middle" font-weight="normal">71</text>
+<circle cx="310" cy="160" r="19" fill="#1b3a6b" stroke="white" stroke-width="1.5"/>
+<text x="310" y="165.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">K</text>
+<text x="310" y="194" font-size="12" fill="#d9611c" text-anchor="middle" font-weight="normal">80</text>
+<circle cx="60" cy="240" r="19" fill="#1b3a6b" stroke="white" stroke-width="1.5"/>
+<text x="60" y="245.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">A</text>
+<text x="60" y="274" font-size="12" fill="#d9611c" text-anchor="middle" font-weight="normal">40</text>
+<circle cx="160" cy="240" r="19" fill="#1b3a6b" stroke="white" stroke-width="1.5"/>
+<text x="160" y="245.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">E</text>
+<text x="160" y="274" font-size="12" fill="#d9611c" text-anchor="middle" font-weight="normal">58</text>
+<circle cx="260" cy="240" r="19" fill="#1b3a6b" stroke="white" stroke-width="1.5"/>
+<text x="260" y="245.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">J</text>
+<text x="260" y="274" font-size="12" fill="#d9611c" text-anchor="middle" font-weight="normal">22</text>
+<circle cx="360" cy="240" r="19" fill="#1b3a6b" stroke="white" stroke-width="1.5"/>
+<text x="360" y="245.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">M</text>
+<text x="360" y="274" font-size="12" fill="#d9611c" text-anchor="middle" font-weight="normal">57</text>
+<line x1="195.16349262058242" y1="91.86920590353407" x2="124.83650737941758" y2="148.13079409646593" stroke="#5b6b7b" stroke-width="2"/>
+<line x1="224.83650737941758" y1="91.86920590353407" x2="295.1634926205824" y2="148.13079409646593" stroke="#5b6b7b" stroke-width="2"/>
+<line x1="99.93002013993959" y1="176.11196777609666" x2="70.06997986006041" y2="223.88803222390334" stroke="#5b6b7b" stroke-width="2"/>
+<line x1="120.06997986006041" y1="176.11196777609666" x2="149.9300201399396" y2="223.88803222390334" stroke="#5b6b7b" stroke-width="2"/>
+<line x1="299.9300201399396" y1="176.11196777609666" x2="270.0699798600604" y2="223.88803222390334" stroke="#5b6b7b" stroke-width="2"/>
+<line x1="320.0699798600604" y1="176.11196777609666" x2="349.9300201399396" y2="223.88803222390334" stroke="#5b6b7b" stroke-width="2"/>
+<line x1="420" y1="180" x2="520" y2="180" stroke="#5b6b7b" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="470.0" y="170" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">split(I)</text>
+<circle cx="610" cy="80" r="19" fill="#1b3a6b" stroke="white" stroke-width="1.5"/>
+<text x="610" y="85.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">H</text>
+<text x="610" y="114" font-size="12" fill="#d9611c" text-anchor="middle" font-weight="normal">93</text>
+<circle cx="560" cy="160" r="19" fill="#1b3a6b" stroke="white" stroke-width="1.5"/>
+<text x="560" y="165.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">C</text>
+<text x="560" y="194" font-size="12" fill="#d9611c" text-anchor="middle" font-weight="normal">71</text>
+<circle cx="530" cy="240" r="19" fill="#1b3a6b" stroke="white" stroke-width="1.5"/>
+<text x="530" y="245.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">A</text>
+<text x="530" y="274" font-size="12" fill="#d9611c" text-anchor="middle" font-weight="normal">40</text>
+<circle cx="590" cy="240" r="19" fill="#1b3a6b" stroke="white" stroke-width="1.5"/>
+<text x="590" y="245.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">E</text>
+<text x="590" y="274" font-size="12" fill="#d9611c" text-anchor="middle" font-weight="normal">58</text>
+<circle cx="790" cy="80" r="19" fill="#14a38b" stroke="white" stroke-width="1.5"/>
+<text x="790" y="85.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">K</text>
+<text x="790" y="114" font-size="12" fill="#d9611c" text-anchor="middle" font-weight="normal">80</text>
+<circle cx="750" cy="160" r="19" fill="#14a38b" stroke="white" stroke-width="1.5"/>
+<text x="750" y="165.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">J</text>
+<text x="750" y="194" font-size="12" fill="#d9611c" text-anchor="middle" font-weight="normal">22</text>
+<circle cx="830" cy="160" r="19" fill="#14a38b" stroke="white" stroke-width="1.5"/>
+<text x="830" y="165.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">M</text>
+<text x="830" y="194" font-size="12" fill="#d9611c" text-anchor="middle" font-weight="normal">57</text>
+<line x1="599.9300201399395" y1="96.11196777609666" x2="570.0699798600605" y2="143.88803222390334" stroke="#5b6b7b" stroke-width="2"/>
+<line x1="553.3286546098205" y1="177.79025437381185" x2="536.6713453901795" y2="222.20974562618815" stroke="#5b6b7b" stroke-width="2"/>
+<line x1="566.6713453901795" y1="177.79025437381185" x2="583.3286546098205" y2="222.20974562618815" stroke="#5b6b7b" stroke-width="2"/>
+<line x1="781.5029416855008" y1="96.9941166289984" x2="758.4970583144992" y2="143.0058833710016" stroke="#5b6b7b" stroke-width="2"/>
+<line x1="798.4970583144992" y1="96.9941166289984" x2="821.5029416855008" y2="143.0058833710016" stroke="#5b6b7b" stroke-width="2"/>
+<text x="580" y="320" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">I 미만</text>
+<text x="790" y="320" font-size="14" fill="#14a38b" text-anchor="middle" font-weight="bold">I 이상</text>
+<text x="450" y="370" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">merge는 거꾸로: 두 루트 중 우선순위가 큰 쪽이 루트가 되고 나머지를 재귀로 합친다</text></svg>

@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="Pretendard, sans-serif"><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs><rect width="800" height="400" fill="#fff"/>
+<text x="190" y="28" font-size="17" font-weight="bold" fill="#1b3a6b" text-anchor="middle">Z-순서(모턴)</text>
+<rect x="40" y="45" width="75" height="75" fill="#eef2f9" stroke="#b0bccb"/>
+<rect x="40" y="120" width="75" height="75" fill="#eef2f9" stroke="#b0bccb"/>
+<rect x="40" y="195" width="75" height="75" fill="#eef2f9" stroke="#b0bccb"/>
+<rect x="40" y="270" width="75" height="75" fill="#eef2f9" stroke="#b0bccb"/>
+<rect x="115" y="45" width="75" height="75" fill="#eef2f9" stroke="#b0bccb"/>
+<rect x="115" y="120" width="75" height="75" fill="#eef2f9" stroke="#b0bccb"/>
+<rect x="115" y="195" width="75" height="75" fill="#eef2f9" stroke="#b0bccb"/>
+<rect x="115" y="270" width="75" height="75" fill="#eef2f9" stroke="#b0bccb"/>
+<rect x="190" y="45" width="75" height="75" fill="#eef2f9" stroke="#b0bccb"/>
+<rect x="190" y="120" width="75" height="75" fill="#eef2f9" stroke="#b0bccb"/>
+<rect x="190" y="195" width="75" height="75" fill="#eef2f9" stroke="#b0bccb"/>
+<rect x="190" y="270" width="75" height="75" fill="#eef2f9" stroke="#b0bccb"/>
+<rect x="265" y="45" width="75" height="75" fill="#eef2f9" stroke="#b0bccb"/>
+<rect x="265" y="120" width="75" height="75" fill="#eef2f9" stroke="#b0bccb"/>
+<rect x="265" y="195" width="75" height="75" fill="#eef2f9" stroke="#b0bccb"/>
+<rect x="265" y="270" width="75" height="75" fill="#eef2f9" stroke="#b0bccb"/>
+<text x="85.5" y="299.5" font-size="13" fill="#1b3a6b">0</text>
+<text x="160.5" y="299.5" font-size="13" fill="#1b3a6b">1</text>
+<text x="85.5" y="224.5" font-size="13" fill="#1b3a6b">2</text>
+<text x="160.5" y="224.5" font-size="13" fill="#1b3a6b">3</text>
+<text x="235.5" y="299.5" font-size="13" fill="#1b3a6b">4</text>
+<text x="310.5" y="299.5" font-size="13" fill="#1b3a6b">5</text>
+<text x="235.5" y="224.5" font-size="13" fill="#1b3a6b">6</text>
+<text x="310.5" y="224.5" font-size="13" fill="#1b3a6b">7</text>
+<text x="85.5" y="149.5" font-size="13" fill="#1b3a6b">8</text>
+<text x="160.5" y="149.5" font-size="13" fill="#1b3a6b">9</text>
+<text x="85.5" y="74.5" font-size="13" fill="#1b3a6b">10</text>
+<text x="160.5" y="74.5" font-size="13" fill="#1b3a6b">11</text>
+<text x="235.5" y="149.5" font-size="13" fill="#1b3a6b">12</text>
+<text x="310.5" y="149.5" font-size="13" fill="#1b3a6b">13</text>
+<text x="235.5" y="74.5" font-size="13" fill="#1b3a6b">14</text>
+<text x="310.5" y="74.5" font-size="13" fill="#1b3a6b">15</text>
+<polyline fill="none" stroke="#d9611c" stroke-width="3" points="78,308 152,308 78,232 152,232 228,308 302,308 228,232 302,232 78,158 152,158 78,82 152,82 228,158 302,158 228,82 302,82"/>
+<circle cx="78" cy="308" r="4" fill="#d9611c"/>
+<circle cx="152" cy="308" r="4" fill="#d9611c"/>
+<circle cx="78" cy="232" r="4" fill="#d9611c"/>
+<circle cx="152" cy="232" r="4" fill="#d9611c"/>
+<circle cx="228" cy="308" r="4" fill="#d9611c"/>
+<circle cx="302" cy="308" r="4" fill="#d9611c"/>
+<circle cx="228" cy="232" r="4" fill="#d9611c"/>
+<circle cx="302" cy="232" r="4" fill="#d9611c"/>
+<circle cx="78" cy="158" r="4" fill="#d9611c"/>
+<circle cx="152" cy="158" r="4" fill="#d9611c"/>
+<circle cx="78" cy="82" r="4" fill="#d9611c"/>
+<circle cx="152" cy="82" r="4" fill="#d9611c"/>
+<circle cx="228" cy="158" r="4" fill="#d9611c"/>
+<circle cx="302" cy="158" r="4" fill="#d9611c"/>
+<circle cx="228" cy="82" r="4" fill="#d9611c"/>
+<circle cx="302" cy="82" r="4" fill="#d9611c"/>
+<text x="590" y="28" font-size="17" font-weight="bold" fill="#1b3a6b" text-anchor="middle">힐베르트 곡선</text>
+<rect x="440" y="45" width="75" height="75" fill="#eef2f9" stroke="#b0bccb"/>
+<rect x="440" y="120" width="75" height="75" fill="#eef2f9" stroke="#b0bccb"/>
+<rect x="440" y="195" width="75" height="75" fill="#eef2f9" stroke="#b0bccb"/>
+<rect x="440" y="270" width="75" height="75" fill="#eef2f9" stroke="#b0bccb"/>
+<rect x="515" y="45" width="75" height="75" fill="#eef2f9" stroke="#b0bccb"/>
+<rect x="515" y="120" width="75" height="75" fill="#eef2f9" stroke="#b0bccb"/>
+<rect x="515" y="195" width="75" height="75" fill="#eef2f9" stroke="#b0bccb"/>
+<rect x="515" y="270" width="75" height="75" fill="#eef2f9" stroke="#b0bccb"/>
+<rect x="590" y="45" width="75" height="75" fill="#eef2f9" stroke="#b0bccb"/>
+<rect x="590" y="120" width="75" height="75" fill="#eef2f9" stroke="#b0bccb"/>
+<rect x="590" y="195" width="75" height="75" fill="#eef2f9" stroke="#b0bccb"/>
+<rect x="590" y="270" width="75" height="75" fill="#eef2f9" stroke="#b0bccb"/>
+<rect x="665" y="45" width="75" height="75" fill="#eef2f9" stroke="#b0bccb"/>
+<rect x="665" y="120" width="75" height="75" fill="#eef2f9" stroke="#b0bccb"/>
+<rect x="665" y="195" width="75" height="75" fill="#eef2f9" stroke="#b0bccb"/>
+<rect x="665" y="270" width="75" height="75" fill="#eef2f9" stroke="#b0bccb"/>
+<text x="485.5" y="299.5" font-size="13" fill="#1b3a6b">0</text>
+<text x="560.5" y="299.5" font-size="13" fill="#1b3a6b">1</text>
+<text x="560.5" y="224.5" font-size="13" fill="#1b3a6b">2</text>
+<text x="485.5" y="224.5" font-size="13" fill="#1b3a6b">3</text>
+<text x="485.5" y="149.5" font-size="13" fill="#1b3a6b">4</text>
+<text x="485.5" y="74.5" font-size="13" fill="#1b3a6b">5</text>
+<text x="560.5" y="74.5" font-size="13" fill="#1b3a6b">6</text>
+<text x="560.5" y="149.5" font-size="13" fill="#1b3a6b">7</text>
+<text x="635.5" y="149.5" font-size="13" fill="#1b3a6b">8</text>
+<text x="635.5" y="74.5" font-size="13" fill="#1b3a6b">9</text>
+<text x="710.5" y="74.5" font-size="13" fill="#1b3a6b">10</text>
+<text x="710.5" y="149.5" font-size="13" fill="#1b3a6b">11</text>
+<text x="710.5" y="224.5" font-size="13" fill="#1b3a6b">12</text>
+<text x="635.5" y="224.5" font-size="13" fill="#1b3a6b">13</text>
+<text x="635.5" y="299.5" font-size="13" fill="#1b3a6b">14</text>
+<text x="710.5" y="299.5" font-size="13" fill="#1b3a6b">15</text>
+<polyline fill="none" stroke="#14a38b" stroke-width="3" points="478,308 552,308 552,232 478,232 478,158 478,82 552,82 552,158 628,158 628,82 702,82 702,158 702,232 628,232 628,308 702,308"/>
+<circle cx="478" cy="308" r="4" fill="#14a38b"/>
+<circle cx="552" cy="308" r="4" fill="#14a38b"/>
+<circle cx="552" cy="232" r="4" fill="#14a38b"/>
+<circle cx="478" cy="232" r="4" fill="#14a38b"/>
+<circle cx="478" cy="158" r="4" fill="#14a38b"/>
+<circle cx="478" cy="82" r="4" fill="#14a38b"/>
+<circle cx="552" cy="82" r="4" fill="#14a38b"/>
+<circle cx="552" cy="158" r="4" fill="#14a38b"/>
+<circle cx="628" cy="158" r="4" fill="#14a38b"/>
+<circle cx="628" cy="82" r="4" fill="#14a38b"/>
+<circle cx="702" cy="82" r="4" fill="#14a38b"/>
+<circle cx="702" cy="158" r="4" fill="#14a38b"/>
+<circle cx="702" cy="232" r="4" fill="#14a38b"/>
+<circle cx="628" cy="232" r="4" fill="#14a38b"/>
+<circle cx="628" cy="308" r="4" fill="#14a38b"/>
+<circle cx="702" cy="308" r="4" fill="#14a38b"/>
+<text x="190" y="380" font-size="13" fill="#5b6b7b" text-anchor="middle">7과 8 사이처럼 큰 점프가 있다</text>
+<text x="590" y="380" font-size="13" fill="#5b6b7b" text-anchor="middle">연속한 번호는 항상 이웃 칸</text>
+</svg>

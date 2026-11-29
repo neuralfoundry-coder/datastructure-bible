@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" font-family="Pretendard, sans-serif"><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs><rect width="800" height="360" fill="white"/><circle cx="400" cy="50" r="17" fill="#222831" stroke="white" stroke-width="1.5"/>
+<text x="400" y="55.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">13</text>
+<line x1="384.04816701410914" y1="55.876991100065055" x2="225.95183298589086" y2="114.12300889993494" stroke="#c0392b" stroke-width="3"/>
+<circle cx="210" cy="120" r="17" fill="#c0392b" stroke="white" stroke-width="1.5"/>
+<text x="210" y="125.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">8</text>
+<line x1="196.31405076499274" y1="130.08438364684744" x2="128.68594923500726" y2="179.91561635315256" stroke="#5b6b7b" stroke-width="2"/>
+<circle cx="115.0" cy="190" r="17" fill="#222831" stroke="white" stroke-width="1.5"/>
+<text x="115.0" y="195.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">1</text>
+<line x1="124.5455241117335" y1="204.06708816465988" x2="152.9544758882665" y2="245.93291183534012" stroke="#c0392b" stroke-width="3"/>
+<circle cx="162.5" cy="260" r="17" fill="#c0392b" stroke="white" stroke-width="1.5"/>
+<text x="162.5" y="265.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">6</text>
+<line x1="223.68594923500726" y1="130.08438364684744" x2="291.31405076499277" y2="179.91561635315256" stroke="#5b6b7b" stroke-width="2"/>
+<circle cx="305.0" cy="190" r="17" fill="#222831" stroke="white" stroke-width="1.5"/>
+<text x="305.0" y="195.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">11</text>
+<line x1="415.95183298589086" y1="55.876991100065055" x2="574.0481670141091" y2="114.12300889993494" stroke="#c0392b" stroke-width="3"/>
+<circle cx="590" cy="120" r="17" fill="#c0392b" stroke="white" stroke-width="1.5"/>
+<text x="590" y="125.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">17</text>
+<line x1="576.3140507649928" y1="130.08438364684744" x2="508.68594923500723" y2="179.91561635315256" stroke="#5b6b7b" stroke-width="2"/>
+<circle cx="495.0" cy="190" r="17" fill="#222831" stroke="white" stroke-width="1.5"/>
+<text x="495.0" y="195.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">15</text>
+<line x1="603.6859492350072" y1="130.08438364684744" x2="671.3140507649928" y2="179.91561635315256" stroke="#5b6b7b" stroke-width="2"/>
+<circle cx="685.0" cy="190" r="17" fill="#222831" stroke="white" stroke-width="1.5"/>
+<text x="685.0" y="195.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">25</text>
+<line x1="675.4544758882665" y1="204.06708816465988" x2="647.0455241117335" y2="245.93291183534012" stroke="#c0392b" stroke-width="3"/>
+<circle cx="637.5" cy="260" r="17" fill="#c0392b" stroke="white" stroke-width="1.5"/>
+<text x="637.5" y="265.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">22</text>
+<line x1="694.5455241117335" y1="204.06708816465988" x2="722.9544758882665" y2="245.93291183534012" stroke="#c0392b" stroke-width="3"/>
+<circle cx="732.5" cy="260" r="17" fill="#c0392b" stroke="white" stroke-width="1.5"/>
+<text x="732.5" y="265.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">27</text>
+<text x="400" y="22" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">모든 루트–NIL 경로의 검은 노드 수(루트 제외, NIL 포함) = 2</text>
+<rect x="300" y="250" width="190" height="95" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<circle cx="325" cy="275" r="10" fill="#c0392b" stroke="white" stroke-width="1.5"/>
+<text x="325" y="280.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold"></text>
+<text x="345" y="280" font-size="13" fill="#1b3a6b" text-anchor="start" font-weight="normal">빨강: 자식은 모두 검정</text>
+<circle cx="325" cy="305" r="10" fill="#222831" stroke="white" stroke-width="1.5"/>
+<text x="325" y="310.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold"></text>
+<text x="345" y="310" font-size="13" fill="#1b3a6b" text-anchor="start" font-weight="normal">검정: 높이를 센다</text>
+<line x1="315" y1="333" x2="340" y2="333" stroke="#c0392b" stroke-width="3"/>
+<text x="345" y="338" font-size="13" fill="#1b3a6b" text-anchor="start" font-weight="normal">빨간 링크</text></svg>

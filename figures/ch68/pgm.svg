@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" font-family="Pretendard, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs>
+<rect width="800" height="340" fill="#fff"/>
+<text x="20" y="28" font-size="18" font-weight="bold" fill="#1b3a6b">PGM-인덱스: 조각의 첫 키를 다시 조각별 선형으로 색인한다</text>
+<g font-size="13" text-anchor="middle">
+<text x="40" y="78" fill="#5b6b7b" text-anchor="start">2층</text>
+<rect x="330" y="60" width="140" height="30" rx="5" fill="#6c3483"/><text x="400" y="80" fill="#fff">조각 1개</text>
+<text x="40" y="148" fill="#5b6b7b" text-anchor="start">1층</text>
+<rect x="150" y="130" width="120" height="30" rx="5" fill="#2e86c1"/><text x="210" y="150" fill="#fff">조각 a</text>
+<rect x="340" y="130" width="120" height="30" rx="5" fill="#2e86c1"/><text x="400" y="150" fill="#fff">조각 b</text>
+<rect x="530" y="130" width="120" height="30" rx="5" fill="#2e86c1"/><text x="590" y="150" fill="#fff">조각 c</text>
+<text x="40" y="218" fill="#5b6b7b" text-anchor="start">0층</text>
+<rect x="80" y="200" width="70" height="30" rx="5" fill="#14a38b"/><rect x="160" y="200" width="70" height="30" rx="5" fill="#14a38b"/><rect x="240" y="200" width="70" height="30" rx="5" fill="#14a38b"/>
+<rect x="320" y="200" width="70" height="30" rx="5" fill="#14a38b"/><rect x="400" y="200" width="70" height="30" rx="5" fill="#14a38b"/><rect x="480" y="200" width="70" height="30" rx="5" fill="#14a38b"/>
+<rect x="560" y="200" width="70" height="30" rx="5" fill="#14a38b"/><rect x="640" y="200" width="70" height="30" rx="5" fill="#14a38b"/>
+<text x="40" y="288" fill="#5b6b7b" text-anchor="start">키</text>
+<rect x="80" y="270" width="630" height="30" fill="#eef2f9" stroke="#5b6b7b"/>
+<text x="395" y="290" fill="#1b3a6b">정렬된 키 n개(ε가 클수록 조각 하나가 더 많은 키를 덮는다)</text>
+</g>
+<g stroke="#5b6b7b" stroke-width="1.5" fill="none">
+<line x1="400" y1="90" x2="210" y2="128" marker-end="url(#a)"/><line x1="400" y1="90" x2="400" y2="128" marker-end="url(#a)"/><line x1="400" y1="90" x2="590" y2="128" marker-end="url(#a)"/>
+<line x1="210" y1="160" x2="115" y2="198" marker-end="url(#a)"/><line x1="210" y1="160" x2="195" y2="198" marker-end="url(#a)"/><line x1="210" y1="160" x2="275" y2="198" marker-end="url(#a)"/>
+<line x1="400" y1="160" x2="355" y2="198" marker-end="url(#a)"/><line x1="400" y1="160" x2="435" y2="198" marker-end="url(#a)"/><line x1="400" y1="160" x2="515" y2="198" marker-end="url(#a)"/>
+<line x1="590" y1="160" x2="595" y2="198" marker-end="url(#a)"/><line x1="590" y1="160" x2="675" y2="198" marker-end="url(#a)"/>
+</g>
+<text x="20" y="328" font-size="13" fill="#1b3a6b">층마다 "예측 ± ε 범위 이진 탐색" 한 번. 높이는 O(log_c m) — c는 조각이 덮는 평균 점 수, m은 0층 조각 수.</text>
+</svg>

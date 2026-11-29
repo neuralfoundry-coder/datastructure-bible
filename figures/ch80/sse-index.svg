@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" font-family="Pretendard, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs>
+<rect width="800" height="380" fill="#fff"/>
+<text x="400" y="26" text-anchor="middle" font-size="18" font-weight="bold" fill="#1b3a6b">검색 가능 암호화 색인: 서버는 꼬리표와 가린 값만 본다</text>
+<g font-size="13">
+<rect x="20" y="50" width="230" height="300" rx="8" fill="#eef2f9" stroke="#1b3a6b"/>
+<text x="135" y="74" text-anchor="middle" font-weight="bold" fill="#1b3a6b">클라이언트(키 K 보유)</text>
+<text x="35" y="102" fill="#1b3a6b">평문 역색인</text>
+<text x="35" y="124" fill="#5b6b7b">rust: 1, 4, 9</text>
+<text x="35" y="144" fill="#5b6b7b">merkle: 4</text>
+<text x="35" y="164" fill="#5b6b7b">oram: 2, 3, 5, 7, 11</text>
+<text x="35" y="198" fill="#1b3a6b">토큰 t(w) = (KL, KV)</text>
+<text x="35" y="218" fill="#5b6b7b">KL = HMAC(K, "L" || w)</text>
+<text x="35" y="238" fill="#5b6b7b">KV = HMAC(K, "V" || w)</text>
+<text x="35" y="272" fill="#1b3a6b">i번째 항목</text>
+<text x="35" y="292" fill="#5b6b7b">꼬리표 = HMAC(KL, i)</text>
+<text x="35" y="312" fill="#5b6b7b">값 = id XOR HMAC(KV, i)</text>
+</g>
+<g font-size="12">
+<rect x="520" y="50" width="260" height="300" rx="8" fill="#fff" stroke="#5b6b7b"/>
+<text x="650" y="74" text-anchor="middle" font-size="13" font-weight="bold" fill="#1b3a6b">서버의 암호화된 사전</text>
+<text x="545" y="98" fill="#5b6b7b">꼬리표(32바이트)</text><text x="700" y="98" fill="#5b6b7b">값(8바이트)</text>
+<rect x="540" y="108" width="220" height="22" fill="#d9611c"/><text x="550" y="123" fill="#fff">3f9a…c1</text><text x="700" y="123" fill="#fff">71e0…</text>
+<rect x="540" y="134" width="220" height="22" fill="#eef2f9"/><text x="550" y="149" fill="#5b6b7b">08b2…7d</text><text x="700" y="149" fill="#5b6b7b">c4a9…</text>
+<rect x="540" y="160" width="220" height="22" fill="#d9611c"/><text x="550" y="175" fill="#fff">e5d0…42</text><text x="700" y="175" fill="#fff">1b77…</text>
+<rect x="540" y="186" width="220" height="22" fill="#eef2f9"/><text x="550" y="201" fill="#5b6b7b">9c11…aa</text><text x="700" y="201" fill="#5b6b7b">5e02…</text>
+<rect x="540" y="212" width="220" height="22" fill="#d9611c"/><text x="550" y="227" fill="#fff">27f4…0e</text><text x="700" y="227" fill="#fff">a930…</text>
+<rect x="540" y="238" width="220" height="22" fill="#eef2f9"/><text x="550" y="253" fill="#5b6b7b">… 9개 항목, 무작위 순서</text>
+<text x="650" y="290" text-anchor="middle" font-size="13" fill="#d9611c">주황 = "rust" 질의로 열린 칸</text>
+<text x="650" y="312" text-anchor="middle" font-size="12" fill="#5b6b7b">질의 전에는 어느 칸이 어느</text>
+<text x="650" y="330" text-anchor="middle" font-size="12" fill="#5b6b7b">키워드인지 구분할 수 없다</text>
+</g>
+<path d="M252,170 L518,170" stroke="#1b3a6b" stroke-width="2" marker-end="url(#a)"/>
+<text x="385" y="160" text-anchor="middle" font-size="13" fill="#1b3a6b">검색: t("rust")만 보냄</text>
+<path d="M518,230 L252,230" stroke="#14a38b" stroke-width="2" marker-end="url(#a)"/>
+<text x="385" y="250" text-anchor="middle" font-size="13" fill="#14a38b">i = 0, 1, 2의 값을 풀면 1, 4, 9</text>
+<text x="385" y="290" text-anchor="middle" font-size="12" fill="#d9611c">누설: 같은 토큰이 다시 오면</text>
+<text x="385" y="308" text-anchor="middle" font-size="12" fill="#d9611c">같은 질의임을 안다(검색 패턴)</text>
+</svg>

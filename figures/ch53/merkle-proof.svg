@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 450" font-family="Pretendard, sans-serif"><defs><marker id="aP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1b3a6b"/></marker><marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14a38b"/></marker><marker id="aO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker><marker id="aB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e86c1"/></marker><marker id="aY" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b7950b"/></marker><marker id="aV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6c3483"/></marker><marker id="aL" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#eef2f9"/></marker><marker id="aK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs><rect width="880" height="450" fill="white"/><text x="440" y="30" font-size="16" fill="#1b3a6b" text-anchor="middle" font-weight="bold">잎 d2의 포함 증명: 형제 해시 3개(주황)만 있으면 루트를 다시 계산한다</text>
+<line x1="440.0" y1="90" x2="220.0" y2="145" stroke="#5b6b7b" stroke-width="1.6"/>
+<line x1="440.0" y1="90" x2="660.0" y2="145" stroke="#5b6b7b" stroke-width="1.6"/>
+<line x1="220.0" y1="185" x2="110.0" y2="240" stroke="#5b6b7b" stroke-width="1.6"/>
+<line x1="220.0" y1="185" x2="330.0" y2="240" stroke="#5b6b7b" stroke-width="1.6"/>
+<line x1="660.0" y1="185" x2="550.0" y2="240" stroke="#5b6b7b" stroke-width="1.6"/>
+<line x1="660.0" y1="185" x2="770.0" y2="240" stroke="#5b6b7b" stroke-width="1.6"/>
+<line x1="110.0" y1="280" x2="55.0" y2="335" stroke="#5b6b7b" stroke-width="1.6"/>
+<line x1="110.0" y1="280" x2="165.0" y2="335" stroke="#5b6b7b" stroke-width="1.6"/>
+<line x1="330.0" y1="280" x2="275.0" y2="335" stroke="#5b6b7b" stroke-width="1.6"/>
+<line x1="330.0" y1="280" x2="385.0" y2="335" stroke="#5b6b7b" stroke-width="1.6"/>
+<line x1="550.0" y1="280" x2="495.0" y2="335" stroke="#5b6b7b" stroke-width="1.6"/>
+<line x1="550.0" y1="280" x2="605.0" y2="335" stroke="#5b6b7b" stroke-width="1.6"/>
+<line x1="770.0" y1="280" x2="715.0" y2="335" stroke="#5b6b7b" stroke-width="1.6"/>
+<line x1="770.0" y1="280" x2="825.0" y2="335" stroke="#5b6b7b" stroke-width="1.6"/>
+<rect x="402.0" y="50" width="76" height="40" rx="6" fill="#d5f2ec" stroke="#14a38b" stroke-width="1.5"/>
+<text x="440.0" y="75.25" font-size="15" fill="#1b3a6b" text-anchor="middle">루트</text>
+<rect x="182.0" y="145" width="76" height="40" rx="6" fill="#d5f2ec" stroke="#14a38b" stroke-width="1.5"/>
+<text x="220.0" y="170.25" font-size="15" fill="#1b3a6b" text-anchor="middle">h10</text>
+<rect x="622.0" y="145" width="76" height="40" rx="6" fill="#fdebe0" stroke="#d9611c" stroke-width="1.5"/>
+<text x="660.0" y="170.25" font-size="15" fill="#1b3a6b" text-anchor="middle">h11</text>
+<rect x="72.0" y="240" width="76" height="40" rx="6" fill="#fdebe0" stroke="#d9611c" stroke-width="1.5"/>
+<text x="110.0" y="265.25" font-size="15" fill="#1b3a6b" text-anchor="middle">h20</text>
+<rect x="292.0" y="240" width="76" height="40" rx="6" fill="#d5f2ec" stroke="#14a38b" stroke-width="1.5"/>
+<text x="330.0" y="265.25" font-size="15" fill="#1b3a6b" text-anchor="middle">h21</text>
+<rect x="512.0" y="240" width="76" height="40" rx="6" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="550.0" y="265.25" font-size="15" fill="#1b3a6b" text-anchor="middle">h22</text>
+<rect x="732.0" y="240" width="76" height="40" rx="6" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="770.0" y="265.25" font-size="15" fill="#1b3a6b" text-anchor="middle">h23</text>
+<rect x="17.0" y="335" width="76" height="40" rx="6" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="55.0" y="360.25" font-size="15" fill="#1b3a6b" text-anchor="middle">d0</text>
+<rect x="127.0" y="335" width="76" height="40" rx="6" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="165.0" y="360.25" font-size="15" fill="#1b3a6b" text-anchor="middle">d1</text>
+<rect x="237.0" y="335" width="76" height="40" rx="6" fill="#d5f2ec" stroke="#14a38b" stroke-width="1.5"/>
+<text x="275.0" y="360.25" font-size="15" fill="#1b3a6b" text-anchor="middle">d2</text>
+<rect x="347.0" y="335" width="76" height="40" rx="6" fill="#fdebe0" stroke="#d9611c" stroke-width="1.5"/>
+<text x="385.0" y="360.25" font-size="15" fill="#1b3a6b" text-anchor="middle">d3</text>
+<rect x="457.0" y="335" width="76" height="40" rx="6" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="495.0" y="360.25" font-size="15" fill="#1b3a6b" text-anchor="middle">d4</text>
+<rect x="567.0" y="335" width="76" height="40" rx="6" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="605.0" y="360.25" font-size="15" fill="#1b3a6b" text-anchor="middle">d5</text>
+<rect x="677.0" y="335" width="76" height="40" rx="6" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="715.0" y="360.25" font-size="15" fill="#1b3a6b" text-anchor="middle">d6</text>
+<rect x="787.0" y="335" width="76" height="40" rx="6" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="825.0" y="360.25" font-size="15" fill="#1b3a6b" text-anchor="middle">d7</text>
+<rect x="60" y="410" width="22" height="16" rx="6" fill="#d5f2ec" stroke="#14a38b" stroke-width="1.5"/>
+<text x="90" y="424" font-size="13" fill="#14a38b" text-anchor="start">검증자가 계산하는 경로</text>
+<rect x="300" y="410" width="22" height="16" rx="6" fill="#fdebe0" stroke="#d9611c" stroke-width="1.5"/>
+<text x="330" y="424" font-size="13" fill="#d9611c" text-anchor="start">증명에 담기는 형제 해시</text>
+<rect x="560" y="410" width="22" height="16" rx="6" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="590" y="424" font-size="13" fill="#5b6b7b" text-anchor="start">필요 없음</text></svg>

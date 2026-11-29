@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" font-family="Pretendard, sans-serif"><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs><rect width="900" height="330" fill="white"/><text x="450" y="24" font-size="15" fill="#1b3a6b" text-anchor="middle" font-weight="bold">B-트리 분할 (t = 3, 노드당 최대 5키): 가득 찬 자식을 내려가기 전에 나눈다</text>
+<rect x="140" y="60" width="68" height="32" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="157.0" y="81" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">G</text>
+<line x1="174" y1="60" x2="174" y2="92" stroke="#1b3a6b" stroke-width="1"/>
+<text x="191.0" y="81" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">M</text>
+<rect x="20" y="150" width="68" height="32" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="37.0" y="171" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">A</text>
+<line x1="54" y1="150" x2="54" y2="182" stroke="#1b3a6b" stroke-width="1"/>
+<text x="71.0" y="171" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">C</text>
+<rect x="120" y="150" width="170" height="32" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="137.0" y="171" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">H</text>
+<line x1="154" y1="150" x2="154" y2="182" stroke="#1b3a6b" stroke-width="1"/>
+<text x="171.0" y="171" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">J</text>
+<line x1="188" y1="150" x2="188" y2="182" stroke="#1b3a6b" stroke-width="1"/>
+<text x="205.0" y="171" font-size="14" fill="#d9611c" text-anchor="middle" font-weight="bold">K</text>
+<line x1="222" y1="150" x2="222" y2="182" stroke="#1b3a6b" stroke-width="1"/>
+<text x="239.0" y="171" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">L</text>
+<line x1="256" y1="150" x2="256" y2="182" stroke="#1b3a6b" stroke-width="1"/>
+<text x="273.0" y="171" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">N</text>
+<rect x="320" y="150" width="68" height="32" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="337.0" y="171" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">P</text>
+<line x1="354" y1="150" x2="354" y2="182" stroke="#1b3a6b" stroke-width="1"/>
+<text x="371.0" y="171" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">T</text>
+<line x1="140" y1="92" x2="54.0" y2="150" stroke="#5b6b7b" stroke-width="1.5"/>
+<line x1="174" y1="92" x2="205.0" y2="150" stroke="#5b6b7b" stroke-width="1.5"/>
+<line x1="208" y1="92" x2="354.0" y2="150" stroke="#5b6b7b" stroke-width="1.5"/>
+<line x1="420" y1="165" x2="500" y2="165" stroke="#5b6b7b" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="460.0" y="155" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">split_child</text>
+<rect x="600" y="60" width="102" height="32" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="617.0" y="81" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">G</text>
+<line x1="634" y1="60" x2="634" y2="92" stroke="#1b3a6b" stroke-width="1"/>
+<text x="651.0" y="81" font-size="14" fill="#d9611c" text-anchor="middle" font-weight="bold">K</text>
+<line x1="668" y1="60" x2="668" y2="92" stroke="#1b3a6b" stroke-width="1"/>
+<text x="685.0" y="81" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">M</text>
+<rect x="520" y="150" width="68" height="32" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="537.0" y="171" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">A</text>
+<line x1="554" y1="150" x2="554" y2="182" stroke="#1b3a6b" stroke-width="1"/>
+<text x="571.0" y="171" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">C</text>
+<rect x="600" y="150" width="68" height="32" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="617.0" y="171" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">H</text>
+<line x1="634" y1="150" x2="634" y2="182" stroke="#1b3a6b" stroke-width="1"/>
+<text x="651.0" y="171" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">J</text>
+<rect x="685" y="150" width="68" height="32" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="702.0" y="171" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">L</text>
+<line x1="719" y1="150" x2="719" y2="182" stroke="#1b3a6b" stroke-width="1"/>
+<text x="736.0" y="171" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">N</text>
+<rect x="780" y="150" width="68" height="32" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="797.0" y="171" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">P</text>
+<line x1="814" y1="150" x2="814" y2="182" stroke="#1b3a6b" stroke-width="1"/>
+<text x="831.0" y="171" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">T</text>
+<line x1="600" y1="92" x2="554.0" y2="150" stroke="#5b6b7b" stroke-width="1.5"/>
+<line x1="634" y1="92" x2="634.0" y2="150" stroke="#5b6b7b" stroke-width="1.5"/>
+<line x1="668" y1="92" x2="719.0" y2="150" stroke="#5b6b7b" stroke-width="1.5"/>
+<line x1="702" y1="92" x2="814.0" y2="150" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="450" y="250" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">가운데 키 K가 부모로 올라가고, 나머지는 t-1 = 2개씩 두 노드로 나뉜다</text>
+<text x="450" y="280" font-size="13" fill="#d9611c" text-anchor="middle" font-weight="normal">루트가 가득 차면 새 루트를 만든다: 트리는 아래가 아니라 위로 자란다</text></svg>

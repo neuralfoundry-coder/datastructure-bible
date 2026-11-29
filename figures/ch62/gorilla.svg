@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" font-family="Pretendard, sans-serif"><defs><marker id="amain" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b3a6b"/></marker><marker id="aacc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14a38b"/></marker><marker id="aorg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker><marker id="ablue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e86c1"/></marker><marker id="ayel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b7950b"/></marker><marker id="apur" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6c3483"/></marker><marker id="abg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#eef2f9"/></marker><marker id="agray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs><rect width="900" height="440" fill="white"/>
+<text x="450.0" y="26" font-size="15" fill="#1b3a6b" text-anchor="middle" font-weight="bold">고릴라 압축: 타임스탬프는 델타의 델타, 값은 XOR</text>
+<rect x="40" y="50" width="105" height="26" rx="0" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="92.5" y="66.85" font-size="11" fill="#1b3a6b" text-anchor="middle">시각</text>
+<rect x="145" y="50" width="105" height="26" rx="0" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="197.5" y="66.85" font-size="11" fill="#1b3a6b" text-anchor="middle">델타</text>
+<rect x="250" y="50" width="105" height="26" rx="0" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="302.5" y="66.85" font-size="11" fill="#1b3a6b" text-anchor="middle">델타의 델타</text>
+<rect x="355" y="50" width="105" height="26" rx="0" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="407.5" y="66.85" font-size="11" fill="#1b3a6b" text-anchor="middle">부호</text>
+<rect x="40" y="76" width="105" height="26" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="92.5" y="92.85" font-size="11" fill="#5b6b7b" text-anchor="middle">10:00:00</text>
+<rect x="145" y="76" width="105" height="26" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="197.5" y="92.85" font-size="11" fill="#5b6b7b" text-anchor="middle">—</text>
+<rect x="250" y="76" width="105" height="26" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="302.5" y="92.85" font-size="11" fill="#5b6b7b" text-anchor="middle">—</text>
+<rect x="355" y="76" width="105" height="26" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="407.5" y="92.85" font-size="11" fill="#5b6b7b" text-anchor="middle">64비트</text>
+<rect x="40" y="102" width="105" height="26" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="92.5" y="118.85" font-size="11" fill="#5b6b7b" text-anchor="middle">10:01:00</text>
+<rect x="145" y="102" width="105" height="26" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="197.5" y="118.85" font-size="11" fill="#5b6b7b" text-anchor="middle">60</text>
+<rect x="250" y="102" width="105" height="26" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="302.5" y="118.85" font-size="11" fill="#5b6b7b" text-anchor="middle">—</text>
+<rect x="355" y="102" width="105" height="26" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="407.5" y="118.85" font-size="11" fill="#5b6b7b" text-anchor="middle">64비트 델타</text>
+<rect x="40" y="128" width="105" height="26" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="92.5" y="144.85" font-size="11" fill="#5b6b7b" text-anchor="middle">10:02:00</text>
+<rect x="145" y="128" width="105" height="26" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="197.5" y="144.85" font-size="11" fill="#5b6b7b" text-anchor="middle">60</text>
+<rect x="250" y="128" width="105" height="26" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="302.5" y="144.85" font-size="11" fill="#5b6b7b" text-anchor="middle">0</text>
+<rect x="355" y="128" width="105" height="26" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="407.5" y="144.85" font-size="11" fill="#5b6b7b" text-anchor="middle">'0' 1비트</text>
+<rect x="40" y="154" width="105" height="26" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="92.5" y="170.85" font-size="11" fill="#5b6b7b" text-anchor="middle">10:03:01</text>
+<rect x="145" y="154" width="105" height="26" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="197.5" y="170.85" font-size="11" fill="#5b6b7b" text-anchor="middle">61</text>
+<rect x="250" y="154" width="105" height="26" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="302.5" y="170.85" font-size="11" fill="#5b6b7b" text-anchor="middle">+1</text>
+<rect x="355" y="154" width="105" height="26" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="407.5" y="170.85" font-size="11" fill="#5b6b7b" text-anchor="middle">'10'+7비트</text>
+<rect x="40" y="180" width="105" height="26" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="92.5" y="196.85" font-size="11" fill="#5b6b7b" text-anchor="middle">10:04:00</text>
+<rect x="145" y="180" width="105" height="26" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="197.5" y="196.85" font-size="11" fill="#5b6b7b" text-anchor="middle">59</text>
+<rect x="250" y="180" width="105" height="26" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="302.5" y="196.85" font-size="11" fill="#5b6b7b" text-anchor="middle">-2</text>
+<rect x="355" y="180" width="105" height="26" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="407.5" y="196.85" font-size="11" fill="#5b6b7b" text-anchor="middle">'10'+7비트</text>
+<text x="250" y="230" font-size="12" fill="#14a38b" text-anchor="middle">규칙적인 간격이면 대부분 1비트</text>
+<text x="660" y="62" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="bold">값 XOR (앞 값과)</text>
+<text x="500" y="94" font-size="11" fill="#1b3a6b" text-anchor="start">12.0</text>
+<rect x="540" y="80" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="550" y="80" width="10" height="18" rx="0" fill="#fbe9df" stroke="#d9611c" stroke-width="1.5"/>
+<rect x="560" y="80" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="570" y="80" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="580" y="80" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="590" y="80" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="600" y="80" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="610" y="80" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="620" y="80" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="630" y="80" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="640" y="80" width="10" height="18" rx="0" fill="#fbe9df" stroke="#d9611c" stroke-width="1.5"/>
+<rect x="650" y="80" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="660" y="80" width="10" height="18" rx="0" fill="#fbe9df" stroke="#d9611c" stroke-width="1.5"/>
+<rect x="670" y="80" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="680" y="80" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="690" y="80" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="700" y="80" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="710" y="80" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="720" y="80" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="730" y="80" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="740" y="80" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="750" y="80" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="760" y="80" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="770" y="80" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="780" y="80" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="790" y="80" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="800" y="80" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="810" y="80" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="820" y="80" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="830" y="80" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="840" y="80" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="850" y="80" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="500" y="118" font-size="11" fill="#1b3a6b" text-anchor="start">24.0</text>
+<rect x="540" y="104" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="550" y="104" width="10" height="18" rx="0" fill="#fbe9df" stroke="#d9611c" stroke-width="1.5"/>
+<rect x="560" y="104" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="570" y="104" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="580" y="104" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="590" y="104" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="600" y="104" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="610" y="104" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="620" y="104" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="630" y="104" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="640" y="104" width="10" height="18" rx="0" fill="#fbe9df" stroke="#d9611c" stroke-width="1.5"/>
+<rect x="650" y="104" width="10" height="18" rx="0" fill="#fbe9df" stroke="#d9611c" stroke-width="1.5"/>
+<rect x="660" y="104" width="10" height="18" rx="0" fill="#fbe9df" stroke="#d9611c" stroke-width="1.5"/>
+<rect x="670" y="104" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="680" y="104" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="690" y="104" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="700" y="104" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="710" y="104" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="720" y="104" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="730" y="104" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="740" y="104" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="750" y="104" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="760" y="104" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="770" y="104" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="780" y="104" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="790" y="104" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="800" y="104" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="810" y="104" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="820" y="104" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="830" y="104" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="840" y="104" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="850" y="104" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="500" y="142" font-size="11" fill="#1b3a6b" text-anchor="start">15.0</text>
+<rect x="540" y="128" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="550" y="128" width="10" height="18" rx="0" fill="#fbe9df" stroke="#d9611c" stroke-width="1.5"/>
+<rect x="560" y="128" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="570" y="128" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="580" y="128" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="590" y="128" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="600" y="128" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="610" y="128" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="620" y="128" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="630" y="128" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="640" y="128" width="10" height="18" rx="0" fill="#fbe9df" stroke="#d9611c" stroke-width="1.5"/>
+<rect x="650" y="128" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="660" y="128" width="10" height="18" rx="0" fill="#fbe9df" stroke="#d9611c" stroke-width="1.5"/>
+<rect x="670" y="128" width="10" height="18" rx="0" fill="#fbe9df" stroke="#d9611c" stroke-width="1.5"/>
+<rect x="680" y="128" width="10" height="18" rx="0" fill="#fbe9df" stroke="#d9611c" stroke-width="1.5"/>
+<rect x="690" y="128" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="700" y="128" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="710" y="128" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="720" y="128" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="730" y="128" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="740" y="128" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="750" y="128" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="760" y="128" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="770" y="128" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="780" y="128" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="790" y="128" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="800" y="128" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="810" y="128" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="820" y="128" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="830" y="128" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="840" y="128" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="850" y="128" width="10" height="18" rx="0" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="500" y="166" font-size="11" fill="#14a38b" text-anchor="start">XOR</text>
+<rect x="540" y="152" width="10" height="18" rx="0" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<rect x="550" y="152" width="10" height="18" rx="0" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<rect x="560" y="152" width="10" height="18" rx="0" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<rect x="570" y="152" width="10" height="18" rx="0" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<rect x="580" y="152" width="10" height="18" rx="0" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<rect x="590" y="152" width="10" height="18" rx="0" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<rect x="600" y="152" width="10" height="18" rx="0" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<rect x="610" y="152" width="10" height="18" rx="0" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<rect x="620" y="152" width="10" height="18" rx="0" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<rect x="630" y="152" width="10" height="18" rx="0" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<rect x="640" y="152" width="10" height="18" rx="0" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<rect x="650" y="152" width="10" height="18" rx="0" fill="#14a38b" stroke="#14a38b" stroke-width="1.5"/>
+<rect x="660" y="152" width="10" height="18" rx="0" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<rect x="670" y="152" width="10" height="18" rx="0" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<rect x="680" y="152" width="10" height="18" rx="0" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<rect x="690" y="152" width="10" height="18" rx="0" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<rect x="700" y="152" width="10" height="18" rx="0" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<rect x="710" y="152" width="10" height="18" rx="0" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<rect x="720" y="152" width="10" height="18" rx="0" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<rect x="730" y="152" width="10" height="18" rx="0" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<rect x="740" y="152" width="10" height="18" rx="0" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<rect x="750" y="152" width="10" height="18" rx="0" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<rect x="760" y="152" width="10" height="18" rx="0" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<rect x="770" y="152" width="10" height="18" rx="0" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<rect x="780" y="152" width="10" height="18" rx="0" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<rect x="790" y="152" width="10" height="18" rx="0" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<rect x="800" y="152" width="10" height="18" rx="0" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<rect x="810" y="152" width="10" height="18" rx="0" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<rect x="820" y="152" width="10" height="18" rx="0" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<rect x="830" y="152" width="10" height="18" rx="0" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<rect x="840" y="152" width="10" height="18" rx="0" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<rect x="850" y="152" width="10" height="18" rx="0" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<text x="700" y="192" font-size="11" fill="#5b6b7b" text-anchor="middle">상위 32비트만 표시. XOR의 앞뒤 0을 빼고 가운데 의미 비트만 쓴다.</text>
+<rect x="40" y="270" width="820" height="150" rx="6" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="450" y="295" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="bold">값 부호화 규칙</text>
+<text x="70" y="322" font-size="12" fill="#1b3a6b" text-anchor="start">XOR = 0 (같은 값): '0' 한 비트</text>
+<text x="70" y="346" font-size="12" fill="#1b3a6b" text-anchor="start">의미 비트가 앞 창(선행 0, 후행 0) 안에 들어감: '10' + 창 크기만큼 비트</text>
+<text x="70" y="370" font-size="12" fill="#1b3a6b" text-anchor="start">새 창이 필요: '11' + 선행 0 개수(5비트) + 의미 비트 수(6비트) + 의미 비트</text>
+<text x="70" y="394" font-size="12" fill="#1b3a6b" text-anchor="start">논문 보고: 점 하나(16바이트)가 평균 약 1.37바이트로 줄었다</text></svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="Pretendard, sans-serif">
+<rect width="760" height="380" fill="#fff"/>
+<text x="100" y="28" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">시작</text>
+<text x="100" y="48" font-size="13" fill="#5b6b7b" text-anchor="middle">[sp, ep) = [0, 7)</text>
+<rect x="20" y="62" width="165" height="32" rx="4" fill="#14a38b" opacity="1"/>
+<text x="32" y="84" font-size="16" fill="#fff" font-family="Menlo, monospace" textLength="133">$banana</text>
+<rect x="20" y="100" width="165" height="32" rx="4" fill="#14a38b" opacity="1"/>
+<text x="32" y="122" font-size="16" fill="#fff" font-family="Menlo, monospace" textLength="133">a$banan</text>
+<rect x="20" y="138" width="165" height="32" rx="4" fill="#14a38b" opacity="1"/>
+<text x="32" y="160" font-size="16" fill="#fff" font-family="Menlo, monospace" textLength="133">ana$ban</text>
+<rect x="20" y="176" width="165" height="32" rx="4" fill="#14a38b" opacity="1"/>
+<text x="32" y="198" font-size="16" fill="#fff" font-family="Menlo, monospace" textLength="133">anana$b</text>
+<rect x="20" y="214" width="165" height="32" rx="4" fill="#14a38b" opacity="1"/>
+<text x="32" y="236" font-size="16" fill="#fff" font-family="Menlo, monospace" textLength="133">banana$</text>
+<rect x="20" y="252" width="165" height="32" rx="4" fill="#14a38b" opacity="1"/>
+<text x="32" y="274" font-size="16" fill="#fff" font-family="Menlo, monospace" textLength="133">na$bana</text>
+<rect x="20" y="290" width="165" height="32" rx="4" fill="#14a38b" opacity="1"/>
+<text x="32" y="312" font-size="16" fill="#fff" font-family="Menlo, monospace" textLength="133">nana$ba</text>
+<text x="285" y="28" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">'a' 읽음</text>
+<text x="285" y="48" font-size="13" fill="#5b6b7b" text-anchor="middle">[sp, ep) = [1, 4)</text>
+<rect x="205" y="62" width="165" height="32" rx="4" fill="#eef2f9" opacity="0.8"/>
+<text x="217" y="84" font-size="16" fill="#5b6b7b" font-family="Menlo, monospace" textLength="133">$banana</text>
+<rect x="205" y="100" width="165" height="32" rx="4" fill="#14a38b" opacity="1"/>
+<text x="217" y="122" font-size="16" fill="#fff" font-family="Menlo, monospace" textLength="133">a$banan</text>
+<rect x="205" y="138" width="165" height="32" rx="4" fill="#14a38b" opacity="1"/>
+<text x="217" y="160" font-size="16" fill="#fff" font-family="Menlo, monospace" textLength="133">ana$ban</text>
+<rect x="205" y="176" width="165" height="32" rx="4" fill="#14a38b" opacity="1"/>
+<text x="217" y="198" font-size="16" fill="#fff" font-family="Menlo, monospace" textLength="133">anana$b</text>
+<rect x="205" y="214" width="165" height="32" rx="4" fill="#eef2f9" opacity="0.8"/>
+<text x="217" y="236" font-size="16" fill="#5b6b7b" font-family="Menlo, monospace" textLength="133">banana$</text>
+<rect x="205" y="252" width="165" height="32" rx="4" fill="#eef2f9" opacity="0.8"/>
+<text x="217" y="274" font-size="16" fill="#5b6b7b" font-family="Menlo, monospace" textLength="133">na$bana</text>
+<rect x="205" y="290" width="165" height="32" rx="4" fill="#eef2f9" opacity="0.8"/>
+<text x="217" y="312" font-size="16" fill="#5b6b7b" font-family="Menlo, monospace" textLength="133">nana$ba</text>
+<text x="470" y="28" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">'n' 읽음</text>
+<text x="470" y="48" font-size="13" fill="#5b6b7b" text-anchor="middle">[sp, ep) = [5, 7)</text>
+<rect x="390" y="62" width="165" height="32" rx="4" fill="#eef2f9" opacity="0.8"/>
+<text x="402" y="84" font-size="16" fill="#5b6b7b" font-family="Menlo, monospace" textLength="133">$banana</text>
+<rect x="390" y="100" width="165" height="32" rx="4" fill="#eef2f9" opacity="0.8"/>
+<text x="402" y="122" font-size="16" fill="#5b6b7b" font-family="Menlo, monospace" textLength="133">a$banan</text>
+<rect x="390" y="138" width="165" height="32" rx="4" fill="#eef2f9" opacity="0.8"/>
+<text x="402" y="160" font-size="16" fill="#5b6b7b" font-family="Menlo, monospace" textLength="133">ana$ban</text>
+<rect x="390" y="176" width="165" height="32" rx="4" fill="#eef2f9" opacity="0.8"/>
+<text x="402" y="198" font-size="16" fill="#5b6b7b" font-family="Menlo, monospace" textLength="133">anana$b</text>
+<rect x="390" y="214" width="165" height="32" rx="4" fill="#eef2f9" opacity="0.8"/>
+<text x="402" y="236" font-size="16" fill="#5b6b7b" font-family="Menlo, monospace" textLength="133">banana$</text>
+<rect x="390" y="252" width="165" height="32" rx="4" fill="#14a38b" opacity="1"/>
+<text x="402" y="274" font-size="16" fill="#fff" font-family="Menlo, monospace" textLength="133">na$bana</text>
+<rect x="390" y="290" width="165" height="32" rx="4" fill="#14a38b" opacity="1"/>
+<text x="402" y="312" font-size="16" fill="#fff" font-family="Menlo, monospace" textLength="133">nana$ba</text>
+<text x="655" y="28" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">'a' 읽음</text>
+<text x="655" y="48" font-size="13" fill="#5b6b7b" text-anchor="middle">[sp, ep) = [2, 4)</text>
+<rect x="575" y="62" width="165" height="32" rx="4" fill="#eef2f9" opacity="0.8"/>
+<text x="587" y="84" font-size="16" fill="#5b6b7b" font-family="Menlo, monospace" textLength="133">$banana</text>
+<rect x="575" y="100" width="165" height="32" rx="4" fill="#eef2f9" opacity="0.8"/>
+<text x="587" y="122" font-size="16" fill="#5b6b7b" font-family="Menlo, monospace" textLength="133">a$banan</text>
+<rect x="575" y="138" width="165" height="32" rx="4" fill="#14a38b" opacity="1"/>
+<text x="587" y="160" font-size="16" fill="#fff" font-family="Menlo, monospace" textLength="133">ana$ban</text>
+<rect x="575" y="176" width="165" height="32" rx="4" fill="#14a38b" opacity="1"/>
+<text x="587" y="198" font-size="16" fill="#fff" font-family="Menlo, monospace" textLength="133">anana$b</text>
+<rect x="575" y="214" width="165" height="32" rx="4" fill="#eef2f9" opacity="0.8"/>
+<text x="587" y="236" font-size="16" fill="#5b6b7b" font-family="Menlo, monospace" textLength="133">banana$</text>
+<rect x="575" y="252" width="165" height="32" rx="4" fill="#eef2f9" opacity="0.8"/>
+<text x="587" y="274" font-size="16" fill="#5b6b7b" font-family="Menlo, monospace" textLength="133">na$bana</text>
+<rect x="575" y="290" width="165" height="32" rx="4" fill="#eef2f9" opacity="0.8"/>
+<text x="587" y="312" font-size="16" fill="#5b6b7b" font-family="Menlo, monospace" textLength="133">nana$ba</text>
+<text x="380" y="345" font-size="14" fill="#1b3a6b" text-anchor="middle">패턴 ana를 뒤에서부터 읽는다: 구간 = C[x] + rank(x, sp) ... C[x] + rank(x, ep)</text>
+<text x="380" y="368" font-size="13" fill="#5b6b7b" text-anchor="middle">C: $=0, a=1, b=4, n=5 / 마지막 구간의 두 행(SA 3, 1)이 ana의 출현 위치</text>
+</svg>

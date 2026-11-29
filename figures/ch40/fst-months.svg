@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" font-family="Pretendard, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1b3a6b"/></marker>
+  </defs>
+  <rect width="800" height="380" fill="#ffffff"/>
+  <rect x="10" y="10" width="560" height="360" rx="10" fill="#eef2f9"/>
+  <text x="290" y="38" text-anchor="middle" font-size="17" font-weight="bold" fill="#1b3a6b">달 이름을 날수로 바꾸는 FST (간선 = 글자/출력)</text>
+  <g stroke="#1b3a6b" stroke-width="2" fill="none" marker-end="url(#a)">
+    <line x1="76" y1="196" x2="146" y2="132"/>
+    <line x1="76" y1="214" x2="146" y2="288"/>
+    <line x1="182" y1="112" x2="262" y2="80"/>
+    <line x1="184" y1="126" x2="262" y2="166"/>
+    <path d="M298,72 Q420,60 482,178"/>
+    <path d="M298,170 Q400,150 480,190"/>
+    <path d="M298,180 Q400,220 480,200"/>
+    <line x1="184" y1="300" x2="312" y2="300"/>
+    <path d="M348,292 Q420,250 482,212"/>
+    <path d="M348,306 Q440,300 490,220"/>
+  </g>
+  <g font-size="15" font-weight="bold" text-anchor="middle">
+    <text x="96" y="152" fill="#d9611c">j/30</text>
+    <text x="96" y="268" fill="#d9611c">m/31</text>
+    <text x="214" y="86" fill="#d9611c">a/1</text>
+    <text x="214" y="160" fill="#d9611c">u/0</text>
+    <text x="400" y="56" fill="#d9611c">n/0</text>
+    <text x="400" y="150" fill="#2e86c1">l/1</text>
+    <text x="400" y="222" fill="#d9611c">n/0</text>
+    <text x="248" y="292" fill="#d9611c">a/0</text>
+    <text x="410" y="258" fill="#d9611c">r/0</text>
+    <text x="440" y="318" fill="#d9611c">y/0</text>
+  </g>
+  <g stroke="#1b3a6b" stroke-width="2" fill="#ffffff">
+    <circle cx="60" cy="205" r="18"/><circle cx="164" cy="120" r="18"/><circle cx="164" cy="300" r="18"/>
+    <circle cx="280" cy="76" r="18"/><circle cx="280" cy="172" r="18"/><circle cx="330" cy="300" r="18"/>
+  </g>
+  <circle cx="500" cy="200" r="20" fill="#ffffff" stroke="#14a38b" stroke-width="3"/>
+  <circle cx="500" cy="200" r="13" fill="none" stroke="#14a38b" stroke-width="1.5"/>
+  <text x="60" y="210" text-anchor="middle" font-size="12" fill="#5b6b7b">시작</text>
+  <text x="290" y="356" text-anchor="middle" font-size="13" fill="#5b6b7b">노드 7개. 접미사 an·ul·un·ar·ay 의 끝이 한 종료 노드로 모인다</text>
+  <rect x="590" y="10" width="200" height="360" rx="10" fill="#ffffff" stroke="#5b6b7b"/>
+  <text x="690" y="40" text-anchor="middle" font-size="16" font-weight="bold" fill="#1b3a6b">조회 = 출력의 합</text>
+  <g font-size="15" fill="#1c2733">
+    <text x="606" y="84">jan: 30+1+0 = 31</text>
+    <text x="606" y="124">jul: 30+0+1 = 31</text>
+    <text x="606" y="164">jun: 30+0+0 = 30</text>
+    <text x="606" y="204">mar: 31+0+0 = 31</text>
+    <text x="606" y="244">may: 31+0+0 = 31</text>
+  </g>
+  <text x="690" y="292" text-anchor="middle" font-size="13" fill="#5b6b7b">공통 몫(30)을 루트 쪽에</text>
+  <text x="690" y="312" text-anchor="middle" font-size="13" fill="#5b6b7b">두고 차이만 아래로</text>
+  <text x="690" y="332" text-anchor="middle" font-size="13" fill="#5b6b7b">밀어 낸다</text>
+</svg>

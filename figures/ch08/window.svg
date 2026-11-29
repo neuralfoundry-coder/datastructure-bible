@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 380" font-family="Pretendard, sans-serif"><defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker><marker id="at" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14a38b"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b3a6b"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e86c1"/></marker></defs><rect width="880" height="380" fill="#ffffff"/><text x="440" y="28" font-size="17" fill="#1b3a6b" text-anchor="middle" font-weight="bold">단조 덱으로 창 크기 3의 최댓값 구하기</text>
+<rect x="240" y="48" width="50" height="32" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="265.0" y="69.04" font-size="14" fill="#1b3a6b" text-anchor="middle">1</text>
+<text x="265" y="96" font-size="11" fill="#5b6b7b" text-anchor="middle">0</text>
+<rect x="296" y="48" width="50" height="32" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="321.0" y="69.04" font-size="14" fill="#1b3a6b" text-anchor="middle">3</text>
+<text x="321" y="96" font-size="11" fill="#5b6b7b" text-anchor="middle">1</text>
+<rect x="352" y="48" width="50" height="32" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="377.0" y="69.04" font-size="14" fill="#1b3a6b" text-anchor="middle">-1</text>
+<text x="377" y="96" font-size="11" fill="#5b6b7b" text-anchor="middle">2</text>
+<rect x="408" y="48" width="50" height="32" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="433.0" y="69.04" font-size="14" fill="#1b3a6b" text-anchor="middle">-3</text>
+<text x="433" y="96" font-size="11" fill="#5b6b7b" text-anchor="middle">3</text>
+<rect x="464" y="48" width="50" height="32" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="489.0" y="69.04" font-size="14" fill="#1b3a6b" text-anchor="middle">5</text>
+<text x="489" y="96" font-size="11" fill="#5b6b7b" text-anchor="middle">4</text>
+<rect x="520" y="48" width="50" height="32" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="545.0" y="69.04" font-size="14" fill="#1b3a6b" text-anchor="middle">3</text>
+<text x="545" y="96" font-size="11" fill="#5b6b7b" text-anchor="middle">5</text>
+<rect x="576" y="48" width="50" height="32" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="601.0" y="69.04" font-size="14" fill="#1b3a6b" text-anchor="middle">6</text>
+<text x="601" y="96" font-size="11" fill="#5b6b7b" text-anchor="middle">6</text>
+<rect x="632" y="48" width="50" height="32" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="657.0" y="69.04" font-size="14" fill="#1b3a6b" text-anchor="middle">7</text>
+<text x="657" y="96" font-size="11" fill="#5b6b7b" text-anchor="middle">7</text>
+<text x="30" y="140" font-size="13" fill="#1b3a6b" text-anchor="start">i = 2, 창 [0..2]</text>
+<rect x="240" y="120" width="72" height="30" rx="3" fill="#14a38b" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="276.0" y="139.68" font-size="13" fill="#fff" text-anchor="middle">1:3</text>
+<rect x="320" y="120" width="72" height="30" rx="3" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="356.0" y="139.68" font-size="13" fill="#fff" text-anchor="middle">2:-1</text>
+<text x="600" y="140" font-size="14" fill="#d9611c" text-anchor="start" font-weight="bold">최댓값 = 3</text>
+<text x="30" y="178" font-size="13" fill="#1b3a6b" text-anchor="start">i = 3, 창 [1..3]</text>
+<rect x="240" y="158" width="72" height="30" rx="3" fill="#14a38b" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="276.0" y="177.68" font-size="13" fill="#fff" text-anchor="middle">1:3</text>
+<rect x="320" y="158" width="72" height="30" rx="3" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="356.0" y="177.68" font-size="13" fill="#fff" text-anchor="middle">2:-1</text>
+<rect x="400" y="158" width="72" height="30" rx="3" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="436.0" y="177.68" font-size="13" fill="#fff" text-anchor="middle">3:-3</text>
+<text x="600" y="178" font-size="14" fill="#d9611c" text-anchor="start" font-weight="bold">최댓값 = 3</text>
+<text x="30" y="216" font-size="13" fill="#1b3a6b" text-anchor="start">i = 4, 창 [2..4]</text>
+<rect x="240" y="196" width="72" height="30" rx="3" fill="#14a38b" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="276.0" y="215.68" font-size="13" fill="#fff" text-anchor="middle">4:5</text>
+<text x="600" y="216" font-size="14" fill="#d9611c" text-anchor="start" font-weight="bold">최댓값 = 5</text>
+<text x="30" y="254" font-size="13" fill="#1b3a6b" text-anchor="start">i = 5, 창 [3..5]</text>
+<rect x="240" y="234" width="72" height="30" rx="3" fill="#14a38b" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="276.0" y="253.68" font-size="13" fill="#fff" text-anchor="middle">4:5</text>
+<rect x="320" y="234" width="72" height="30" rx="3" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="356.0" y="253.68" font-size="13" fill="#fff" text-anchor="middle">5:3</text>
+<text x="600" y="254" font-size="14" fill="#d9611c" text-anchor="start" font-weight="bold">최댓값 = 5</text>
+<text x="30" y="292" font-size="13" fill="#1b3a6b" text-anchor="start">i = 6, 창 [4..6]</text>
+<rect x="240" y="272" width="72" height="30" rx="3" fill="#14a38b" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="276.0" y="291.68" font-size="13" fill="#fff" text-anchor="middle">6:6</text>
+<text x="600" y="292" font-size="14" fill="#d9611c" text-anchor="start" font-weight="bold">최댓값 = 6</text>
+<text x="30" y="330" font-size="13" fill="#1b3a6b" text-anchor="start">i = 7, 창 [5..7]</text>
+<rect x="240" y="310" width="72" height="30" rx="3" fill="#14a38b" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="276.0" y="329.68" font-size="13" fill="#fff" text-anchor="middle">7:7</text>
+<text x="600" y="330" font-size="14" fill="#d9611c" text-anchor="start" font-weight="bold">최댓값 = 7</text>
+<text x="440" y="370" font-size="12" fill="#5b6b7b" text-anchor="middle">덱 안의 값은 앞에서 뒤로 감소. 맨 앞(초록)이 창의 최댓값이다.</text></svg>

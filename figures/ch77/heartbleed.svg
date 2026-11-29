@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" font-family="Pretendard, sans-serif">
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14a38b"/></marker></defs>
+<rect width="900" height="340" fill="#fff"/>
+<text x="450" y="28" font-size="19" font-weight="bold" text-anchor="middle" fill="#1b3a6b">하트블리드: 길이 필드를 믿은 복사</text>
+<g font-size="14">
+<rect x="30" y="80" width="50" height="50" fill="#1b3a6b"/><text x="55" y="110" text-anchor="middle" fill="#fff">1</text>
+<rect x="80" y="80" width="110" height="50" fill="#b7950b"/><text x="135" y="104" text-anchor="middle" fill="#fff">길이</text><text x="135" y="122" text-anchor="middle" fill="#fff" font-size="12">65535 주장</text>
+<rect x="190" y="80" width="110" height="50" fill="#14a38b"/><text x="245" y="110" text-anchor="middle" fill="#fff">"bird"</text>
+<rect x="300" y="80" width="110" height="50" fill="#eef2f9" stroke="#5b6b7b"/><text x="355" y="110" text-anchor="middle" fill="#5b6b7b">패딩 16B</text>
+<rect x="410" y="80" width="460" height="50" fill="#fde9dc" stroke="#d9611c"/>
+<text x="640" y="102" text-anchor="middle" fill="#d9611c">이웃 힙 메모리</text><text x="640" y="121" text-anchor="middle" fill="#d9611c" font-size="12">세션 쿠키 · 비밀번호 · 개인 키 조각</text>
+<text x="220" y="65" text-anchor="middle" fill="#5b6b7b" font-size="13">실제로 받은 메시지(23바이트)</text>
+<line x1="30" y1="70" x2="408" y2="70" stroke="#5b6b7b"/>
+<line x1="190" y1="160" x2="868" y2="160" stroke="#d9611c" stroke-width="2.5" marker-start="url(#o)" marker-end="url(#o)"/>
+<text x="530" y="185" text-anchor="middle" fill="#d9611c">취약한 코드: memcpy(응답, 페이로드, 65535)으로 최대 64KB 유출</text>
+<line x1="190" y1="220" x2="298" y2="220" stroke="#14a38b" stroke-width="2.5" marker-start="url(#g)" marker-end="url(#g)"/>
+<text x="320" y="225" fill="#14a38b">고친 코드: 1 + 2 + 길이 + 16 &gt; 받은 길이 이면 버린다</text>
+<rect x="30" y="260" width="840" height="60" rx="8" fill="#eef2f9"/>
+<text x="450" y="287" text-anchor="middle" fill="#1b3a6b">Rust 슬라이스 rest[..claimed] 는 claimed &gt; rest.len() 이면 패닉한다</text>
+<text x="450" y="308" text-anchor="middle" fill="#5b6b7b" font-size="13">읽지 말아야 할 메모리를 읽는 대신, 서비스 하나가 멈추는 문제(가용성)로 바뀐다</text>
+</g>
+</svg>

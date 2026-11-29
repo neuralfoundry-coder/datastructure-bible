@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" font-family="Pretendard, sans-serif"><defs><marker id="a1b3a6b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b3a6b"/></marker><marker id="a14a38b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14a38b"/></marker><marker id="ad9611c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker><marker id="a2e86c1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e86c1"/></marker><marker id="ab7950b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b7950b"/></marker><marker id="a6c3483" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6c3483"/></marker><marker id="aeef2f9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#eef2f9"/></marker><marker id="a5b6b7b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs><rect width="900" height="330" fill="white"/><text x="450" y="26" font-size="15" fill="#1b3a6b" text-anchor="middle" font-weight="bold">분할 순서 리스트: 리스트는 하나, 버킷은 지름길 포인터</text>
+<text x="20" y="70" font-size="13" fill="#1b3a6b" text-anchor="start" font-weight="bold">버킷 배열 (크기 4)</text>
+<rect x="40" y="85" width="70" height="34" rx="6" fill="#f3f3f3" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="75.0" y="106.55" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">b0</text>
+<rect x="120" y="85" width="70" height="34" rx="6" fill="#f3f3f3" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="155.0" y="106.55" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">b1</text>
+<rect x="200" y="85" width="70" height="34" rx="6" fill="#f3f3f3" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="235.0" y="106.55" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">b2</text>
+<rect x="280" y="85" width="70" height="34" rx="6" fill="#f3f3f3" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="315.0" y="106.55" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">b3</text>
+<rect x="20" y="220" width="70" height="36" rx="6" fill="#fdf6e0" stroke="#b7950b" stroke-width="1.5"/>
+<text x="55.0" y="242.55" font-size="13" fill="#b7950b" text-anchor="middle" font-weight="normal">b0</text>
+<line x1="90" y1="238" x2="105" y2="238" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<rect x="107" y="220" width="70" height="36" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="142.0" y="242.55" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="normal">8</text>
+<line x1="177" y1="238" x2="192" y2="238" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<rect x="194" y="220" width="70" height="36" rx="6" fill="#fdf6e0" stroke="#b7950b" stroke-width="1.5"/>
+<text x="229.0" y="242.55" font-size="13" fill="#b7950b" text-anchor="middle" font-weight="normal">b2</text>
+<line x1="264" y1="238" x2="279" y2="238" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<rect x="281" y="220" width="70" height="36" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="316.0" y="242.55" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="normal">2</text>
+<line x1="351" y1="238" x2="366" y2="238" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<rect x="368" y="220" width="70" height="36" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="403.0" y="242.55" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="normal">10</text>
+<line x1="438" y1="238" x2="453" y2="238" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<rect x="455" y="220" width="70" height="36" rx="6" fill="#fdf6e0" stroke="#b7950b" stroke-width="1.5"/>
+<text x="490.0" y="242.55" font-size="13" fill="#b7950b" text-anchor="middle" font-weight="normal">b1</text>
+<line x1="525" y1="238" x2="540" y2="238" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<rect x="542" y="220" width="70" height="36" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="577.0" y="242.55" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="normal">5</text>
+<line x1="612" y1="238" x2="627" y2="238" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<rect x="629" y="220" width="70" height="36" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="664.0" y="242.55" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="normal">13</text>
+<line x1="699" y1="238" x2="714" y2="238" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<rect x="716" y="220" width="70" height="36" rx="6" fill="#fdf6e0" stroke="#b7950b" stroke-width="1.5"/>
+<text x="751.0" y="242.55" font-size="13" fill="#b7950b" text-anchor="middle" font-weight="normal">b3</text>
+<line x1="786" y1="238" x2="801" y2="238" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<rect x="803" y="220" width="70" height="36" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="838.0" y="242.55" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="normal">7</text>
+<path d="M75,119 L55,218" fill="none" stroke="#b7950b" stroke-width="1.8" marker-end="url(#ab7950b)" stroke-dasharray="4 3"/>
+<path d="M155,119 L490,218" fill="none" stroke="#b7950b" stroke-width="1.8" marker-end="url(#ab7950b)" stroke-dasharray="4 3"/>
+<path d="M235,119 L229,218" fill="none" stroke="#b7950b" stroke-width="1.8" marker-end="url(#ab7950b)" stroke-dasharray="4 3"/>
+<path d="M315,119 L751,218" fill="none" stroke="#b7950b" stroke-width="1.8" marker-end="url(#ab7950b)" stroke-dasharray="4 3"/>
+<text x="450" y="290" font-size="12" fill="#5b6b7b" text-anchor="middle" font-weight="normal">리스트는 키의 비트를 뒤집은 값(split order) 순으로 정렬된다. 버킷을 두 배로 늘려도 노드는 움직이지 않고,</text>
+<text x="450" y="310" font-size="12" fill="#5b6b7b" text-anchor="middle" font-weight="normal">새 버킷의 표지(sentinel) 노드만 리스트 중간에 끼워 넣는다 (b0 다음 b2, b1 다음 b3)</text></svg>

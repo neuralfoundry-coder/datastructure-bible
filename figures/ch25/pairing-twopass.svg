@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs>
+<rect width="900" height="360" fill="#ffffff"/>
+<text x="150" y="24" font-size="15" fill="#1b3a6b" text-anchor="middle" font-weight="bold">(가) 최솟값 1을 꺼내기 전</text>
+<circle cx="150" cy="70" r="17" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="150" y="75.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">1</text>
+<line x1="135.85514499625666" y1="79.4299033358289" x2="44.144855003743345" y2="140.5700966641711" stroke="#5b6b7b" stroke-width="1.6"/>
+<circle cx="30" cy="150" r="15" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="30" y="155.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">5</text>
+<line x1="138.62759956241837" y1="82.63600048620182" x2="89.37240043758165" y2="137.36399951379818" stroke="#5b6b7b" stroke-width="1.6"/>
+<circle cx="78" cy="150" r="15" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="78" y="155.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">3</text>
+<line x1="145.11508594537213" y1="86.28304684875957" x2="130.88491405462787" y2="133.71695315124043" stroke="#5b6b7b" stroke-width="1.6"/>
+<circle cx="126" cy="150" r="15" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="126" y="155.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">7</text>
+<line x1="154.88491405462787" y1="86.28304684875957" x2="169.11508594537213" y2="133.71695315124043" stroke="#5b6b7b" stroke-width="1.6"/>
+<circle cx="174" cy="150" r="15" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="174" y="155.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">2</text>
+<line x1="161.37240043758163" y1="82.63600048620182" x2="210.62759956241837" y2="137.36399951379818" stroke="#5b6b7b" stroke-width="1.6"/>
+<circle cx="222" cy="150" r="15" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="222" y="155.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">8</text>
+<line x1="164.14485500374334" y1="79.4299033358289" x2="255.85514499625666" y2="140.5700966641711" stroke="#5b6b7b" stroke-width="1.6"/>
+<circle cx="270" cy="150" r="15" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="270" y="155.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">4</text>
+<text x="150" y="210" font-size="12" fill="#5b6b7b" text-anchor="middle" font-weight="normal">자식이 많아도 push와 meld는</text>
+<text x="150" y="228" font-size="12" fill="#5b6b7b" text-anchor="middle" font-weight="normal">뿌리 비교 한 번(O(1))이었다</text>
+<text x="450" y="24" font-size="15" fill="#1b3a6b" text-anchor="middle" font-weight="bold">(나) 1단계: 왼쪽부터 둘씩 잇기</text>
+<line x1="360.0" y1="107.0" x2="360.0" y2="143.0" stroke="#14a38b" stroke-width="1.6"/>
+<circle cx="360" cy="90" r="15" fill="#14a38b" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="360" y="95.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="360" cy="160" r="15" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="360" y="165.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">5</text>
+<rect x="330" y="60" width="60" height="130" rx="4" fill="none" stroke="#14a38b" stroke-width="1"/>
+<line x1="450.0" y1="107.0" x2="450.0" y2="143.0" stroke="#14a38b" stroke-width="1.6"/>
+<circle cx="450" cy="90" r="15" fill="#14a38b" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="450" y="95.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="450" cy="160" r="15" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="450" y="165.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">7</text>
+<rect x="420" y="60" width="60" height="130" rx="4" fill="none" stroke="#14a38b" stroke-width="1"/>
+<line x1="540.0" y1="107.0" x2="540.0" y2="143.0" stroke="#14a38b" stroke-width="1.6"/>
+<circle cx="540" cy="90" r="15" fill="#14a38b" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="540" y="95.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">4</text>
+<circle cx="540" cy="160" r="15" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="540" y="165.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">8</text>
+<rect x="510" y="60" width="60" height="130" rx="4" fill="none" stroke="#14a38b" stroke-width="1"/>
+<text x="450" y="225" font-size="12" fill="#5b6b7b" text-anchor="middle" font-weight="normal">(5,3), (7,2), (8,4)를 비교해</text>
+<text x="450" y="243" font-size="12" fill="#5b6b7b" text-anchor="middle" font-weight="normal">작은 쪽이 뿌리가 된다</text>
+<text x="750" y="24" font-size="15" fill="#1b3a6b" text-anchor="middle" font-weight="bold">(다) 2단계: 오른쪽부터 누적</text>
+<circle cx="750" cy="70" r="17" fill="#d9611c" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="750" y="75.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">2</text>
+<line x1="737.9791847198287" y1="82.0208152801713" x2="682.0208152801713" y2="137.97918471982868" stroke="#5b6b7b" stroke-width="1.6"/>
+<line x1="750.0" y1="87.0" x2="750.0" y2="133.0" stroke="#5b6b7b" stroke-width="1.6"/>
+<line x1="762.0208152801713" y1="82.0208152801713" x2="817.9791847198287" y2="137.97918471982868" stroke="#5b6b7b" stroke-width="1.6"/>
+<circle cx="670" cy="150" r="15" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="670" y="155.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">7</text>
+<circle cx="750" cy="150" r="15" fill="#14a38b" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="750" y="155.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">4</text>
+<circle cx="830" cy="150" r="15" fill="#14a38b" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="830" y="155.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">3</text>
+<line x1="750.0" y1="167.0" x2="750.0" y2="203.0" stroke="#5b6b7b" stroke-width="1.6"/>
+<circle cx="750" cy="220" r="15" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="750" y="225.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">8</text>
+<line x1="830.0" y1="167.0" x2="830.0" y2="203.0" stroke="#5b6b7b" stroke-width="1.6"/>
+<circle cx="830" cy="220" r="15" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="830" y="225.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">5</text>
+<text x="750" y="275" font-size="12" fill="#5b6b7b" text-anchor="middle" font-weight="normal">먼저 2와 4를 이어 2가 뿌리,</text>
+<text x="750" y="293" font-size="12" fill="#5b6b7b" text-anchor="middle" font-weight="normal">다음 3을 2 아래에 잇는다</text>
+<text x="450" y="340" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="normal">자식 k개를 정리하는 비용은 O(k)지만, 짝짓기가 트리를 크게 납작하게 만들어 상각 O(log n)이 된다</text>
+</svg>

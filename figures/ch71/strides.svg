@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" font-family="Pretendard, sans-serif">
+<rect width="800" height="330" fill="#fff"/>
+<text x="400" y="24" font-size="17" text-anchor="middle" fill="#1b3a6b">같은 버퍼, 다른 보폭: 2x3 텐서와 그 전치</text>
+<g font-size="15" text-anchor="middle">
+<text x="400" y="62" fill="#5b6b7b">메모리 (한 줄로 놓인 6칸)</text>
+<g stroke="#5b6b7b"><rect x="220" y="72" width="60" height="40" fill="#eef2f9"/><rect x="280" y="72" width="60" height="40" fill="#eef2f9"/><rect x="340" y="72" width="60" height="40" fill="#eef2f9"/><rect x="400" y="72" width="60" height="40" fill="#fdf2e9"/><rect x="460" y="72" width="60" height="40" fill="#fdf2e9"/><rect x="520" y="72" width="60" height="40" fill="#fdf2e9"/></g>
+<text x="250" y="98">a</text><text x="310" y="98">b</text><text x="370" y="98">c</text><text x="430" y="98">d</text><text x="490" y="98">e</text><text x="550" y="98">f</text>
+<g font-size="12" fill="#5b6b7b"><text x="250" y="128">0</text><text x="310" y="128">1</text><text x="370" y="128">2</text><text x="430" y="128">3</text><text x="490" y="128">4</text><text x="550" y="128">5</text></g>
+<text x="190" y="165" fill="#1b3a6b">원본 shape (2,3), strides (3,1)</text>
+<g stroke="#5b6b7b"><rect x="100" y="180" width="60" height="40" fill="#eef2f9"/><rect x="160" y="180" width="60" height="40" fill="#eef2f9"/><rect x="220" y="180" width="60" height="40" fill="#eef2f9"/><rect x="100" y="220" width="60" height="40" fill="#fdf2e9"/><rect x="160" y="220" width="60" height="40" fill="#fdf2e9"/><rect x="220" y="220" width="60" height="40" fill="#fdf2e9"/></g>
+<text x="130" y="206">a</text><text x="190" y="206">b</text><text x="250" y="206">c</text><text x="130" y="246">d</text><text x="190" y="246">e</text><text x="250" y="246">f</text>
+<text x="580" y="165" fill="#d9611c">전치 shape (3,2), strides (1,3)</text>
+<g stroke="#5b6b7b"><rect x="520" y="180" width="60" height="40" fill="#eef2f9"/><rect x="580" y="180" width="60" height="40" fill="#fdf2e9"/><rect x="520" y="220" width="60" height="40" fill="#eef2f9"/><rect x="580" y="220" width="60" height="40" fill="#fdf2e9"/><rect x="520" y="260" width="60" height="40" fill="#eef2f9"/><rect x="580" y="260" width="60" height="40" fill="#fdf2e9"/></g>
+<text x="550" y="206">a</text><text x="610" y="206">d</text><text x="550" y="246">b</text><text x="610" y="246">e</text><text x="550" y="286">c</text><text x="610" y="286">f</text>
+<text x="400" y="225" font-size="14" fill="#1c2733">주소 = offset + i·s0 + j·s1</text>
+<text x="400" y="250" font-size="14" fill="#14a38b">데이터 복사 없음, 메타데이터만 교체</text>
+<text x="190" y="290" font-size="13" fill="#5b6b7b">행을 따라가면 연속(stride 1)</text>
+<text x="400" y="320" font-size="13" fill="#5b6b7b">전치 뷰에서 행을 따라가면 3칸씩 건너뛴다: 비연속, reshape 전에 contiguous 복사가 필요</text>
+</g>
+</svg>

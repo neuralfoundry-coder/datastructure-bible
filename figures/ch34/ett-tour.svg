@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="Pretendard, sans-serif">
+<rect width="800" height="400" fill="#fff"/>
+<text x="110" y="28" font-size="16" text-anchor="middle" fill="#1b3a6b" font-weight="bold">트리 (뿌리 a)</text>
+<g stroke="#1b3a6b" stroke-width="2.5"><line x1="110" y1="65" x2="60" y2="135"/><line x1="110" y1="65" x2="160" y2="135"/><line x1="160" y1="135" x2="130" y2="205"/><line x1="160" y1="135" x2="190" y2="205"/></g>
+<line x1="110" y1="65" x2="160" y2="135" stroke="#d9611c" stroke-width="4" stroke-dasharray="7 4"/>
+<g font-size="15" text-anchor="middle" font-weight="bold" fill="#fff">
+<circle cx="110" cy="65" r="17" fill="#1b3a6b"/><text x="110" y="70">a</text>
+<circle cx="60" cy="135" r="17" fill="#1b3a6b"/><text x="60" y="140">b</text>
+<circle cx="160" cy="135" r="17" fill="#2e86c1"/><text x="160" y="140">c</text>
+<circle cx="130" cy="205" r="17" fill="#2e86c1"/><text x="130" y="210">d</text>
+<circle cx="190" cy="205" r="17" fill="#2e86c1"/><text x="190" y="210">e</text></g>
+<text x="110" y="250" font-size="12.5" text-anchor="middle" fill="#d9611c">점선 간선 (a, c)를 끊는다</text>
+<text x="520" y="28" font-size="16" text-anchor="middle" fill="#1b3a6b" font-weight="bold">오일러 투어 수열 (정점 노드 + 방향 간선 노드)</text>
+<g font-size="12.5" text-anchor="middle">
+<g transform="translate(250,50)">
+<rect x="0" y="0" width="46" height="34" fill="#eef2f9" stroke="#1b3a6b"/><text x="23" y="22">a</text>
+<rect x="46" y="0" width="46" height="34" fill="#eef2f9" stroke="#1b3a6b"/><text x="69" y="22">ab</text>
+<rect x="92" y="0" width="46" height="34" fill="#eef2f9" stroke="#1b3a6b"/><text x="115" y="22">b</text>
+<rect x="138" y="0" width="46" height="34" fill="#eef2f9" stroke="#1b3a6b"/><text x="161" y="22">ba</text>
+<rect x="184" y="0" width="46" height="34" fill="#fbe5d6" stroke="#d9611c" stroke-width="2"/><text x="207" y="22">ac</text>
+<rect x="230" y="0" width="46" height="34" fill="#d6eaf8" stroke="#2e86c1"/><text x="253" y="22">c</text>
+<rect x="276" y="0" width="46" height="34" fill="#d6eaf8" stroke="#2e86c1"/><text x="299" y="22">cd</text>
+<rect x="322" y="0" width="46" height="34" fill="#d6eaf8" stroke="#2e86c1"/><text x="345" y="22">d</text>
+<rect x="368" y="0" width="46" height="34" fill="#d6eaf8" stroke="#2e86c1"/><text x="391" y="22">dc</text>
+<rect x="414" y="0" width="46" height="34" fill="#d6eaf8" stroke="#2e86c1"/><text x="437" y="22">ce</text>
+<rect x="460" y="0" width="46" height="34" fill="#d6eaf8" stroke="#2e86c1"/><text x="483" y="22">e</text>
+<rect x="506" y="0" width="34" height="34" fill="#d6eaf8" stroke="#2e86c1"/><text x="523" y="22">ec</text>
+</g>
+</g>
+<g font-size="12.5" text-anchor="middle">
+<text x="250" y="100" text-anchor="start" fill="#5b6b7b">그다음 ca 가 오지만 공간상 줄을 바꾼다: … ec, ca</text>
+<g transform="translate(250,112)"><rect x="0" y="0" width="46" height="34" fill="#fbe5d6" stroke="#d9611c" stroke-width="2"/><text x="23" y="22">ca</text></g>
+<text x="420" y="135" fill="#5b6b7b">A = [a ab b ba], B = [c … ec], C = [ ]</text>
+</g>
+<text x="520" y="190" font-size="15" text-anchor="middle" fill="#1b3a6b" font-weight="bold">cut(a, c): 두 간선 노드 위치에서 잘라 A·C와 B로</text>
+<g font-size="12.5" text-anchor="middle" transform="translate(250,205)">
+<rect x="0" y="0" width="46" height="34" fill="#eef2f9" stroke="#1b3a6b"/><text x="23" y="22">a</text>
+<rect x="46" y="0" width="46" height="34" fill="#eef2f9" stroke="#1b3a6b"/><text x="69" y="22">ab</text>
+<rect x="92" y="0" width="46" height="34" fill="#eef2f9" stroke="#1b3a6b"/><text x="115" y="22">b</text>
+<rect x="138" y="0" width="46" height="34" fill="#eef2f9" stroke="#1b3a6b"/><text x="161" y="22">ba</text>
+<text x="220" y="22" fill="#5b6b7b">트리 1</text>
+<g transform="translate(270,0)">
+<rect x="0" y="0" width="38" height="34" fill="#d6eaf8" stroke="#2e86c1"/><text x="19" y="22">c</text>
+<rect x="38" y="0" width="38" height="34" fill="#d6eaf8" stroke="#2e86c1"/><text x="57" y="22">cd</text>
+<rect x="76" y="0" width="38" height="34" fill="#d6eaf8" stroke="#2e86c1"/><text x="95" y="22">d</text>
+<rect x="114" y="0" width="38" height="34" fill="#d6eaf8" stroke="#2e86c1"/><text x="133" y="22">dc</text>
+<rect x="152" y="0" width="38" height="34" fill="#d6eaf8" stroke="#2e86c1"/><text x="171" y="22">ce</text>
+<rect x="190" y="0" width="38" height="34" fill="#d6eaf8" stroke="#2e86c1"/><text x="209" y="22">e</text>
+<rect x="228" y="0" width="38" height="34" fill="#d6eaf8" stroke="#2e86c1"/><text x="247" y="22">ec</text>
+</g></g>
+<text x="520" y="268" font-size="12.5" text-anchor="middle" fill="#5b6b7b">트리 2 (c가 새 뿌리)</text>
+<text x="520" y="310" font-size="15" text-anchor="middle" fill="#1b3a6b" font-weight="bold">reroot(d): 수열을 d 앞에서 잘라 앞뒤를 바꿔 붙인다</text>
+<g font-size="12.5" text-anchor="middle" transform="translate(290,325)">
+<rect x="0" y="0" width="38" height="34" fill="#fcf3cf" stroke="#b7950b"/><text x="19" y="22">d</text>
+<rect x="38" y="0" width="38" height="34" fill="#fcf3cf" stroke="#b7950b"/><text x="57" y="22">dc</text>
+<rect x="76" y="0" width="38" height="34" fill="#fcf3cf" stroke="#b7950b"/><text x="95" y="22">ce</text>
+<rect x="114" y="0" width="38" height="34" fill="#fcf3cf" stroke="#b7950b"/><text x="133" y="22">e</text>
+<rect x="152" y="0" width="38" height="34" fill="#fcf3cf" stroke="#b7950b"/><text x="171" y="22">ec</text>
+<rect x="190" y="0" width="38" height="34" fill="#fcf3cf" stroke="#b7950b"/><text x="209" y="22">c</text>
+<rect x="228" y="0" width="38" height="34" fill="#fcf3cf" stroke="#b7950b"/><text x="247" y="22">cd</text>
+</g>
+<text x="110" y="300" font-size="12.5" text-anchor="middle" fill="#5b6b7b">수열은 균형 트리(트립)에</text>
+<text x="110" y="320" font-size="12.5" text-anchor="middle" fill="#5b6b7b">저장해 자르기·붙이기가</text>
+<text x="110" y="340" font-size="12.5" text-anchor="middle" fill="#5b6b7b">O(log n)</text>
+</svg>

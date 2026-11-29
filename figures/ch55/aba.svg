@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" font-family="Pretendard, sans-serif"><defs><marker id="a1b3a6b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b3a6b"/></marker><marker id="a14a38b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14a38b"/></marker><marker id="ad9611c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker><marker id="a2e86c1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e86c1"/></marker><marker id="ab7950b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b7950b"/></marker><marker id="a6c3483" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6c3483"/></marker><marker id="aeef2f9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#eef2f9"/></marker><marker id="a5b6b7b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs><rect width="900" height="360" fill="white"/><rect x="10" y="10" width="280" height="340" rx="6" fill="white" stroke="#5b6b7b" stroke-width="1"/>
+<text x="150" y="36" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="bold">(1) 스레드 A: head=X, next=Y 읽고 멈춤</text>
+<rect x="30" y="60" width="70" height="32" rx="6" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="65.0" y="80.55" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">head</text>
+<rect x="120" y="120" width="60" height="32" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="150.0" y="140.9" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">X</text>
+<line x1="100" y1="76" x2="148" y2="118" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<line x1="150" y1="152" x2="150" y2="178" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<rect x="120" y="180" width="60" height="32" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="150.0" y="200.9" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">Y</text>
+<line x1="150" y1="212" x2="150" y2="238" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<rect x="120" y="240" width="60" height="32" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="150.0" y="260.9" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">Z</text>
+<rect x="310" y="10" width="280" height="340" rx="6" fill="white" stroke="#5b6b7b" stroke-width="1"/>
+<text x="450" y="36" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="bold">(2) 스레드 B: X, Y를 꺼내고 X를 되넣음</text>
+<rect x="330" y="60" width="70" height="32" rx="6" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="365.0" y="80.55" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">head</text>
+<rect x="420" y="120" width="60" height="32" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="450.0" y="140.9" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">X</text>
+<line x1="400" y1="76" x2="448" y2="118" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<line x1="450" y1="152" x2="450" y2="178" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<rect x="420" y="180" width="60" height="32" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="450.0" y="200.9" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">Z</text>
+<rect x="510" y="120" width="60" height="32" rx="6" fill="#fdf6e0" stroke="#b7950b" stroke-width="1.5"/>
+<text x="540.0" y="140.9" font-size="14" fill="#b7950b" text-anchor="middle" font-weight="normal">Y</text>
+<text x="540" y="172" font-size="11" fill="#b7950b" text-anchor="middle" font-weight="normal">B가 사용 중</text>
+<text x="540" y="188" font-size="11" fill="#b7950b" text-anchor="middle" font-weight="normal">(재활용됨)</text>
+<rect x="610" y="10" width="280" height="340" rx="6" fill="white" stroke="#5b6b7b" stroke-width="1"/>
+<text x="750" y="36" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="bold">(3) A 재개: CAS(head, X, Y) 성공!</text>
+<rect x="630" y="60" width="70" height="32" rx="6" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="665.0" y="80.55" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">head</text>
+<rect x="720" y="120" width="60" height="32" rx="6" fill="#fbe9df" stroke="#d9611c" stroke-width="1.5"/>
+<text x="750.0" y="140.9" font-size="14" fill="#d9611c" text-anchor="middle" font-weight="normal">Y</text>
+<line x1="700" y1="76" x2="748" y2="118" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<line x1="750" y1="152" x2="750" y2="178" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<rect x="720" y="180" width="60" height="32" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="750.0" y="200.9" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">Z</text>
+<text x="750" y="280" font-size="12" fill="#d9611c" text-anchor="middle" font-weight="normal">head가 B의 Y를 가리킨다</text>
+<text x="750" y="298" font-size="12" fill="#d9611c" text-anchor="middle" font-weight="normal">X는 사라지고, Y는 두 곳에서 쓰인다</text>
+<text x="750" y="322" font-size="12" fill="#14a38b" text-anchor="middle" font-weight="normal">꼬리표 (X,0) ≠ (X,3) 이면 실패했을 것</text></svg>

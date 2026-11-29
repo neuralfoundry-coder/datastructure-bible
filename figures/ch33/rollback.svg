@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" font-family="Pretendard, sans-serif">
+  <rect width="800" height="330" fill="#ffffff"/>
+  <text x="400" y="26" font-size="18" text-anchor="middle" fill="#1b3a6b" font-weight="bold">되돌리기 DSU: union 한 번 = 기록 한 칸</text>
+  <g font-size="14" fill="#1b3a6b">
+    <text x="30" y="70" font-weight="bold">연산</text>
+    <text x="30" y="100">1. union(0,1)</text>
+    <text x="30" y="128" fill="#14a38b">2. snapshot = 1</text>
+    <text x="30" y="156">3. union(2,3)</text>
+    <text x="30" y="184">4. union(1,3)</text>
+    <text x="30" y="212">5. union(0,2)  (실패)</text>
+    <text x="30" y="240" fill="#d9611c">6. rollback(1)</text>
+  </g>
+  <text x="360" y="70" font-size="14" fill="#1b3a6b" font-weight="bold">history 스택</text>
+  <g font-size="14" text-anchor="middle" font-family="Menlo, monospace">
+    <rect x="300" y="230" width="200" height="34" fill="#eef2f9" stroke="#1b3a6b"/><text x="400" y="252">Some((1, 0))</text>
+    <rect x="300" y="196" width="200" height="34" fill="#fdebd9" stroke="#d9611c"/><text x="400" y="218">Some((3, 2))</text>
+    <rect x="300" y="162" width="200" height="34" fill="#fdebd9" stroke="#d9611c"/><text x="400" y="184">Some((2, 0))</text>
+    <rect x="300" y="128" width="200" height="34" fill="#fdebd9" stroke="#d9611c"/><text x="400" y="150">None</text>
+  </g>
+  <line x1="290" y1="229" x2="510" y2="229" stroke="#14a38b" stroke-width="3" stroke-dasharray="6 3"/>
+  <text x="515" y="234" font-size="13" fill="#14a38b">시점 1</text>
+  <g font-size="13" fill="#5b6b7b"><text x="300" y="290">(붙은 루트, 받은 루트). 실패한 union 도</text><text x="300" y="308">None 으로 남겨 union 과 undo 가 짝을 이룬다</text></g>
+  <g font-size="14" fill="#1b3a6b">
+    <text x="580" y="100" font-weight="bold">undo 한 칸</text>
+    <text x="580" y="128">parent[child] = child</text>
+    <text x="580" y="152">size[root] -= size[child]</text>
+    <text x="580" y="176">sets += 1</text>
+    <text x="580" y="220" fill="#d9611c">rollback(1)은 주황 세 칸을</text>
+    <text x="580" y="242" fill="#d9611c">위에서부터 하나씩 꺼낸다</text>
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" font-family="Pretendard, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs>
+<rect width="800" height="330" fill="#fff"/>
+<text x="400" y="26" font-size="17" text-anchor="middle" fill="#1b3a6b">빈터니츠 해시 사슬 (w = 16, 칸 0..15)</text>
+<g font-size="13" text-anchor="middle">
+<g transform="translate(0,50)">
+<text x="40" y="24" font-size="14">사슬 i</text>
+<rect x="80" y="5" width="56" height="30" rx="4" fill="#1b3a6b"/><text x="108" y="25" fill="#fff">sk</text>
+<rect x="180" y="5" width="56" height="30" rx="4" fill="#eef2f9" stroke="#5b6b7b"/><text x="208" y="25">1</text>
+<rect x="280" y="5" width="56" height="30" rx="4" fill="#eef2f9" stroke="#5b6b7b"/><text x="308" y="25">2</text>
+<rect x="380" y="5" width="56" height="30" rx="4" fill="#d9611c"/><text x="408" y="25" fill="#fff">a=3 서명</text>
+<rect x="480" y="5" width="56" height="30" rx="4" fill="#eef2f9" stroke="#5b6b7b"/><text x="508" y="25">4</text>
+<text x="590" y="25" font-size="16">...</text>
+<rect x="660" y="5" width="70" height="30" rx="4" fill="#14a38b"/><text x="695" y="25" fill="#fff">15 = pk</text>
+<g stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"><line x1="136" y1="20" x2="178" y2="20"/><line x1="236" y1="20" x2="278" y2="20"/><line x1="336" y1="20" x2="378" y2="20"/><line x1="436" y1="20" x2="478" y2="20"/><line x1="536" y1="20" x2="570" y2="20"/><line x1="610" y1="20" x2="658" y2="20"/></g>
+<text x="230" y="58" fill="#1b3a6b">서명자: sk에서 3번 해시</text>
+<text x="560" y="58" fill="#14a38b">검증자: 12번 더 해시해 pk와 비교</text>
+</g>
+<g transform="translate(0,150)">
+<text x="400" y="10" font-size="14" fill="#5b6b7b">요약 16진 자리 a_0..a_63 + 체크섬 자리 3개 = 사슬 67개</text>
+<g fill="#eef2f9" stroke="#5b6b7b">
+<rect x="60" y="25" width="34" height="80"/><rect x="100" y="25" width="34" height="80"/><rect x="140" y="25" width="34" height="80"/><rect x="180" y="25" width="34" height="80"/>
+<rect x="520" y="25" width="34" height="80"/><rect x="600" y="25" width="34" height="80" fill="#fdf2e9"/><rect x="640" y="25" width="34" height="80" fill="#fdf2e9"/><rect x="680" y="25" width="34" height="80" fill="#fdf2e9"/>
+</g>
+<g fill="#d9611c"><rect x="60" y="75" width="34" height="30"/><rect x="100" y="45" width="34" height="60"/><rect x="140" y="95" width="34" height="10"/><rect x="180" y="55" width="34" height="50"/><rect x="520" y="65" width="34" height="40"/><rect x="600" y="85" width="34" height="20"/><rect x="640" y="35" width="34" height="70"/><rect x="680" y="60" width="34" height="45"/></g>
+<text x="360" y="70" font-size="18">. . .</text>
+<text x="300" y="130">메시지 자리 64개 (주황 높이 = a_i)</text>
+<text x="657" y="130">체크섬 3개</text>
+<text x="400" y="160" fill="#b03a2e">a_i를 올리면 체크섬 sum(15 - a_i)이 내려가야 하므로 위조자는 역해시를 해야 한다</text>
+</g>
+</g>
+</svg>

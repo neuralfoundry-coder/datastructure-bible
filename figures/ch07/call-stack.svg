@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 380" font-family="Pretendard, sans-serif"><defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker><marker id="at" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14a38b"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b3a6b"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e86c1"/></marker></defs><rect width="880" height="380" fill="#ffffff"/><text x="440" y="28" font-size="17" fill="#1b3a6b" text-anchor="middle" font-weight="bold">호출 스택: main → area → square 호출과 복귀</text>
+<text x="140" y="62" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">① main 실행 중</text>
+<rect x="40" y="270" width="200" height="72" rx="3" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="140" y="292" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">main</text>
+<text x="140" y="312" font-size="12" fill="#fff" text-anchor="middle">w = 3</text>
+<text x="140" y="329" font-size="12" fill="#fff" text-anchor="middle">h = 4</text>
+<line x1="290" y1="280" x2="246" y2="280" stroke="#d9611c" stroke-width="1.6" marker-end="url(#ao)"/>
+<text x="292" y="276" font-size="12" fill="#d9611c" text-anchor="start">SP</text>
+<text x="420" y="62" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">② area 호출</text>
+<rect x="320" y="270" width="200" height="72" rx="3" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="420" y="292" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">main</text>
+<text x="420" y="312" font-size="12" fill="#fff" text-anchor="middle">w = 3</text>
+<text x="420" y="329" font-size="12" fill="#fff" text-anchor="middle">h = 4</text>
+<rect x="320" y="190" width="200" height="72" rx="3" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="420" y="212" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">area(w, h)</text>
+<text x="420" y="232" font-size="12" fill="#fff" text-anchor="middle">반환 주소: main+12</text>
+<text x="420" y="249" font-size="12" fill="#fff" text-anchor="middle">a = 3, b = 4</text>
+<line x1="570" y1="200" x2="526" y2="200" stroke="#d9611c" stroke-width="1.6" marker-end="url(#ao)"/>
+<text x="572" y="196" font-size="12" fill="#d9611c" text-anchor="start">SP</text>
+<text x="700" y="62" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">③ square 호출</text>
+<rect x="600" y="270" width="200" height="72" rx="3" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="700" y="292" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">main</text>
+<text x="700" y="312" font-size="12" fill="#fff" text-anchor="middle">w = 3</text>
+<text x="700" y="329" font-size="12" fill="#fff" text-anchor="middle">h = 4</text>
+<rect x="600" y="190" width="200" height="72" rx="3" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="700" y="212" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">area(w, h)</text>
+<text x="700" y="232" font-size="12" fill="#fff" text-anchor="middle">반환 주소: main+12</text>
+<text x="700" y="249" font-size="12" fill="#fff" text-anchor="middle">a = 3, b = 4</text>
+<rect x="600" y="110" width="200" height="72" rx="3" fill="#14a38b" stroke="#14a38b" stroke-width="1.5"/>
+<text x="700" y="132" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">square(a)</text>
+<text x="700" y="152" font-size="12" fill="#fff" text-anchor="middle">반환 주소: area+7</text>
+<text x="700" y="169" font-size="12" fill="#fff" text-anchor="middle">x = 3</text>
+<line x1="850" y1="120" x2="806" y2="120" stroke="#d9611c" stroke-width="1.6" marker-end="url(#ao)"/>
+<text x="852" y="116" font-size="12" fill="#d9611c" text-anchor="start">SP</text>
+<line x1="30" y1="350" x2="850" y2="350" stroke="#5b6b7b" stroke-width="1.2"/>
+<text x="440" y="372" font-size="12" fill="#5b6b7b" text-anchor="middle">아래가 높은 주소(먼저 쌓인 프레임). 대부분의 CPU에서 스택은 낮은 주소 쪽으로 자란다.</text></svg>

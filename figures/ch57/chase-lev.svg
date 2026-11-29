@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" font-family="Pretendard, sans-serif"><defs><marker id="a1b3a6b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b3a6b"/></marker><marker id="a14a38b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14a38b"/></marker><marker id="ad9611c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker><marker id="a2e86c1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e86c1"/></marker><marker id="ab7950b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b7950b"/></marker><marker id="a6c3483" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6c3483"/></marker><marker id="aeef2f9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#eef2f9"/></marker><marker id="a5b6b7b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs><rect width="900" height="330" fill="white"/><text x="450" y="26" font-size="15" fill="#1b3a6b" text-anchor="middle" font-weight="bold">체이스–레브 덱: 주인은 bottom에서, 도둑은 top에서</text>
+<rect x="140" y="110" width="70" height="46" rx="6" fill="white" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="175.0" y="137.9" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal"></text>
+<text x="175" y="176" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">0</text>
+<rect x="210" y="110" width="70" height="46" rx="6" fill="white" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="245.0" y="137.9" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal"></text>
+<text x="245" y="176" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">1</text>
+<rect x="280" y="110" width="70" height="46" rx="6" fill="#e6f6f2" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="315.0" y="137.9" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">t1</text>
+<text x="315" y="176" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">2</text>
+<rect x="350" y="110" width="70" height="46" rx="6" fill="#e6f6f2" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="385.0" y="137.9" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">t2</text>
+<text x="385" y="176" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">3</text>
+<rect x="420" y="110" width="70" height="46" rx="6" fill="#e6f6f2" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="455.0" y="137.9" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">t3</text>
+<text x="455" y="176" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">4</text>
+<rect x="490" y="110" width="70" height="46" rx="6" fill="#e6f6f2" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="525.0" y="137.9" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">t4</text>
+<text x="525" y="176" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">5</text>
+<rect x="560" y="110" width="70" height="46" rx="6" fill="#e6f6f2" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="595.0" y="137.9" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">t5</text>
+<text x="595" y="176" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">6</text>
+<rect x="630" y="110" width="70" height="46" rx="6" fill="white" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="665.0" y="137.9" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal"></text>
+<text x="665" y="176" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">7</text>
+<rect x="700" y="110" width="70" height="46" rx="6" fill="white" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="735.0" y="137.9" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal"></text>
+<text x="735" y="176" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">8</text>
+<text x="315" y="60" font-size="13" fill="#d9611c" text-anchor="middle" font-weight="bold">top = 2</text>
+<line x1="315" y1="68" x2="315" y2="106" stroke="#d9611c" stroke-width="1.8" marker-end="url(#ad9611c)"/>
+<text x="665" y="60" font-size="13" fill="#14a38b" text-anchor="middle" font-weight="bold">bottom = 7</text>
+<line x1="665" y1="68" x2="665" y2="106" stroke="#14a38b" stroke-width="1.8" marker-end="url(#a14a38b)"/>
+<rect x="30" y="220" width="250" height="80" rx="6" fill="white" stroke="#d9611c" stroke-width="1.5"/>
+<text x="155.0" y="264.9" font-size="14" fill="#d9611c" text-anchor="middle" font-weight="normal"></text>
+<text x="155" y="248" font-size="13" fill="#d9611c" text-anchor="middle" font-weight="bold">도둑들: steal()</text>
+<text x="155" y="272" font-size="12" fill="#d9611c" text-anchor="middle" font-weight="normal">t1을 CAS(top, 2, 3)로 가져감</text>
+<rect x="620" y="220" width="250" height="80" rx="6" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<text x="745.0" y="264.9" font-size="14" fill="#14a38b" text-anchor="middle" font-weight="normal"></text>
+<text x="745" y="248" font-size="13" fill="#14a38b" text-anchor="middle" font-weight="bold">주인: push / pop</text>
+<text x="745" y="272" font-size="12" fill="#14a38b" text-anchor="middle" font-weight="normal">t5를 꺼냄, 경합 없음 (LIFO)</text>
+<rect x="320" y="220" width="260" height="80" rx="6" fill="#fdf6e0" stroke="#b7950b" stroke-width="1.5"/>
+<text x="450.0" y="264.9" font-size="14" fill="#b7950b" text-anchor="middle" font-weight="normal"></text>
+<text x="450" y="248" font-size="12" fill="#b7950b" text-anchor="middle" font-weight="bold">하나 남았을 때 (top = bottom - 1)</text>
+<text x="450" y="272" font-size="12" fill="#b7950b" text-anchor="middle" font-weight="normal">주인도 CAS(top)로 도둑과 경쟁</text>
+<path d="M155,220 L310,160" fill="none" stroke="#d9611c" stroke-width="1.8" marker-end="url(#ad9611c)"/>
+<path d="M745,220 L600,160" fill="none" stroke="#14a38b" stroke-width="1.8" marker-end="url(#a14a38b)"/></svg>

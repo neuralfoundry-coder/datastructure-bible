@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" font-family="Pretendard, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1b3a6b"/></marker></defs>
+<rect width="800" height="360" fill="#fff"/>
+<text x="200" y="28" font-size="16" text-anchor="middle" fill="#1b3a6b" font-weight="bold">속성 그래프</text>
+<text x="600" y="28" font-size="16" text-anchor="middle" fill="#1b3a6b" font-weight="bold">RDF 트리플 + 세 색인</text>
+<rect x="30" y="60" width="140" height="90" rx="10" fill="#eef2f9" stroke="#1b3a6b" stroke-width="2"/>
+<text x="100" y="82" font-size="13" text-anchor="middle" fill="#6c3483" font-weight="bold">:Person</text>
+<text x="100" y="105" font-size="13" text-anchor="middle">name: "지수"</text>
+<text x="100" y="125" font-size="13" text-anchor="middle">age: 29</text>
+<rect x="240" y="60" width="140" height="90" rx="10" fill="#eef2f9" stroke="#1b3a6b" stroke-width="2"/>
+<text x="310" y="82" font-size="13" text-anchor="middle" fill="#6c3483" font-weight="bold">:Company</text>
+<text x="310" y="105" font-size="13" text-anchor="middle">name: "가나랩"</text>
+<line x1="170" y1="105" x2="238" y2="105" stroke="#1b3a6b" stroke-width="2" marker-end="url(#a)"/>
+<text x="205" y="180" font-size="13" text-anchor="middle" fill="#d9611c" font-weight="bold">WORKS_AT</text>
+<text x="205" y="198" font-size="13" text-anchor="middle" fill="#d9611c">since: 2021</text>
+<line x1="205" y1="110" x2="205" y2="165" stroke="#d9611c" stroke-dasharray="4 3"/>
+<text x="200" y="240" font-size="12.5" text-anchor="middle" fill="#5b6b7b">노드·간선이 레이블과 속성을 직접 가진다.</text>
+<text x="200" y="260" font-size="12.5" text-anchor="middle" fill="#5b6b7b">각 노드가 자기 간선 목록을 쥔다.</text>
+<line x1="400" y1="45" x2="400" y2="340" stroke="#d5dde6"/>
+<g font-size="12.5" font-family="Menlo, monospace">
+<rect x="420" y="50" width="360" height="130" rx="6" fill="#fcf3cf" stroke="#b7950b"/>
+<text x="432" y="72">(:지수,  rdf:type, :Person)</text>
+<text x="432" y="92">(:지수,  :name,    "지수")</text>
+<text x="432" y="112">(:지수,  :age,     29)</text>
+<text x="432" y="132">(:지수,  :worksAt, :가나랩)</text>
+<text x="432" y="152">(:가나랩, :name,    "가나랩")</text>
+<text x="432" y="172" fill="#5b6b7b">since 는 간선에 직접 못 붙인다</text>
+</g>
+<g font-size="13" text-anchor="middle">
+<rect x="420" y="200" width="110" height="60" rx="6" fill="#d6eaf8" stroke="#2e86c1"/><text x="475" y="225" font-weight="bold">SPO</text><text x="475" y="245" font-size="11">주어로 시작</text>
+<rect x="545" y="200" width="110" height="60" rx="6" fill="#e8f6f3" stroke="#14a38b"/><text x="600" y="225" font-weight="bold">POS</text><text x="600" y="245" font-size="11">술어로 시작</text>
+<rect x="670" y="200" width="110" height="60" rx="6" fill="#f4ecf7" stroke="#6c3483"/><text x="725" y="225" font-weight="bold">OSP</text><text x="725" y="245" font-size="11">목적어로 시작</text>
+</g>
+<text x="600" y="290" font-size="12.5" text-anchor="middle" fill="#5b6b7b">어떤 패턴이든 고정된 항이 접두사인 색인 하나로</text>
+<text x="600" y="310" font-size="12.5" text-anchor="middle" fill="#5b6b7b">범위 탐색 한 번에 답한다 (사전 인코딩된 정수 ID)</text>
+</svg>

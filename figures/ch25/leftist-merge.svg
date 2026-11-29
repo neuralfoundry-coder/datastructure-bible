@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 380" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs>
+<rect width="860" height="380" fill="#ffffff"/>
+<text x="150" y="24" font-size="15" fill="#1b3a6b" text-anchor="middle" font-weight="bold">(가) 두 레프티스트 힙</text>
+<line x1="72.39736887650072" y1="85.20526224699857" x2="47.602631123499286" y2="134.79473775300144" stroke="#5b6b7b" stroke-width="1.6"/>
+<line x1="87.60263112349928" y1="85.20526224699857" x2="112.39736887650072" y2="134.79473775300144" stroke="#d9611c" stroke-width="2.4"/>
+<circle cx="80" cy="70" r="17" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="80" y="75.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">2</text>
+<text x="104" y="58" font-size="11" fill="#6c3483" text-anchor="start" font-weight="normal">r2</text>
+<circle cx="40" cy="150" r="17" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="40" y="155.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">6</text>
+<text x="64" y="138" font-size="11" fill="#6c3483" text-anchor="start" font-weight="normal">r1</text>
+<circle cx="120" cy="150" r="17" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="120" y="155.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">4</text>
+<text x="144" y="138" font-size="11" fill="#6c3483" text-anchor="start" font-weight="normal">r1</text>
+<line x1="212.3973688765007" y1="85.20526224699857" x2="187.6026311234993" y2="134.79473775300144" stroke="#5b6b7b" stroke-width="1.6"/>
+<line x1="227.6026311234993" y1="85.20526224699857" x2="252.3973688765007" y2="134.79473775300144" stroke="#d9611c" stroke-width="2.4"/>
+<circle cx="220" cy="70" r="17" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="220" y="75.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">3</text>
+<text x="244" y="58" font-size="11" fill="#6c3483" text-anchor="start" font-weight="normal">r2</text>
+<circle cx="180" cy="150" r="17" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="180" y="155.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">5</text>
+<text x="204" y="138" font-size="11" fill="#6c3483" text-anchor="start" font-weight="normal">r1</text>
+<circle cx="260" cy="150" r="17" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="260" y="155.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">9</text>
+<text x="284" y="138" font-size="11" fill="#6c3483" text-anchor="start" font-weight="normal">r1</text>
+<text x="150" y="205" font-size="12" fill="#d9611c" text-anchor="middle" font-weight="normal">주황 선: 오른쪽 척추(길이는 log(n+1) 이하)</text>
+<text x="445" y="24" font-size="15" fill="#1b3a6b" text-anchor="middle" font-weight="bold">(나) 척추끼리 정렬 병합</text>
+<circle cx="360" cy="70" r="17" fill="#d9611c" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="360" y="75.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">2</text>
+<line x1="372.0208152801713" y1="82.0208152801713" x2="402.9791847198287" y2="112.9791847198287" stroke="#d9611c" stroke-width="2.4"/>
+<circle cx="415" cy="125" r="17" fill="#d9611c" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="415" y="130.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">3</text>
+<line x1="427.0208152801713" y1="137.02081528017132" x2="457.9791847198287" y2="167.97918471982868" stroke="#d9611c" stroke-width="2.4"/>
+<circle cx="470" cy="180" r="17" fill="#d9611c" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="470" y="185.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">4</text>
+<line x1="482.0208152801713" y1="192.02081528017132" x2="512.9791847198287" y2="222.97918471982868" stroke="#d9611c" stroke-width="2.4"/>
+<circle cx="525" cy="235" r="17" fill="#d9611c" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="525" y="240.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">9</text>
+<text x="545" y="90" font-size="12" fill="#5b6b7b" text-anchor="start" font-weight="normal">작은 뿌리를 위로,</text>
+<text x="545" y="108" font-size="12" fill="#5b6b7b" text-anchor="start" font-weight="normal">남은 왼쪽 자식은</text>
+<text x="545" y="126" font-size="12" fill="#5b6b7b" text-anchor="start" font-weight="normal">그대로 매단다</text>
+<text x="700" y="24" font-size="15" fill="#1b3a6b" text-anchor="middle" font-weight="bold">(다) 아래에서 위로 rank 비교·교환</text>
+<line x1="728.9365466512486" y1="82.90736224021003" x2="691.0634533487514" y2="127.09263775978997" stroke="#5b6b7b" stroke-width="1.6"/>
+<line x1="751.0634533487514" y1="82.90736224021003" x2="788.9365466512486" y2="127.09263775978997" stroke="#d9611c" stroke-width="2.4"/>
+<line x1="671.5656380479338" y1="154.76013341611582" x2="648.4343619520662" y2="195.23986658388418" stroke="#5b6b7b" stroke-width="1.6"/>
+<line x1="688.4343619520662" y1="154.76013341611582" x2="711.5656380479338" y2="195.23986658388418" stroke="#5b6b7b" stroke-width="1.6"/>
+<line x1="713.3033719241541" y1="225.62546551030698" x2="696.6966280758459" y2="264.374534489693" stroke="#5b6b7b" stroke-width="1.6"/>
+<circle cx="740" cy="70" r="17" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="740" y="75.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">2</text>
+<text x="764" y="58" font-size="11" fill="#6c3483" text-anchor="start" font-weight="normal">r2</text>
+<circle cx="680" cy="140" r="17" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="680" y="145.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">3</text>
+<text x="704" y="128" font-size="11" fill="#6c3483" text-anchor="start" font-weight="normal">r2</text>
+<circle cx="800" cy="140" r="17" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="800" y="145.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">6</text>
+<text x="824" y="128" font-size="11" fill="#6c3483" text-anchor="start" font-weight="normal">r1</text>
+<circle cx="640" cy="210" r="17" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="640" y="215.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">5</text>
+<text x="664" y="198" font-size="11" fill="#6c3483" text-anchor="start" font-weight="normal">r1</text>
+<circle cx="720" cy="210" r="17" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="720" y="215.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">4</text>
+<text x="744" y="198" font-size="11" fill="#6c3483" text-anchor="start" font-weight="normal">r1</text>
+<circle cx="690" cy="280" r="17" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="690" y="285.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">9</text>
+<text x="714" y="268" font-size="11" fill="#6c3483" text-anchor="start" font-weight="normal">r1</text>
+<text x="740" y="330" font-size="12" fill="#5b6b7b" text-anchor="middle" font-weight="normal">4: 왼쪽(없음,r0) &lt; 오른쪽(9,r1), 교환</text>
+<text x="740" y="350" font-size="12" fill="#5b6b7b" text-anchor="middle" font-weight="normal">2: 왼쪽(6,r1) &lt; 오른쪽(3,r2), 교환</text>
+<line x1="300" y1="120" x2="330" y2="120" stroke="#5b6b7b" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="600" y1="160" x2="625" y2="160" stroke="#5b6b7b" stroke-width="2" marker-end="url(#ar)"/>
+</svg>

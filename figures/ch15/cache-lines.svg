@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs>
+<rect width="900" height="400" fill="white"/>
+<text x="450" y="28" font-size="17" fill="#1b3a6b" text-anchor="middle" font-weight="bold">같은 키 4개를 찾을 때 건드리는 캐시 라인(64바이트)</text>
+<text x="40" y="75" font-size="15" fill="#d9611c" text-anchor="start" font-weight="bold">체이닝</text>
+<rect x="140" y="55" width="36" height="30" rx="3" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="180" y="55" width="36" height="30" rx="3" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="220" y="55" width="36" height="30" rx="3" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="260" y="55" width="36" height="30" rx="3" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="300" y="55" width="36" height="30" rx="3" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="340" y="55" width="36" height="30" rx="3" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="380" y="55" width="36" height="30" rx="3" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="420" y="55" width="36" height="30" rx="3" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="136" y="50" width="322" height="40" rx="5" fill="none" stroke="#d9611c" stroke-width="2"/>
+<rect x="520" y="60" width="80" height="30" rx="3" fill="white" stroke="#d9611c" stroke-width="1.5"/>
+<text x="560" y="80" font-size="12" fill="#1c2733" text-anchor="middle" font-weight="normal">노드 1</text>
+<rect x="516" y="55" width="88" height="40" rx="5" fill="none" stroke="#d9611c" stroke-width="1"/>
+<rect x="700" y="120" width="80" height="30" rx="3" fill="white" stroke="#d9611c" stroke-width="1.5"/>
+<text x="740" y="140" font-size="12" fill="#1c2733" text-anchor="middle" font-weight="normal">노드 2</text>
+<rect x="696" y="115" width="88" height="40" rx="5" fill="none" stroke="#d9611c" stroke-width="1"/>
+<rect x="560" y="150" width="80" height="30" rx="3" fill="white" stroke="#d9611c" stroke-width="1.5"/>
+<text x="600" y="170" font-size="12" fill="#1c2733" text-anchor="middle" font-weight="normal">노드 3</text>
+<rect x="556" y="145" width="88" height="40" rx="5" fill="none" stroke="#d9611c" stroke-width="1"/>
+<rect x="760" y="60" width="80" height="30" rx="3" fill="white" stroke="#d9611c" stroke-width="1.5"/>
+<text x="800" y="80" font-size="12" fill="#1c2733" text-anchor="middle" font-weight="normal">노드 4</text>
+<rect x="756" y="55" width="88" height="40" rx="5" fill="none" stroke="#d9611c" stroke-width="1"/>
+<path d="M200,85 C300,160 450,90 520,75" stroke="#d9611c" stroke-width="1.5" fill="none" marker-end="url(#ar)"/>
+<path d="M600,75 C640,90 680,110 700,130" stroke="#d9611c" stroke-width="1.5" fill="none" marker-end="url(#ar)"/>
+<path d="M700,145 C670,155 650,162 642,165" stroke="#d9611c" stroke-width="1.5" fill="none" marker-end="url(#ar)"/>
+<path d="M640,170 C760,185 830,140 810,93" stroke="#d9611c" stroke-width="1.5" fill="none" marker-end="url(#ar)"/>
+<text x="450" y="205" font-size="13" fill="#d9611c" text-anchor="middle" font-weight="normal">버킷 배열 1줄 + 노드마다 1줄: 캐시 라인 5개, 다음 주소는 앞 노드를 읽어야 안다(프리페치 불가).</text>
+<text x="40" y="265" font-size="15" fill="#14a38b" text-anchor="start" font-weight="bold">개방 주소</text>
+<rect x="140" y="245" width="36" height="30" rx="3" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="180" y="245" width="36" height="30" rx="3" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="220" y="245" width="36" height="30" rx="3" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="260" y="245" width="36" height="30" rx="3" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="300" y="245" width="36" height="30" rx="3" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="340" y="245" width="36" height="30" rx="3" fill="#d5f5ee" stroke="#14a38b" stroke-width="1.5"/>
+<rect x="380" y="245" width="36" height="30" rx="3" fill="#d5f5ee" stroke="#14a38b" stroke-width="1.5"/>
+<rect x="420" y="245" width="36" height="30" rx="3" fill="#d5f5ee" stroke="#14a38b" stroke-width="1.5"/>
+<rect x="460" y="245" width="36" height="30" rx="3" fill="#d5f5ee" stroke="#14a38b" stroke-width="1.5"/>
+<rect x="500" y="245" width="36" height="30" rx="3" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="540" y="245" width="36" height="30" rx="3" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="580" y="245" width="36" height="30" rx="3" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="620" y="245" width="36" height="30" rx="3" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="660" y="245" width="36" height="30" rx="3" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="700" y="245" width="36" height="30" rx="3" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="740" y="245" width="36" height="30" rx="3" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.5"/>
+<rect x="136" y="240" width="322" height="40" rx="5" fill="none" stroke="#2e86c1" stroke-width="1.5"/>
+<rect x="456" y="240" width="322" height="40" rx="5" fill="none" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="450" y="315" font-size="13" fill="#14a38b" text-anchor="middle" font-weight="normal">연속된 칸 4개: 캐시 라인 1–2개, 다음 칸 주소가 뻔해 하드웨어 프리페처가 미리 가져온다.</text>
+<text x="450" y="360" font-size="12" fill="#5b6b7b" text-anchor="middle" font-weight="normal">(칸 8바이트 가정. 파란 테두리가 캐시 라인 경계)</text>
+</svg>

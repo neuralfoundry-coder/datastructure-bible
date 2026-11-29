@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="Pretendard, sans-serif">
+<rect width="800" height="400" fill="#ffffff"/>
+<text x="400" y="28" text-anchor="middle" font-size="18" font-weight="bold" fill="#1b3a6b">메모리 계층: 가까울수록 작고 빠르다</text>
+<g font-size="14">
+<polygon points="300,50 340,50 360,95 280,95" fill="#d9611c"/><text x="320" y="80" text-anchor="middle" fill="#fff" font-weight="bold">레지스터</text>
+<polygon points="280,100 360,100 380,145 260,145" fill="#b7950b"/><text x="320" y="130" text-anchor="middle" fill="#fff" font-weight="bold">L1</text>
+<polygon points="260,150 380,150 400,195 240,195" fill="#14a38b"/><text x="320" y="180" text-anchor="middle" fill="#fff" font-weight="bold">L2</text>
+<polygon points="240,200 400,200 420,245 220,245" fill="#2e86c1"/><text x="320" y="230" text-anchor="middle" fill="#fff" font-weight="bold">L3 (공유)</text>
+<polygon points="220,250 420,250 440,295 200,295" fill="#1b3a6b"/><text x="320" y="280" text-anchor="middle" fill="#fff" font-weight="bold">DRAM</text>
+<polygon points="200,300 440,300 460,345 180,345" fill="#6c3483"/><text x="320" y="330" text-anchor="middle" fill="#fff" font-weight="bold">SSD / 디스크</text>
+</g>
+<g font-size="13" fill="#333">
+<text x="480" y="70" font-weight="bold" fill="#5b6b7b">크기(대략)</text><text x="620" y="70" font-weight="bold" fill="#5b6b7b">지연(대략)</text>
+<text x="480" y="128">수십 KB</text><text x="620" y="128">약 1 ns (4–5 사이클)</text>
+<text x="480" y="178">수백 KB–수 MB</text><text x="620" y="178">수 ns</text>
+<text x="480" y="228">수–수백 MB</text><text x="620" y="228">10–40 ns</text>
+<text x="480" y="278">수–수천 GB</text><text x="620" y="278">약 100 ns</text>
+<text x="480" y="328">TB 단위</text><text x="620" y="328">10 µs–10 ms</text>
+<text x="480" y="90">수백 바이트</text><text x="620" y="90">1 사이클 미만</text>
+</g>
+<rect x="40" y="360" width="720" height="32" rx="6" fill="#eef2f9"/>
+<text x="400" y="381" text-anchor="middle" font-size="13" fill="#5b6b7b">DRAM 한 번 읽는 시간에 코어는 수백 개의 명령을 실행할 수 있다. 데이터 구조의 배치가 속도를 정한다.</text>
+</svg>

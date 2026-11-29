@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" font-family="Pretendard, sans-serif">
+<rect width="800" height="360" fill="#ffffff"/>
+<g stroke="#5b6b7b" stroke-width="1.5">
+<line x1="400" y1="50" x2="200" y2="120"/><line x1="400" y1="50" x2="600" y2="120"/>
+<line x1="200" y1="120" x2="100" y2="190"/><line x1="200" y1="120" x2="300" y2="190"/>
+<line x1="600" y1="120" x2="500" y2="190"/><line x1="600" y1="120" x2="700" y2="190"/>
+<line x1="100" y1="190" x2="50" y2="260"/><line x1="100" y1="190" x2="150" y2="260"/>
+<line x1="300" y1="190" x2="250" y2="260"/><line x1="300" y1="190" x2="350" y2="260"/>
+<line x1="500" y1="190" x2="450" y2="260"/><line x1="500" y1="190" x2="550" y2="260"/>
+<line x1="700" y1="190" x2="650" y2="260"/><line x1="700" y1="190" x2="750" y2="260"/>
+</g>
+<g font-size="15" text-anchor="middle">
+<rect x="355" y="30" width="90" height="36" rx="6" fill="#1b3a6b"/><text x="400" y="54" fill="#fff">루트 (공개키)</text>
+<rect x="160" y="102" width="80" height="36" rx="6" fill="#d9611c"/><text x="200" y="126" fill="#fff">N(1,0)</text>
+<rect x="560" y="102" width="80" height="36" rx="6" fill="#14a38b"/><text x="600" y="126" fill="#fff">N(1,1) 형제</text>
+<rect x="60" y="172" width="80" height="36" rx="6" fill="#14a38b"/><text x="100" y="196" fill="#fff">형제</text>
+<rect x="260" y="172" width="80" height="36" rx="6" fill="#d9611c"/><text x="300" y="196" fill="#fff">계산</text>
+<rect x="460" y="172" width="80" height="36" rx="6" fill="#eef2f9" stroke="#5b6b7b"/><text x="500" y="196">N</text>
+<rect x="660" y="172" width="80" height="36" rx="6" fill="#eef2f9" stroke="#5b6b7b"/><text x="700" y="196">N</text>
+</g>
+<g font-size="14" text-anchor="middle">
+<rect x="20" y="245" width="60" height="32" rx="5" fill="#eef2f9" stroke="#5b6b7b"/><text x="50" y="266">L0</text>
+<rect x="120" y="245" width="60" height="32" rx="5" fill="#eef2f9" stroke="#5b6b7b"/><text x="150" y="266">L1</text>
+<rect x="220" y="245" width="60" height="32" rx="5" fill="#d9611c"/><text x="250" y="266" fill="#fff">L2 서명</text>
+<rect x="320" y="245" width="60" height="32" rx="5" fill="#14a38b"/><text x="350" y="266" fill="#fff">L3</text>
+<rect x="420" y="245" width="60" height="32" rx="5" fill="#eef2f9" stroke="#5b6b7b"/><text x="450" y="266">L4</text>
+<rect x="520" y="245" width="60" height="32" rx="5" fill="#eef2f9" stroke="#5b6b7b"/><text x="550" y="266">L5</text>
+<rect x="620" y="245" width="60" height="32" rx="5" fill="#eef2f9" stroke="#5b6b7b"/><text x="650" y="266">L6</text>
+<rect x="720" y="245" width="60" height="32" rx="5" fill="#eef2f9" stroke="#5b6b7b"/><text x="750" y="266">L7</text>
+</g>
+<g font-size="14" fill="#1c2733">
+<rect x="40" y="300" width="18" height="14" fill="#d9611c"/><text x="66" y="312">검증자가 다시 계산하는 노드 (잎 2에서 루트까지)</text>
+<rect x="40" y="326" width="18" height="14" fill="#14a38b"/><text x="66" y="338">서명에 담기는 인증 경로: L3, 형제(1,0쪽), N(1,1) = 높이 h개</text>
+</g>
+</svg>

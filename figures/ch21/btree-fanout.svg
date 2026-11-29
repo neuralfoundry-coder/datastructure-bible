@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" font-family="Pretendard, sans-serif"><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs><rect width="900" height="330" fill="white"/><text x="450" y="24" font-size="15" fill="#1b3a6b" text-anchor="middle" font-weight="bold">한 노드 = 한 페이지: 팬아웃이 클수록 트리가 낮아진다 (n = 10억)</text>
+<text x="20" y="92" font-size="14" fill="#1b3a6b" text-anchor="start" font-weight="bold">이진 트리 (팬아웃 2)</text>
+<rect x="330" y="70" width="420" height="32" rx="3" fill="#5b6b7b" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="762" y="92" font-size="14" fill="#5b6b7b" text-anchor="start" font-weight="bold">높이 약 30</text>
+<text x="20" y="162" font-size="14" fill="#1b3a6b" text-anchor="start" font-weight="bold">Rust BTreeMap (자식 6–12개)</text>
+<rect x="330" y="140" width="140" height="32" rx="3" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="482" y="162" font-size="14" fill="#2e86c1" text-anchor="start" font-weight="bold">높이 약 9–12</text>
+<text x="20" y="232" font-size="14" fill="#1b3a6b" text-anchor="start" font-weight="bold">16KiB 페이지 B+트리 (팬아웃 약 1000)</text>
+<rect x="330" y="210" width="42" height="32" rx="3" fill="#14a38b" stroke="#14a38b" stroke-width="1.5"/>
+<text x="384" y="232" font-size="14" fill="#14a38b" text-anchor="start" font-weight="bold">높이 약 3</text>
+<text x="450" y="300" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">디스크·SSD에서는 층 하나가 임의 읽기 한 번: 30번과 3번의 차이가 곧 지연 시간의 차이다</text></svg>

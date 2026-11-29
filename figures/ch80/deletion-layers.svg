@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="Pretendard, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs>
+<rect width="800" height="400" fill="#fff"/>
+<text x="400" y="26" text-anchor="middle" font-size="18" font-weight="bold" fill="#1b3a6b">DELETE 한 줄 뒤에도 데이터가 남는 곳들</text>
+<g font-size="13">
+<rect x="30" y="50" width="420" height="36" rx="5" fill="#1b3a6b"/><text x="45" y="73" fill="#fff">응용 캐시·검색 색인·분석용 복사본</text>
+<rect x="30" y="92" width="420" height="36" rx="5" fill="#2e86c1"/><text x="45" y="115" fill="#fff">DB 페이지의 빈 슬롯(삭제 표시, 묘비)</text>
+<rect x="30" y="134" width="420" height="36" rx="5" fill="#14a38b"/><text x="45" y="157" fill="#fff">WAL·커밋 로그·LSM의 옛 SSTable</text>
+<rect x="30" y="176" width="420" height="36" rx="5" fill="#b7950b"/><text x="45" y="199" fill="#fff">복제본·스냅숏·백업 테이프</text>
+<rect x="30" y="218" width="420" height="36" rx="5" fill="#6c3483"/><text x="45" y="241" fill="#fff">파일 시스템의 해제된 블록, 저널</text>
+<rect x="30" y="260" width="420" height="36" rx="5" fill="#d9611c"/><text x="45" y="283" fill="#fff">SSD 플래시 변환 계층(FTL)의 옛 페이지</text>
+<rect x="30" y="302" width="420" height="36" rx="5" fill="#5b6b7b"/><text x="45" y="325" fill="#fff">메모리·스왑·코어 덤프의 사본</text>
+</g>
+<g font-size="12" fill="#5b6b7b">
+<text x="460" y="73">만료·재색인 때까지</text>
+<text x="460" y="115">페이지 재사용·VACUUM 때까지</text>
+<text x="460" y="157">체크포인트·압축(compaction) 때까지</text>
+<text x="460" y="199">보존 기간(수개월–수년)</text>
+<text x="460" y="241">덮어쓸 때까지</text>
+<text x="460" y="283">쓰레기 수집 때까지</text>
+<text x="460" y="325">프로세스·장비 수명</text>
+</g>
+<rect x="30" y="350" width="740" height="40" rx="6" fill="#eef2f9" stroke="#14a38b"/>
+<text x="400" y="375" text-anchor="middle" font-size="14" fill="#1b3a6b">암호 파기: 모든 층의 사본을 사용자별 키로 암호화해 두고, 키 하나만 확실히 지운다</text>
+</svg>

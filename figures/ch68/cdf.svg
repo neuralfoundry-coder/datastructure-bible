@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" font-family="Pretendard, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs>
+<rect width="800" height="360" fill="#fff"/>
+<text x="20" y="28" font-size="18" font-weight="bold" fill="#1b3a6b">색인은 누적 분포 함수(CDF)를 근사하는 모델이다</text>
+<line x1="70" y1="310" x2="740" y2="310" stroke="#5b6b7b" stroke-width="2" marker-end="url(#a)"/>
+<line x1="70" y1="310" x2="70" y2="50" stroke="#5b6b7b" stroke-width="2" marker-end="url(#a)"/>
+<text x="740" y="335" font-size="14" text-anchor="end" fill="#5b6b7b">키 값</text>
+<text x="80" y="55" font-size="14" fill="#5b6b7b">배열 위치(순위)</text>
+<polygon points="70,290 290,212 330,178 520,130 560,90 740,62 740,92 560,120 520,160 330,208 290,242 70,320" fill="#14a38b" opacity="0.15"/>
+<polyline points="70,305 90,300 120,294 150,280 180,272 210,262 240,256 270,246 290,227 300,215 310,205 320,196 330,193 360,186 390,180 420,170 450,163 480,156 510,148 520,145 530,130 540,118 550,108 560,105 590,99 620,93 650,88 680,84 710,80 740,77" fill="none" stroke="#1b3a6b" stroke-width="3"/>
+<polyline points="70,305 290,227 330,193 520,145 560,105 740,77" fill="none" stroke="#d9611c" stroke-width="2" stroke-dasharray="7 4"/>
+<g fill="#d9611c"><circle cx="70" cy="305" r="4"/><circle cx="290" cy="227" r="4"/><circle cx="330" cy="193" r="4"/><circle cx="520" cy="145" r="4"/><circle cx="560" cy="105" r="4"/></g>
+<line x1="450" y1="310" x2="450" y2="163" stroke="#2e86c1" stroke-dasharray="3 3"/>
+<line x1="450" y1="163" x2="70" y2="163" stroke="#2e86c1" stroke-dasharray="3 3"/>
+<text x="455" y="300" font-size="13" fill="#2e86c1">질의 x</text>
+<text x="78" y="158" font-size="13" fill="#2e86c1">예측 위치 ± ε</text>
+<rect x="540" y="230" width="230" height="74" rx="6" fill="#eef2f9"/>
+<line x1="555" y1="250" x2="585" y2="250" stroke="#1b3a6b" stroke-width="3"/><text x="593" y="255" font-size="13" fill="#1b3a6b">실제 CDF × n</text>
+<line x1="555" y1="272" x2="585" y2="272" stroke="#d9611c" stroke-width="2" stroke-dasharray="7 4"/><text x="593" y="277" font-size="13" fill="#1b3a6b">조각별 선형 모델</text>
+<rect x="555" y="286" width="30" height="10" fill="#14a38b" opacity="0.3"/><text x="593" y="295" font-size="13" fill="#1b3a6b">오차 띠 ±ε</text>
+</svg>

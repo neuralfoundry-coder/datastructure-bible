@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" font-family="Pretendard, sans-serif"><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs><rect width="900" height="440" fill="white"/><text x="450" y="24" font-size="15" fill="#1b3a6b" text-anchor="middle" font-weight="bold">삭제 전 보충 (t = 2): 내려갈 자식(B)이 키 1개뿐이면 빌리거나 합친다</text>
+<text x="20" y="60" font-size="14" fill="#d9611c" text-anchor="start" font-weight="bold">빌리기 (회전)</text>
+<rect x="180" y="75" width="34" height="32" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="197.0" y="96" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">D</text>
+<rect x="100" y="150" width="34" height="32" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="117.0" y="171" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">B</text>
+<rect x="220" y="150" width="102" height="32" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="237.0" y="171" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">E</text>
+<line x1="254" y1="150" x2="254" y2="182" stroke="#1b3a6b" stroke-width="1"/>
+<text x="271.0" y="171" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">F</text>
+<line x1="288" y1="150" x2="288" y2="182" stroke="#1b3a6b" stroke-width="1"/>
+<text x="305.0" y="171" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">G</text>
+<line x1="180" y1="107" x2="117.0" y2="150" stroke="#5b6b7b" stroke-width="1.5"/>
+<line x1="214" y1="107" x2="271.0" y2="150" stroke="#5b6b7b" stroke-width="1.5"/>
+<line x1="380" y1="140" x2="480" y2="140" stroke="#5b6b7b" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="640" y="75" width="34" height="32" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="657.0" y="96" font-size="14" fill="#d9611c" text-anchor="middle" font-weight="bold">E</text>
+<rect x="560" y="150" width="68" height="32" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="577.0" y="171" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">B</text>
+<line x1="594" y1="150" x2="594" y2="182" stroke="#1b3a6b" stroke-width="1"/>
+<text x="611.0" y="171" font-size="14" fill="#d9611c" text-anchor="middle" font-weight="bold">D</text>
+<rect x="680" y="150" width="68" height="32" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="697.0" y="171" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">F</text>
+<line x1="714" y1="150" x2="714" y2="182" stroke="#1b3a6b" stroke-width="1"/>
+<text x="731.0" y="171" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">G</text>
+<line x1="640" y1="107" x2="594.0" y2="150" stroke="#5b6b7b" stroke-width="1.5"/>
+<line x1="674" y1="107" x2="714.0" y2="150" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="20" y="250" font-size="14" fill="#d9611c" text-anchor="start" font-weight="bold">병합</text>
+<rect x="160" y="265" width="68" height="32" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="177.0" y="286" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">D</text>
+<line x1="194" y1="265" x2="194" y2="297" stroke="#1b3a6b" stroke-width="1"/>
+<text x="211.0" y="286" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">H</text>
+<rect x="60" y="340" width="34" height="32" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="77.0" y="361" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">B</text>
+<rect x="160" y="340" width="34" height="32" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="177.0" y="361" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">F</text>
+<rect x="250" y="340" width="68" height="32" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="267.0" y="361" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">J</text>
+<line x1="284" y1="340" x2="284" y2="372" stroke="#1b3a6b" stroke-width="1"/>
+<text x="301.0" y="361" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">K</text>
+<line x1="160" y1="297" x2="77.0" y2="340" stroke="#5b6b7b" stroke-width="1.5"/>
+<line x1="194" y1="297" x2="177.0" y2="340" stroke="#5b6b7b" stroke-width="1.5"/>
+<line x1="228" y1="297" x2="284.0" y2="340" stroke="#5b6b7b" stroke-width="1.5"/>
+<line x1="380" y1="330" x2="480" y2="330" stroke="#5b6b7b" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="660" y="265" width="34" height="32" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="677.0" y="286" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">H</text>
+<rect x="560" y="340" width="102" height="32" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="577.0" y="361" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">B</text>
+<line x1="594" y1="340" x2="594" y2="372" stroke="#1b3a6b" stroke-width="1"/>
+<text x="611.0" y="361" font-size="14" fill="#d9611c" text-anchor="middle" font-weight="bold">D</text>
+<line x1="628" y1="340" x2="628" y2="372" stroke="#1b3a6b" stroke-width="1"/>
+<text x="645.0" y="361" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">F</text>
+<rect x="700" y="340" width="68" height="32" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="717.0" y="361" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">J</text>
+<line x1="734" y1="340" x2="734" y2="372" stroke="#1b3a6b" stroke-width="1"/>
+<text x="751.0" y="361" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">K</text>
+<line x1="660" y1="297" x2="611.0" y2="340" stroke="#5b6b7b" stroke-width="1.5"/>
+<line x1="694" y1="297" x2="734.0" y2="340" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="450" y="420" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">빌리기는 부모 키를 내리고 형제 키를 올린다. 병합은 부모 키를 끌어내려 두 형제를 합친다</text></svg>

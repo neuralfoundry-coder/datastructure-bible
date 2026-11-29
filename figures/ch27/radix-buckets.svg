@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs>
+<rect width="900" height="400" fill="#ffffff"/>
+<text x="20" y="48" font-size="14" fill="#1b3a6b" text-anchor="start" font-weight="bold">(가) last = 8 (2진 001000): 버킷 i = (key XOR last)의 최상위 비트 위치 + 1</text>
+<rect x="20" y="60" width="112" height="90" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.2"/>
+<text x="76" y="78" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="bold">버킷 0</text>
+<text x="76" y="94" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">= 8</text>
+<circle cx="42" cy="124" r="15" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="42" y="128.32" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">8</text>
+<rect x="144" y="60" width="112" height="90" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.2"/>
+<text x="200" y="78" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="bold">버킷 1</text>
+<text x="200" y="94" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">9</text>
+<rect x="268" y="60" width="112" height="90" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.2"/>
+<text x="324" y="78" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="bold">버킷 2</text>
+<text x="324" y="94" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">10~11</text>
+<circle cx="290" cy="124" r="15" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="290" y="128.32" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">11</text>
+<rect x="392" y="60" width="112" height="90" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.2"/>
+<text x="448" y="78" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="bold">버킷 3</text>
+<text x="448" y="94" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">12~15</text>
+<rect x="516" y="60" width="112" height="90" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.2"/>
+<text x="572" y="78" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="bold">버킷 4</text>
+<text x="572" y="94" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">(없음)</text>
+<rect x="640" y="60" width="112" height="90" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.2"/>
+<text x="696" y="78" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="bold">버킷 5</text>
+<text x="696" y="94" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">16~31</text>
+<circle cx="662" cy="124" r="15" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="662" y="128.32" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">19</text>
+<circle cx="696" cy="124" r="15" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="696" y="128.32" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">27</text>
+<circle cx="730" cy="124" r="15" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="730" y="128.32" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">30</text>
+<rect x="764" y="60" width="112" height="90" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.2"/>
+<text x="820" y="78" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="bold">버킷 6</text>
+<text x="820" y="94" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">32~63</text>
+<circle cx="786" cy="124" r="15" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="786" y="128.32" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">40</text>
+<text x="20" y="238" font-size="14" fill="#1b3a6b" text-anchor="start" font-weight="bold">(나) 8과 11을 꺼낸 뒤: 버킷 5를 비우며 최솟값 19를 새 last로, 원소를 낮은 버킷으로</text>
+<rect x="20" y="250" width="112" height="90" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.2"/>
+<text x="76" y="268" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="bold">버킷 0</text>
+<text x="76" y="284" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">= 19</text>
+<circle cx="42" cy="314" r="15" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="42" y="318.32" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">19</text>
+<rect x="144" y="250" width="112" height="90" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.2"/>
+<text x="200" y="268" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="bold">버킷 1</text>
+<text x="200" y="284" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">(없음)</text>
+<rect x="268" y="250" width="112" height="90" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.2"/>
+<text x="324" y="268" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="bold">버킷 2</text>
+<text x="324" y="284" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">(없음)</text>
+<rect x="392" y="250" width="112" height="90" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.2"/>
+<text x="448" y="268" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="bold">버킷 3</text>
+<text x="448" y="284" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">20~23</text>
+<rect x="516" y="250" width="112" height="90" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.2"/>
+<text x="572" y="268" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="bold">버킷 4</text>
+<text x="572" y="284" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">24~31</text>
+<circle cx="538" cy="314" r="15" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="538" y="318.32" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">27</text>
+<circle cx="572" cy="314" r="15" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="572" y="318.32" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">30</text>
+<rect x="640" y="250" width="112" height="90" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.2"/>
+<text x="696" y="268" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="bold">버킷 5</text>
+<text x="696" y="284" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">(없음)</text>
+<rect x="764" y="250" width="112" height="90" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.2"/>
+<text x="820" y="268" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="bold">버킷 6</text>
+<text x="820" y="284" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">32~63</text>
+<circle cx="786" cy="314" r="15" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="786" y="318.32" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">40</text>
+<path d="M 640,152 C 640,200 540,210 520,248" fill="none" stroke="#d9611c" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M 640,152 C 640,200 100,200 80,248" fill="none" stroke="#d9611c" stroke-width="2" marker-end="url(#ar)"/>
+<text x="450" y="375" font-size="13" fill="#d9611c" text-anchor="middle" font-weight="normal">원소는 항상 더 낮은 번호의 버킷으로만 이동한다. 64비트 키면 원소 하나가 최대 64번 이동한다</text>
+</svg>

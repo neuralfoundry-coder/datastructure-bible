@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 230" font-family="Pretendard, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker></defs>
+<rect width="800" height="230" fill="#ffffff"/>
+<text x="60" y="26" font-size="15" fill="#1b3a6b" font-weight="bold">키 31 찾기: 위층에서 크게 건너뛰고, 넘치면 한 층 내려간다</text>
+<rect x="60" y="130" width="36" height="22" rx="3" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1"/>
+<rect x="60" y="100" width="36" height="22" rx="3" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1"/>
+<rect x="60" y="70" width="36" height="22" rx="3" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1"/>
+<rect x="60" y="40" width="36" height="22" rx="3" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1"/>
+<text x="78" y="170" font-size="14" text-anchor="middle" fill="#1b3a6b">머리</text>
+<rect x="132" y="130" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<text x="150" y="170" font-size="14" text-anchor="middle" fill="#1b3a6b">3</text>
+<rect x="204" y="130" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<rect x="204" y="100" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<text x="222" y="170" font-size="14" text-anchor="middle" fill="#1b3a6b">7</text>
+<rect x="276" y="130" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<text x="294" y="170" font-size="14" text-anchor="middle" fill="#1b3a6b">12</text>
+<rect x="348" y="130" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<rect x="348" y="100" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<rect x="348" y="70" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<rect x="348" y="40" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<text x="366" y="170" font-size="14" text-anchor="middle" fill="#1b3a6b">19</text>
+<rect x="420" y="130" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<text x="438" y="170" font-size="14" text-anchor="middle" fill="#1b3a6b">25</text>
+<rect x="492" y="130" width="36" height="22" rx="3" fill="#14a38b" stroke="#1b3a6b" stroke-width="1"/>
+<rect x="492" y="100" width="36" height="22" rx="3" fill="#14a38b" stroke="#1b3a6b" stroke-width="1"/>
+<text x="510" y="170" font-size="14" text-anchor="middle" fill="#1b3a6b">31</text>
+<rect x="564" y="130" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<rect x="564" y="100" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<rect x="564" y="70" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<text x="582" y="170" font-size="14" text-anchor="middle" fill="#1b3a6b">40</text>
+<rect x="636" y="130" width="36" height="22" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1"/>
+<text x="654" y="170" font-size="14" text-anchor="middle" fill="#1b3a6b">48</text>
+<rect x="708" y="130" width="36" height="22" rx="3" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1"/>
+<rect x="708" y="100" width="36" height="22" rx="3" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1"/>
+<rect x="708" y="70" width="36" height="22" rx="3" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1"/>
+<rect x="708" y="40" width="36" height="22" rx="3" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1"/>
+<text x="726" y="170" font-size="14" text-anchor="middle" fill="#1b3a6b">끝</text>
+<line x1="96" y1="141" x2="130" y2="141" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="168" y1="141" x2="202" y2="141" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="240" y1="141" x2="274" y2="141" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="312" y1="141" x2="346" y2="141" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="384" y1="141" x2="418" y2="141" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="456" y1="141" x2="490" y2="141" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="528" y1="141" x2="562" y2="141" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="600" y1="141" x2="634" y2="141" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="672" y1="141" x2="706" y2="141" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="96" y1="111" x2="202" y2="111" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="240" y1="111" x2="346" y2="111" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="384" y1="111" x2="490" y2="111" stroke="#d9611c" stroke-width="2.4" marker-end="url(#b)"/>
+<line x1="528" y1="111" x2="562" y2="111" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="600" y1="111" x2="706" y2="111" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="96" y1="81" x2="346" y2="81" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="384" y1="81" x2="562" y2="81" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="600" y1="81" x2="706" y2="81" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="96" y1="51" x2="346" y2="51" stroke="#d9611c" stroke-width="2.4" marker-end="url(#b)"/>
+<line x1="384" y1="51" x2="706" y2="51" stroke="#5b6b7b" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="50" y="146" font-size="12" text-anchor="end" fill="#5b6b7b">L0</text>
+<text x="50" y="116" font-size="12" text-anchor="end" fill="#5b6b7b">L1</text>
+<text x="50" y="86" font-size="12" text-anchor="end" fill="#5b6b7b">L2</text>
+<text x="50" y="56" font-size="12" text-anchor="end" fill="#5b6b7b">L3</text><text x="60" y="215" font-size="12" fill="#5b6b7b">주황 화살표 = 실제로 따라간 링크. 19에서 L2의 다음(40)은 31보다 크므로 내려가고, L1에서 31에 닿는다.</text></svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" font-family="Pretendard, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs>
+<rect x="0" y="0" width="800" height="330" fill="#ffffff"/>
+<text x="400" y="28" text-anchor="middle" font-size="18" font-weight="bold" fill="#1b3a6b">검증 도구의 사다리: 아래에서 위로 갈수록 비용도 보장도 커진다</text>
+<g font-size="14">
+<rect x="30" y="250" width="160" height="50" rx="6" fill="#eef2f9" stroke="#5b6b7b"/><text x="110" y="272" text-anchor="middle" fill="#1b3a6b" font-weight="bold">단위·속성 테스트</text><text x="110" y="290" text-anchor="middle" fill="#5b6b7b" font-size="12">고른 입력만 본다</text>
+<rect x="150" y="190" width="160" height="50" rx="6" fill="#eef2f9" stroke="#2e86c1"/><text x="230" y="212" text-anchor="middle" fill="#2e86c1" font-weight="bold">퍼징</text><text x="230" y="230" text-anchor="middle" fill="#5b6b7b" font-size="12">기계가 입력을 찾는다</text>
+<rect x="270" y="130" width="160" height="50" rx="6" fill="#eef2f9" stroke="#14a38b"/><text x="350" y="152" text-anchor="middle" fill="#14a38b" font-weight="bold">Miri</text><text x="350" y="170" text-anchor="middle" fill="#5b6b7b" font-size="12">실행 경로의 UB 검출</text>
+<rect x="390" y="190" width="160" height="50" rx="6" fill="#eef2f9" stroke="#b7950b"/><text x="470" y="212" text-anchor="middle" fill="#b7950b" font-weight="bold">loom</text><text x="470" y="230" text-anchor="middle" fill="#5b6b7b" font-size="12">모든 스레드 순서</text>
+<rect x="470" y="100" width="160" height="50" rx="6" fill="#eef2f9" stroke="#d9611c"/><text x="550" y="122" text-anchor="middle" fill="#d9611c" font-weight="bold">Kani</text><text x="550" y="140" text-anchor="middle" fill="#5b6b7b" font-size="12">유계 안 모든 입력</text>
+<rect x="600" y="45" width="170" height="50" rx="6" fill="#eef2f9" stroke="#6c3483"/><text x="685" y="67" text-anchor="middle" fill="#6c3483" font-weight="bold">형식 증명</text><text x="685" y="85" text-anchor="middle" fill="#5b6b7b" font-size="12">Verus·RustBelt·Coq</text>
+</g>
+<line x1="40" y1="315" x2="770" y2="315" stroke="#5b6b7b" stroke-width="2" marker-end="url(#a)"/>
+<text x="760" y="308" text-anchor="end" font-size="12" fill="#5b6b7b">사람의 노력·계산 비용</text>
+<line x1="15" y1="310" x2="15" y2="50" stroke="#5b6b7b" stroke-width="2" marker-end="url(#a)"/>
+<text x="24" y="60" font-size="12" fill="#5b6b7b">보장의 강도</text>
+</svg>

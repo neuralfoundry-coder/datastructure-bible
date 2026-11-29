@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" font-family="Pretendard, sans-serif">
+<rect width="800" height="380" fill="#ffffff"/>
+<rect x="20" y="50" width="360" height="260" fill="#eef2f9" stroke="#5b6b7b"/>
+<text x="200" y="35" text-anchor="middle" font-size="17" font-weight="bold" fill="#1b3a6b">원이 분할선을 넘지 않음</text>
+<rect x="240" y="50" width="140" height="260" fill="#dfe4ea"/>
+<line x1="240" y1="50" x2="240" y2="310" stroke="#d9611c" stroke-width="4"/>
+<circle cx="110" cy="150" r="70" fill="none" stroke="#14a38b" stroke-width="2.5" stroke-dasharray="7 4"/>
+<line x1="110" y1="150" x2="240" y2="150" stroke="#6c3483" stroke-width="2"/>
+<text x="175.0" y="142" text-anchor="middle" font-size="13" fill="#6c3483">|d|</text>
+<line x1="110" y1="150" x2="68.0" y2="206.0" stroke="#14a38b" stroke-width="2"/><circle cx="68.0" cy="206.0" r="6" fill="#14a38b"/><text x="58.0" y="226.0" font-size="13" fill="#1c2733">현재 최선</text>
+<circle cx="110" cy="150" r="7" fill="#d9611c"/><text x="94" y="138" font-size="14" font-weight="bold" fill="#1c2733">q</text>
+<circle cx="280" cy="90" r="5" fill="#5b6b7b"/>
+<circle cx="330" cy="150" r="5" fill="#5b6b7b"/>
+<circle cx="300" cy="260" r="5" fill="#5b6b7b"/>
+<circle cx="350" cy="220" r="5" fill="#5b6b7b"/>
+<text x="310" y="300" text-anchor="middle" font-size="13" fill="#1c2733">통째로 건너뜀</text>
+<rect x="420" y="50" width="360" height="260" fill="#eef2f9" stroke="#5b6b7b"/>
+<text x="600" y="35" text-anchor="middle" font-size="17" font-weight="bold" fill="#1b3a6b">원이 분할선을 넘음</text>
+<rect x="640" y="50" width="140" height="260" fill="#fbe3d6"/>
+<line x1="640" y1="50" x2="640" y2="310" stroke="#d9611c" stroke-width="4"/>
+<circle cx="560" cy="170" r="110" fill="none" stroke="#14a38b" stroke-width="2.5" stroke-dasharray="7 4"/>
+<line x1="560" y1="170" x2="640" y2="170" stroke="#6c3483" stroke-width="2"/>
+<text x="600.0" y="162" text-anchor="middle" font-size="13" fill="#6c3483">|d|</text>
+<line x1="560" y1="170" x2="494.0" y2="258.0" stroke="#14a38b" stroke-width="2"/><circle cx="494.0" cy="258.0" r="6" fill="#14a38b"/><text x="484.0" y="278.0" font-size="13" fill="#1c2733">현재 최선</text>
+<circle cx="560" cy="170" r="7" fill="#d9611c"/><text x="544" y="158" font-size="14" font-weight="bold" fill="#1c2733">q</text>
+<circle cx="680" cy="90" r="5" fill="#5b6b7b"/>
+<circle cx="730" cy="150" r="5" fill="#5b6b7b"/>
+<circle cx="700" cy="260" r="5" fill="#5b6b7b"/>
+<circle cx="750" cy="220" r="5" fill="#5b6b7b"/>
+<text x="710" y="300" text-anchor="middle" font-size="13" fill="#1c2733">건너가 본다</text>
+<text x="400" y="345" text-anchor="middle" font-size="14" fill="#1c2733">분할선까지 거리 |d| 가 현재 최선 거리보다 크면, 반대편에는 더 가까운 점이 있을 수 없다</text>
+<text x="400" y="368" text-anchor="middle" font-size="13" fill="#5b6b7b">초록 점선 원 = 지금까지 찾은 최선 거리를 반지름으로 하는 원</text></svg>

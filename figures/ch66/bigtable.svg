@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 420" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker></defs>
+<rect width="820" height="420" fill="white"/>
+<text x="200" y="30" text-anchor="middle" font-size="15" fill="#1b3a6b" font-weight="bold">① 데이터 모델: (행, 열, 시각) 에서 값</text>
+<rect x="30" y="60" width="340" height="200" rx="6" fill="white" stroke="#1b3a6b" stroke-width="2"/>
+<text x="95" y="90" text-anchor="middle" font-size="13" fill="#5b6b7b" font-weight="bold">행 키</text>
+<text x="200" y="90" text-anchor="middle" font-size="13" fill="#14a38b" font-weight="bold">contents:</text>
+<text x="310" y="90" text-anchor="middle" font-size="12" fill="#6c3483" font-weight="bold">anchor:cnnsi.com</text>
+<line x1="30" y1="100" x2="370" y2="100" stroke="#1b3a6b"/>
+<text x="95" y="175" text-anchor="middle" font-size="13" fill="#1b3a6b" font-weight="bold">com.cnn.www</text>
+<rect x="140" y="115" width="110" height="34" rx="4" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<rect x="148" y="133" width="110" height="34" rx="4" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<rect x="156" y="151" width="110" height="34" rx="4" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<text x="211" y="173" text-anchor="middle" font-size="12" fill="#14a38b" font-weight="normal">t6, t5, t3 버전</text>
+<rect x="260" y="150" width="100" height="34" rx="4" fill="white" stroke="#6c3483" stroke-width="1.5"/>
+<text x="310" y="172" text-anchor="middle" font-size="12" fill="#6c3483" font-weight="normal">"CNN" @t9</text>
+<text x="200" y="245" text-anchor="middle" font-size="12" fill="#5b6b7b" font-weight="normal">정렬: 행 사전순, 같은 셀은 최신 시각 먼저</text>
+<text x="200" y="300" text-anchor="middle" font-size="12" fill="#5b6b7b" font-weight="normal">행 키를 뒤집은 도메인으로 두면</text>
+<text x="200" y="320" text-anchor="middle" font-size="12" fill="#5b6b7b" font-weight="normal">같은 사이트의 페이지가 이웃 행이 된다.</text>
+<text x="610" y="30" text-anchor="middle" font-size="15" fill="#1b3a6b" font-weight="bold">② 태블릿 위치 계층</text>
+<rect x="540" y="55" width="140" height="40" rx="6" fill="#eef2f9" stroke="#b7950b" stroke-width="2"/>
+<text x="610" y="80" text-anchor="middle" font-size="13" fill="#b7950b" font-weight="bold">처비 파일</text>
+<rect x="540" y="125" width="140" height="40" rx="6" fill="#eef2f9" stroke="#d9611c" stroke-width="2"/>
+<text x="610" y="150" text-anchor="middle" font-size="13" fill="#d9611c" font-weight="bold">루트 태블릿</text>
+<line x1="610" y1="95" x2="610" y2="123" stroke="#5b6b7b" stroke-width="2"  marker-end="url(#ar)"/>
+<rect x="450" y="200" width="100" height="40" rx="6" fill="#eef2f9" stroke="#2e86c1" stroke-width="2"/>
+<text x="500" y="225" text-anchor="middle" font-size="12" fill="#2e86c1" font-weight="bold">METADATA 1</text>
+<line x1="610" y1="165" x2="500" y2="198" stroke="#5b6b7b" stroke-width="2"  marker-end="url(#ar)"/>
+<rect x="450" y="290" width="46" height="36" rx="4" fill="#eef2f9" stroke="#14a38b" stroke-width="1.5"/>
+<text x="473" y="313" text-anchor="middle" font-size="10" fill="#14a38b" font-weight="normal">태블릿</text>
+<line x1="500" y1="240" x2="473" y2="288" stroke="#5b6b7b" stroke-width="2"  marker-end="url(#ar)"/>
+<rect x="502" y="290" width="46" height="36" rx="4" fill="#eef2f9" stroke="#14a38b" stroke-width="1.5"/>
+<text x="525" y="313" text-anchor="middle" font-size="10" fill="#14a38b" font-weight="normal">태블릿</text>
+<line x1="500" y1="240" x2="525" y2="288" stroke="#5b6b7b" stroke-width="2"  marker-end="url(#ar)"/>
+<rect x="560" y="200" width="100" height="40" rx="6" fill="#eef2f9" stroke="#2e86c1" stroke-width="2"/>
+<text x="610" y="225" text-anchor="middle" font-size="12" fill="#2e86c1" font-weight="bold">METADATA 2</text>
+<line x1="610" y1="165" x2="610" y2="198" stroke="#5b6b7b" stroke-width="2"  marker-end="url(#ar)"/>
+<rect x="560" y="290" width="46" height="36" rx="4" fill="#eef2f9" stroke="#14a38b" stroke-width="1.5"/>
+<text x="583" y="313" text-anchor="middle" font-size="10" fill="#14a38b" font-weight="normal">태블릿</text>
+<line x1="610" y1="240" x2="583" y2="288" stroke="#5b6b7b" stroke-width="2"  marker-end="url(#ar)"/>
+<rect x="612" y="290" width="46" height="36" rx="4" fill="#eef2f9" stroke="#14a38b" stroke-width="1.5"/>
+<text x="635" y="313" text-anchor="middle" font-size="10" fill="#14a38b" font-weight="normal">태블릿</text>
+<line x1="610" y1="240" x2="635" y2="288" stroke="#5b6b7b" stroke-width="2"  marker-end="url(#ar)"/>
+<rect x="670" y="200" width="100" height="40" rx="6" fill="#eef2f9" stroke="#2e86c1" stroke-width="2"/>
+<text x="720" y="225" text-anchor="middle" font-size="12" fill="#2e86c1" font-weight="bold">METADATA 3</text>
+<line x1="610" y1="165" x2="720" y2="198" stroke="#5b6b7b" stroke-width="2"  marker-end="url(#ar)"/>
+<rect x="670" y="290" width="46" height="36" rx="4" fill="#eef2f9" stroke="#14a38b" stroke-width="1.5"/>
+<text x="693" y="313" text-anchor="middle" font-size="10" fill="#14a38b" font-weight="normal">태블릿</text>
+<line x1="720" y1="240" x2="693" y2="288" stroke="#5b6b7b" stroke-width="2"  marker-end="url(#ar)"/>
+<rect x="722" y="290" width="46" height="36" rx="4" fill="#eef2f9" stroke="#14a38b" stroke-width="1.5"/>
+<text x="745" y="313" text-anchor="middle" font-size="10" fill="#14a38b" font-weight="normal">태블릿</text>
+<line x1="720" y1="240" x2="745" y2="288" stroke="#5b6b7b" stroke-width="2"  marker-end="url(#ar)"/>
+<text x="615" y="360" text-anchor="middle" font-size="12" fill="#5b6b7b" font-weight="normal">세 단계로 2^34 개 태블릿까지 찾는다(논문 계산).</text>
+<text x="615" y="380" text-anchor="middle" font-size="12" fill="#5b6b7b" font-weight="normal">클라이언트는 위치를 캐시하고, 빗나갈 때만 다시 묻는다.</text>
+</svg>

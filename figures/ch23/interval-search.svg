@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 420" font-family="Pretendard, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker></defs>
+<rect width="780" height="420" fill="#ffffff"/>
+<text x="20" y="22" font-size="15" font-weight="bold" fill="#1b3a6b">INTERVAL-SEARCH([22, 25]): 왼쪽 자식의 max가 22 이상이면 왼쪽으로</text><line x1="400" y1="70.0" x2="220" y2="110.0" stroke="#d9611c" stroke-width="2.5"/>
+<line x1="400" y1="70.0" x2="600" y2="110.0" stroke="#5b6b7b" stroke-width="1.2"/>
+<line x1="220" y1="150.0" x2="120" y2="190.0" stroke="#5b6b7b" stroke-width="1.2"/>
+<line x1="220" y1="150.0" x2="320" y2="190.0" stroke="#d9611c" stroke-width="2.5"/>
+<line x1="600" y1="150.0" x2="540" y2="190.0" stroke="#5b6b7b" stroke-width="1.2"/>
+<line x1="600" y1="150.0" x2="680" y2="190.0" stroke="#5b6b7b" stroke-width="1.2"/>
+<line x1="120" y1="230.0" x2="60" y2="270.0" stroke="#5b6b7b" stroke-width="1.2"/>
+<line x1="120" y1="230.0" x2="180" y2="270.0" stroke="#5b6b7b" stroke-width="1.2"/>
+<line x1="540" y1="230.0" x2="600" y2="270.0" stroke="#5b6b7b" stroke-width="1.2"/>
+<rect x="361.0" y="30.0" width="78" height="40" rx="6" fill="#14a38b" stroke="#1b3a6b"/>
+<text x="400" y="48" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="bold">[16,21]</text>
+<text x="400" y="64" font-size="11" text-anchor="middle" fill="#ffffff">max 30</text>
+<rect x="181.0" y="110.0" width="78" height="40" rx="6" fill="#14a38b" stroke="#1b3a6b"/>
+<text x="220" y="128" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="bold">[8,9]</text>
+<text x="220" y="144" font-size="11" text-anchor="middle" fill="#ffffff">max 23</text>
+<rect x="561.0" y="110.0" width="78" height="40" rx="6" fill="#eef2f9" stroke="#1b3a6b"/>
+<text x="600" y="128" font-size="14" text-anchor="middle" fill="#1b3a6b" font-weight="bold">[25,30]</text>
+<text x="600" y="144" font-size="11" text-anchor="middle" fill="#1b3a6b">max 30</text>
+<rect x="81.0" y="190.0" width="78" height="40" rx="6" fill="#eef2f9" stroke="#1b3a6b"/>
+<text x="120" y="208" font-size="14" text-anchor="middle" fill="#1b3a6b" font-weight="bold">[5,8]</text>
+<text x="120" y="224" font-size="11" text-anchor="middle" fill="#1b3a6b">max 10</text>
+<rect x="281.0" y="190.0" width="78" height="40" rx="6" fill="#14a38b" stroke="#1b3a6b"/>
+<text x="320" y="208" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="bold">[15,23]</text>
+<text x="320" y="224" font-size="11" text-anchor="middle" fill="#ffffff">max 23</text>
+<rect x="501.0" y="190.0" width="78" height="40" rx="6" fill="#eef2f9" stroke="#1b3a6b"/>
+<text x="540" y="208" font-size="14" text-anchor="middle" fill="#1b3a6b" font-weight="bold">[17,19]</text>
+<text x="540" y="224" font-size="11" text-anchor="middle" fill="#1b3a6b">max 20</text>
+<rect x="641.0" y="190.0" width="78" height="40" rx="6" fill="#eef2f9" stroke="#1b3a6b"/>
+<text x="680" y="208" font-size="14" text-anchor="middle" fill="#1b3a6b" font-weight="bold">[26,26]</text>
+<text x="680" y="224" font-size="11" text-anchor="middle" fill="#1b3a6b">max 26</text>
+<rect x="21.0" y="270.0" width="78" height="40" rx="6" fill="#eef2f9" stroke="#1b3a6b"/>
+<text x="60" y="288" font-size="14" text-anchor="middle" fill="#1b3a6b" font-weight="bold">[0,3]</text>
+<text x="60" y="304" font-size="11" text-anchor="middle" fill="#1b3a6b">max 3</text>
+<rect x="141.0" y="270.0" width="78" height="40" rx="6" fill="#eef2f9" stroke="#1b3a6b"/>
+<text x="180" y="288" font-size="14" text-anchor="middle" fill="#1b3a6b" font-weight="bold">[6,10]</text>
+<text x="180" y="304" font-size="11" text-anchor="middle" fill="#1b3a6b">max 10</text>
+<rect x="561.0" y="270.0" width="78" height="40" rx="6" fill="#eef2f9" stroke="#1b3a6b"/>
+<text x="600" y="288" font-size="14" text-anchor="middle" fill="#1b3a6b" font-weight="bold">[19,20]</text>
+<text x="600" y="304" font-size="11" text-anchor="middle" fill="#1b3a6b">max 20</text><text x="300" y="340" font-size="13" fill="#d9611c">1. [16,21]: 겹치지 않음. 왼쪽 max 23 ≥ 22 이므로 왼쪽으로</text><text x="300" y="362" font-size="13" fill="#d9611c">2. [8,9]: 겹치지 않음. 왼쪽 max 10 &lt; 22 이므로 오른쪽으로</text><text x="300" y="384" font-size="13" fill="#d9611c">3. [15,23]: [22,25]와 겹친다. 찾았다</text></svg>

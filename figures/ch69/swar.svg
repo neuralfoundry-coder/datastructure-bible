@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" font-family="Pretendard, sans-serif">
+<rect width="800" height="340" fill="#fff"/>
+<text x="20" y="28" font-size="18" font-weight="bold" fill="#1b3a6b">SwissTable 그룹 탐사: 제어 바이트 8(또는 16)개를 한 번에 비교</text>
+<text x="20" y="72" font-size="14" fill="#5b6b7b">제어 바이트</text>
+<g font-size="14" text-anchor="middle">
+<rect x="150" y="50" width="70" height="36" fill="#2e86c1"/><text x="185" y="74" fill="#fff">0x2A</text>
+<rect x="225" y="50" width="70" height="36" fill="#2e86c1"/><text x="260" y="74" fill="#fff">0x13</text>
+<rect x="300" y="50" width="70" height="36" fill="#2e86c1"/><text x="335" y="74" fill="#fff">0x2A</text>
+<rect x="375" y="50" width="70" height="36" fill="#eef2f9" stroke="#5b6b7b"/><text x="410" y="74" fill="#5b6b7b">EMPTY</text>
+<rect x="450" y="50" width="70" height="36" fill="#5b6b7b"/><text x="485" y="74" fill="#fff">DEL</text>
+<rect x="525" y="50" width="70" height="36" fill="#2e86c1"/><text x="560" y="74" fill="#fff">0x07</text>
+<rect x="600" y="50" width="70" height="36" fill="#2e86c1"/><text x="635" y="74" fill="#fff">0x2A</text>
+<rect x="675" y="50" width="70" height="36" fill="#2e86c1"/><text x="710" y="74" fill="#fff">0x55</text>
+</g>
+<text x="20" y="132" font-size="14" fill="#5b6b7b">h2 = 0x2A 복제</text>
+<g font-size="14" text-anchor="middle" fill="#fff">
+<rect x="150" y="110" width="595" height="36" fill="#6c3483"/>
+<text x="447" y="134">0x2A 0x2A 0x2A 0x2A 0x2A 0x2A 0x2A 0x2A</text>
+</g>
+<text x="20" y="192" font-size="14" fill="#5b6b7b">일치 마스크</text>
+<g font-size="15" text-anchor="middle">
+<rect x="150" y="170" width="70" height="36" fill="#14a38b"/><text x="185" y="194" fill="#fff">1</text>
+<rect x="225" y="170" width="70" height="36" fill="#eef2f9"/><text x="260" y="194" fill="#5b6b7b">0</text>
+<rect x="300" y="170" width="70" height="36" fill="#14a38b"/><text x="335" y="194" fill="#fff">1</text>
+<rect x="375" y="170" width="70" height="36" fill="#eef2f9"/><text x="410" y="194" fill="#5b6b7b">0</text>
+<rect x="450" y="170" width="70" height="36" fill="#eef2f9"/><text x="485" y="194" fill="#5b6b7b">0</text>
+<rect x="525" y="170" width="70" height="36" fill="#eef2f9"/><text x="560" y="194" fill="#5b6b7b">0</text>
+<rect x="600" y="170" width="70" height="36" fill="#14a38b"/><text x="635" y="194" fill="#fff">1</text>
+<rect x="675" y="170" width="70" height="36" fill="#eef2f9"/><text x="710" y="194" fill="#5b6b7b">0</text>
+</g>
+<text x="20" y="252" font-size="14" fill="#5b6b7b">빈 칸 마스크</text>
+<g font-size="15" text-anchor="middle">
+<rect x="150" y="230" width="595" height="36" fill="#eef2f9"/>
+<rect x="375" y="230" width="70" height="36" fill="#d9611c"/><text x="410" y="254" fill="#fff">1</text>
+</g>
+<text x="20" y="300" font-size="13" fill="#1b3a6b">① 일치 마스크의 1인 칸(0, 2, 6)만 키를 실제로 비교한다. h2가 7비트라 무관한 칸이 걸릴 확률은 약 1/128.</text>
+<text x="20" y="322" font-size="13" fill="#1b3a6b">② 빈 칸 마스크가 0이 아니면 탐사를 멈춘다: 키가 있었다면 이 그룹 안이나 그 앞에 있어야 하기 때문이다.</text>
+</svg>

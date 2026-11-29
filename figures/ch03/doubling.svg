@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="Pretendard, sans-serif">
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker></defs>
+<rect width="800" height="400" fill="#ffffff"/>
+<text x="400" y="26" text-anchor="middle" font-size="17" font-weight="bold" fill="#1b3a6b">두 배 성장 동적 배열: push 5를 할 때</text>
+<g font-size="13" fill="#333">
+<text x="30" y="80">(1) 가득 참</text>
+<text x="30" y="98" fill="#5b6b7b">len 4 = cap 4</text>
+<rect x="180" y="62" width="50" height="36" fill="#2e86c1" fill-opacity="0.3" stroke="#1b3a6b"/><text x="205" y="85" text-anchor="middle">1</text>
+<rect x="230" y="62" width="50" height="36" fill="#2e86c1" fill-opacity="0.3" stroke="#1b3a6b"/><text x="255" y="85" text-anchor="middle">2</text>
+<rect x="280" y="62" width="50" height="36" fill="#2e86c1" fill-opacity="0.3" stroke="#1b3a6b"/><text x="305" y="85" text-anchor="middle">3</text>
+<rect x="330" y="62" width="50" height="36" fill="#2e86c1" fill-opacity="0.3" stroke="#1b3a6b"/><text x="355" y="85" text-anchor="middle">4</text>
+<text x="400" y="85" fill="#5b6b7b">옛 버퍼</text>
+<text x="30" y="170">(2) 새 버퍼 할당</text>
+<text x="30" y="188" fill="#5b6b7b">cap 8, 4개 복사</text>
+<rect x="180" y="152" width="50" height="36" fill="#d9611c" fill-opacity="0.25" stroke="#1b3a6b"/><text x="205" y="175" text-anchor="middle">1</text>
+<rect x="230" y="152" width="50" height="36" fill="#d9611c" fill-opacity="0.25" stroke="#1b3a6b"/><text x="255" y="175" text-anchor="middle">2</text>
+<rect x="280" y="152" width="50" height="36" fill="#d9611c" fill-opacity="0.25" stroke="#1b3a6b"/><text x="305" y="175" text-anchor="middle">3</text>
+<rect x="330" y="152" width="50" height="36" fill="#d9611c" fill-opacity="0.25" stroke="#1b3a6b"/><text x="355" y="175" text-anchor="middle">4</text>
+<rect x="380" y="152" width="50" height="36" fill="#eef2f9" stroke="#1b3a6b" stroke-dasharray="4 3"/>
+<rect x="430" y="152" width="50" height="36" fill="#eef2f9" stroke="#1b3a6b" stroke-dasharray="4 3"/>
+<rect x="480" y="152" width="50" height="36" fill="#eef2f9" stroke="#1b3a6b" stroke-dasharray="4 3"/>
+<rect x="530" y="152" width="50" height="36" fill="#eef2f9" stroke="#1b3a6b" stroke-dasharray="4 3"/>
+<text x="30" y="260">(3) 5를 쓰고</text>
+<text x="30" y="278" fill="#5b6b7b">옛 버퍼 해제</text>
+<rect x="180" y="242" width="50" height="36" fill="#2e86c1" fill-opacity="0.3" stroke="#1b3a6b"/><text x="205" y="265" text-anchor="middle">1</text>
+<rect x="230" y="242" width="50" height="36" fill="#2e86c1" fill-opacity="0.3" stroke="#1b3a6b"/><text x="255" y="265" text-anchor="middle">2</text>
+<rect x="280" y="242" width="50" height="36" fill="#2e86c1" fill-opacity="0.3" stroke="#1b3a6b"/><text x="305" y="265" text-anchor="middle">3</text>
+<rect x="330" y="242" width="50" height="36" fill="#2e86c1" fill-opacity="0.3" stroke="#1b3a6b"/><text x="355" y="265" text-anchor="middle">4</text>
+<rect x="380" y="242" width="50" height="36" fill="#14a38b" fill-opacity="0.4" stroke="#1b3a6b"/><text x="405" y="265" text-anchor="middle">5</text>
+<rect x="430" y="242" width="50" height="36" fill="#eef2f9" stroke="#1b3a6b" stroke-dasharray="4 3"/>
+<rect x="480" y="242" width="50" height="36" fill="#eef2f9" stroke="#1b3a6b" stroke-dasharray="4 3"/>
+<rect x="530" y="242" width="50" height="36" fill="#eef2f9" stroke="#1b3a6b" stroke-dasharray="4 3"/>
+<text x="600" y="265" fill="#5b6b7b">len 5, cap 8</text>
+</g>
+<line x1="255" y1="100" x2="255" y2="148" stroke="#d9611c" stroke-width="2" marker-end="url(#a)"/>
+<line x1="355" y1="100" x2="355" y2="148" stroke="#d9611c" stroke-width="2" marker-end="url(#a)"/>
+<rect x="40" y="310" width="720" height="70" rx="6" fill="#eef2f9"/>
+<text x="400" y="335" text-anchor="middle" font-size="13" fill="#1b3a6b">이번 push의 실제 비용 = 복사 4 + 쓰기 1 = 5. 다음 세 번의 push는 각각 1.</text>
+<text x="400" y="358" text-anchor="middle" font-size="13" fill="#1b3a6b">비싼 push는 용량이 두 배가 될 때만, 즉 갈수록 드물게 일어난다.</text>
+</svg>

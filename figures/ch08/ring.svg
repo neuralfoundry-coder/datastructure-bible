@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" font-family="Pretendard, sans-serif"><defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker><marker id="at" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14a38b"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b3a6b"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e86c1"/></marker></defs><rect width="880" height="420" fill="#ffffff"/><text x="440" y="28" font-size="17" fill="#1b3a6b" text-anchor="middle" font-weight="bold">원형 버퍼(용량 8): head와 len만으로 앞·뒤를 관리한다</text>
+<text x="20" y="90" font-size="14" fill="#1b3a6b" text-anchor="start" font-weight="bold">① push_back A..E</text>
+<rect x="300" y="68" width="56" height="40" rx="3" fill="#14a38b" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="328.0" y="93.4" font-size="15" fill="#fff" text-anchor="middle">A</text>
+<text x="328" y="62" font-size="11" fill="#5b6b7b" text-anchor="middle">0</text>
+<rect x="362" y="68" width="56" height="40" rx="3" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="390.0" y="93.4" font-size="15" fill="#fff" text-anchor="middle">B</text>
+<text x="390" y="62" font-size="11" fill="#5b6b7b" text-anchor="middle">1</text>
+<rect x="424" y="68" width="56" height="40" rx="3" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="452.0" y="93.4" font-size="15" fill="#fff" text-anchor="middle">C</text>
+<text x="452" y="62" font-size="11" fill="#5b6b7b" text-anchor="middle">2</text>
+<rect x="486" y="68" width="56" height="40" rx="3" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="514.0" y="93.4" font-size="15" fill="#fff" text-anchor="middle">D</text>
+<text x="514" y="62" font-size="11" fill="#5b6b7b" text-anchor="middle">3</text>
+<rect x="548" y="68" width="56" height="40" rx="3" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="576.0" y="93.4" font-size="15" fill="#fff" text-anchor="middle">E</text>
+<text x="576" y="62" font-size="11" fill="#5b6b7b" text-anchor="middle">4</text>
+<rect x="610" y="68" width="56" height="40" rx="3" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="638.0" y="93.4" font-size="15" fill="#fff" text-anchor="middle"></text>
+<text x="638" y="62" font-size="11" fill="#5b6b7b" text-anchor="middle">5</text>
+<rect x="672" y="68" width="56" height="40" rx="3" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="700.0" y="93.4" font-size="15" fill="#fff" text-anchor="middle"></text>
+<text x="700" y="62" font-size="11" fill="#5b6b7b" text-anchor="middle">6</text>
+<rect x="734" y="68" width="56" height="40" rx="3" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="762.0" y="93.4" font-size="15" fill="#fff" text-anchor="middle"></text>
+<text x="762" y="62" font-size="11" fill="#5b6b7b" text-anchor="middle">7</text>
+<text x="328" y="126" font-size="11" fill="#d9611c" text-anchor="middle" font-weight="bold">head=0</text>
+<text x="20" y="112" font-size="12" fill="#5b6b7b" text-anchor="start">len = 5</text>
+<text x="20" y="172" font-size="14" fill="#1b3a6b" text-anchor="start" font-weight="bold">② pop_front ×3</text>
+<rect x="300" y="150" width="56" height="40" rx="3" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="328.0" y="175.4" font-size="15" fill="#fff" text-anchor="middle"></text>
+<rect x="362" y="150" width="56" height="40" rx="3" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="390.0" y="175.4" font-size="15" fill="#fff" text-anchor="middle"></text>
+<rect x="424" y="150" width="56" height="40" rx="3" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="452.0" y="175.4" font-size="15" fill="#fff" text-anchor="middle"></text>
+<rect x="486" y="150" width="56" height="40" rx="3" fill="#14a38b" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="514.0" y="175.4" font-size="15" fill="#fff" text-anchor="middle">D</text>
+<rect x="548" y="150" width="56" height="40" rx="3" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="576.0" y="175.4" font-size="15" fill="#fff" text-anchor="middle">E</text>
+<rect x="610" y="150" width="56" height="40" rx="3" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="638.0" y="175.4" font-size="15" fill="#fff" text-anchor="middle"></text>
+<rect x="672" y="150" width="56" height="40" rx="3" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="700.0" y="175.4" font-size="15" fill="#fff" text-anchor="middle"></text>
+<rect x="734" y="150" width="56" height="40" rx="3" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="762.0" y="175.4" font-size="15" fill="#fff" text-anchor="middle"></text>
+<text x="514" y="208" font-size="11" fill="#d9611c" text-anchor="middle" font-weight="bold">head=3</text>
+<text x="20" y="194" font-size="12" fill="#5b6b7b" text-anchor="start">len = 2</text>
+<text x="20" y="254" font-size="14" fill="#1b3a6b" text-anchor="start" font-weight="bold">③ push_back F..J (감싸기)</text>
+<rect x="300" y="232" width="56" height="40" rx="3" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="328.0" y="257.4" font-size="15" fill="#fff" text-anchor="middle">I</text>
+<rect x="362" y="232" width="56" height="40" rx="3" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="390.0" y="257.4" font-size="15" fill="#fff" text-anchor="middle">J</text>
+<rect x="424" y="232" width="56" height="40" rx="3" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="452.0" y="257.4" font-size="15" fill="#fff" text-anchor="middle"></text>
+<rect x="486" y="232" width="56" height="40" rx="3" fill="#14a38b" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="514.0" y="257.4" font-size="15" fill="#fff" text-anchor="middle">D</text>
+<rect x="548" y="232" width="56" height="40" rx="3" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="576.0" y="257.4" font-size="15" fill="#fff" text-anchor="middle">E</text>
+<rect x="610" y="232" width="56" height="40" rx="3" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="638.0" y="257.4" font-size="15" fill="#fff" text-anchor="middle">F</text>
+<rect x="672" y="232" width="56" height="40" rx="3" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="700.0" y="257.4" font-size="15" fill="#fff" text-anchor="middle">G</text>
+<rect x="734" y="232" width="56" height="40" rx="3" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="762.0" y="257.4" font-size="15" fill="#fff" text-anchor="middle">H</text>
+<text x="514" y="290" font-size="11" fill="#d9611c" text-anchor="middle" font-weight="bold">head=3</text>
+<text x="20" y="276" font-size="12" fill="#5b6b7b" text-anchor="start">len = 7</text>
+<text x="20" y="336" font-size="14" fill="#1b3a6b" text-anchor="start" font-weight="bold">④ push_front Z</text>
+<rect x="300" y="314" width="56" height="40" rx="3" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="328.0" y="339.4" font-size="15" fill="#fff" text-anchor="middle">I</text>
+<rect x="362" y="314" width="56" height="40" rx="3" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="390.0" y="339.4" font-size="15" fill="#fff" text-anchor="middle">J</text>
+<rect x="424" y="314" width="56" height="40" rx="3" fill="#14a38b" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="452.0" y="339.4" font-size="15" fill="#fff" text-anchor="middle">Z</text>
+<rect x="486" y="314" width="56" height="40" rx="3" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="514.0" y="339.4" font-size="15" fill="#fff" text-anchor="middle">D</text>
+<rect x="548" y="314" width="56" height="40" rx="3" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="576.0" y="339.4" font-size="15" fill="#fff" text-anchor="middle">E</text>
+<rect x="610" y="314" width="56" height="40" rx="3" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="638.0" y="339.4" font-size="15" fill="#fff" text-anchor="middle">F</text>
+<rect x="672" y="314" width="56" height="40" rx="3" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="700.0" y="339.4" font-size="15" fill="#fff" text-anchor="middle">G</text>
+<rect x="734" y="314" width="56" height="40" rx="3" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="762.0" y="339.4" font-size="15" fill="#fff" text-anchor="middle">H</text>
+<text x="452" y="372" font-size="11" fill="#d9611c" text-anchor="middle" font-weight="bold">head=2</text>
+<text x="20" y="358" font-size="12" fill="#5b6b7b" text-anchor="start">len = 8</text>
+<text x="440" y="412" font-size="12" fill="#5b6b7b" text-anchor="middle">초록 칸이 head(맨 앞). 논리 위치 i의 물리 위치는 (head + i) &amp; (용량 − 1).</text></svg>

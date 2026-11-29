@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" font-family="Pretendard, sans-serif">
+<rect width="800" height="300" fill="#fff"/>
+<text x="400" y="24" font-size="17" text-anchor="middle" fill="#1b3a6b">구글 검색 색인 자료구조의 변화 (공개 자료 기준)</text>
+<line x1="40" y1="150" x2="770" y2="150" stroke="#1b3a6b" stroke-width="3"/>
+<g font-size="13" text-anchor="middle">
+<circle cx="90" cy="150" r="8" fill="#d9611c"/><text x="90" y="130" font-size="15" fill="#d9611c">1998</text>
+<text x="90" y="180">순방향·역방향</text><text x="90" y="198">배럴, 렉시콘</text><text x="90" y="216">히트 리스트</text>
+<circle cx="250" cy="150" r="8" fill="#2e86c1"/><text x="250" y="130" font-size="15" fill="#2e86c1">2003–2004</text>
+<text x="250" y="180">GFS, 맵리듀스로</text><text x="250" y="198">색인을 일괄 재구축</text>
+<circle cx="410" cy="150" r="8" fill="#6c3483"/><text x="410" y="130" font-size="15" fill="#6c3483">2006</text>
+<text x="410" y="180">빅테이블:</text><text x="410" y="198">웹 페이지 테이블</text><text x="410" y="216">(행 = 뒤집은 URL)</text>
+<circle cx="570" cy="150" r="8" fill="#14a38b"/><text x="570" y="130" font-size="15" fill="#14a38b">2009</text>
+<text x="570" y="180">메모리 상주 색인,</text><text x="570" y="198">가변 길이 정수 압축</text><text x="570" y="216">(딘, WSDM 강연)</text>
+<circle cx="720" cy="150" r="8" fill="#b7950b"/><text x="720" y="130" font-size="15" fill="#b7950b">2010</text>
+<text x="720" y="180">카페인 + 퍼콜레이터:</text><text x="720" y="198">증분 색인</text><text x="720" y="216">관찰자·트랜잭션</text>
+</g>
+<text x="400" y="270" font-size="13" text-anchor="middle" fill="#5b6b7b">일괄(batch) 재구축에서 증분(incremental) 갱신으로: 신선도와 처리량의 절충이 매번 자료구조를 바꿨다</text>
+</svg>

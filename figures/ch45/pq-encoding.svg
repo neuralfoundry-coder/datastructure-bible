@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" font-family="Pretendard, sans-serif"><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs><rect width="800" height="430" fill="#fff"/>
+<text x="30" y="30" font-size="15" font-weight="bold" fill="#1b3a6b">원본 벡터 x: 128차원 x 4바이트 = 512바이트</text>
+<rect x="30" y="45" width="20" height="30" fill="#2e86c1" fill-opacity="0.35" stroke="#fff"/>
+<rect x="50" y="45" width="20" height="30" fill="#2e86c1" fill-opacity="0.43" stroke="#fff"/>
+<rect x="70" y="45" width="20" height="30" fill="#2e86c1" fill-opacity="0.51" stroke="#fff"/>
+<rect x="90" y="45" width="20" height="30" fill="#2e86c1" fill-opacity="0.59" stroke="#fff"/>
+<rect x="110" y="45" width="20" height="30" fill="#2e86c1" fill-opacity="0.6699999999999999" stroke="#fff"/>
+<rect x="130" y="45" width="20" height="30" fill="#2e86c1" fill-opacity="0.75" stroke="#fff"/>
+<rect x="150" y="45" width="20" height="30" fill="#2e86c1" fill-opacity="0.83" stroke="#fff"/>
+<rect x="170" y="45" width="20" height="30" fill="#2e86c1" fill-opacity="0.91" stroke="#fff"/>
+<text x="110" y="95" font-size="13" fill="#2e86c1" text-anchor="middle">조각 1 (32차원)</text>
+<line x1="110" y1="102" x2="110" y2="140" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="40" y="145" width="140" height="95" rx="6" fill="#eef2f9" stroke="#2e86c1" stroke-width="2"/>
+<text x="110" y="167" font-size="13" fill="#1b3a6b" text-anchor="middle">코드북 1</text>
+<text x="110" y="189" font-size="12" fill="#5b6b7b" text-anchor="middle">중심 256개</text>
+<text x="110" y="209" font-size="12" fill="#5b6b7b" text-anchor="middle">가장 가까운 중심</text>
+<text x="110" y="229" font-size="12" fill="#5b6b7b" text-anchor="middle">번호 찾기</text>
+<line x1="110" y1="242" x2="110" y2="275" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="210" y="45" width="20" height="30" fill="#14a38b" fill-opacity="0.35" stroke="#fff"/>
+<rect x="230" y="45" width="20" height="30" fill="#14a38b" fill-opacity="0.43" stroke="#fff"/>
+<rect x="250" y="45" width="20" height="30" fill="#14a38b" fill-opacity="0.51" stroke="#fff"/>
+<rect x="270" y="45" width="20" height="30" fill="#14a38b" fill-opacity="0.59" stroke="#fff"/>
+<rect x="290" y="45" width="20" height="30" fill="#14a38b" fill-opacity="0.6699999999999999" stroke="#fff"/>
+<rect x="310" y="45" width="20" height="30" fill="#14a38b" fill-opacity="0.75" stroke="#fff"/>
+<rect x="330" y="45" width="20" height="30" fill="#14a38b" fill-opacity="0.83" stroke="#fff"/>
+<rect x="350" y="45" width="20" height="30" fill="#14a38b" fill-opacity="0.91" stroke="#fff"/>
+<text x="290" y="95" font-size="13" fill="#14a38b" text-anchor="middle">조각 2 (32차원)</text>
+<line x1="290" y1="102" x2="290" y2="140" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="220" y="145" width="140" height="95" rx="6" fill="#eef2f9" stroke="#14a38b" stroke-width="2"/>
+<text x="290" y="167" font-size="13" fill="#1b3a6b" text-anchor="middle">코드북 2</text>
+<text x="290" y="189" font-size="12" fill="#5b6b7b" text-anchor="middle">중심 256개</text>
+<text x="290" y="209" font-size="12" fill="#5b6b7b" text-anchor="middle">가장 가까운 중심</text>
+<text x="290" y="229" font-size="12" fill="#5b6b7b" text-anchor="middle">번호 찾기</text>
+<line x1="290" y1="242" x2="290" y2="275" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="390" y="45" width="20" height="30" fill="#d9611c" fill-opacity="0.35" stroke="#fff"/>
+<rect x="410" y="45" width="20" height="30" fill="#d9611c" fill-opacity="0.43" stroke="#fff"/>
+<rect x="430" y="45" width="20" height="30" fill="#d9611c" fill-opacity="0.51" stroke="#fff"/>
+<rect x="450" y="45" width="20" height="30" fill="#d9611c" fill-opacity="0.59" stroke="#fff"/>
+<rect x="470" y="45" width="20" height="30" fill="#d9611c" fill-opacity="0.6699999999999999" stroke="#fff"/>
+<rect x="490" y="45" width="20" height="30" fill="#d9611c" fill-opacity="0.75" stroke="#fff"/>
+<rect x="510" y="45" width="20" height="30" fill="#d9611c" fill-opacity="0.83" stroke="#fff"/>
+<rect x="530" y="45" width="20" height="30" fill="#d9611c" fill-opacity="0.91" stroke="#fff"/>
+<text x="470" y="95" font-size="13" fill="#d9611c" text-anchor="middle">조각 3 (32차원)</text>
+<line x1="470" y1="102" x2="470" y2="140" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="400" y="145" width="140" height="95" rx="6" fill="#eef2f9" stroke="#d9611c" stroke-width="2"/>
+<text x="470" y="167" font-size="13" fill="#1b3a6b" text-anchor="middle">코드북 3</text>
+<text x="470" y="189" font-size="12" fill="#5b6b7b" text-anchor="middle">중심 256개</text>
+<text x="470" y="209" font-size="12" fill="#5b6b7b" text-anchor="middle">가장 가까운 중심</text>
+<text x="470" y="229" font-size="12" fill="#5b6b7b" text-anchor="middle">번호 찾기</text>
+<line x1="470" y1="242" x2="470" y2="275" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="570" y="45" width="20" height="30" fill="#6c3483" fill-opacity="0.35" stroke="#fff"/>
+<rect x="590" y="45" width="20" height="30" fill="#6c3483" fill-opacity="0.43" stroke="#fff"/>
+<rect x="610" y="45" width="20" height="30" fill="#6c3483" fill-opacity="0.51" stroke="#fff"/>
+<rect x="630" y="45" width="20" height="30" fill="#6c3483" fill-opacity="0.59" stroke="#fff"/>
+<rect x="650" y="45" width="20" height="30" fill="#6c3483" fill-opacity="0.6699999999999999" stroke="#fff"/>
+<rect x="670" y="45" width="20" height="30" fill="#6c3483" fill-opacity="0.75" stroke="#fff"/>
+<rect x="690" y="45" width="20" height="30" fill="#6c3483" fill-opacity="0.83" stroke="#fff"/>
+<rect x="710" y="45" width="20" height="30" fill="#6c3483" fill-opacity="0.91" stroke="#fff"/>
+<text x="650" y="95" font-size="13" fill="#6c3483" text-anchor="middle">조각 4 (32차원)</text>
+<line x1="650" y1="102" x2="650" y2="140" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="580" y="145" width="140" height="95" rx="6" fill="#eef2f9" stroke="#6c3483" stroke-width="2"/>
+<text x="650" y="167" font-size="13" fill="#1b3a6b" text-anchor="middle">코드북 4</text>
+<text x="650" y="189" font-size="12" fill="#5b6b7b" text-anchor="middle">중심 256개</text>
+<text x="650" y="209" font-size="12" fill="#5b6b7b" text-anchor="middle">가장 가까운 중심</text>
+<text x="650" y="229" font-size="12" fill="#5b6b7b" text-anchor="middle">번호 찾기</text>
+<line x1="650" y1="242" x2="650" y2="275" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="80" y="280" width="60" height="34" fill="#2e86c1"/>
+<text x="110" y="303" font-size="15" fill="#fff" text-anchor="middle">17</text>
+<rect x="260" y="280" width="60" height="34" fill="#14a38b"/>
+<text x="290" y="303" font-size="15" fill="#fff" text-anchor="middle">203</text>
+<rect x="440" y="280" width="60" height="34" fill="#d9611c"/>
+<text x="470" y="303" font-size="15" fill="#fff" text-anchor="middle">88</text>
+<rect x="620" y="280" width="60" height="34" fill="#6c3483"/>
+<text x="650" y="303" font-size="15" fill="#fff" text-anchor="middle">5</text>
+<text x="400" y="340" font-size="14" fill="#1b3a6b" text-anchor="middle">부호: 4바이트 (압축률 128배)</text>
+<rect x="60" y="358" width="680" height="58" rx="6" fill="#fdf2e9" stroke="#d9611c"/>
+<text x="400" y="381" font-size="13" fill="#1b3a6b" text-anchor="middle">질의 q 가 오면 조각마다 q 조각과 중심 256개의 거리를 미리 표로 만든다(4 x 256 칸).</text>
+<text x="400" y="404" font-size="13" fill="#1b3a6b" text-anchor="middle">부호 하나의 거리 = T1[17] + T2[203] + T3[88] + T4[5]: 표 조회 4번과 덧셈 3번</text>
+</svg>

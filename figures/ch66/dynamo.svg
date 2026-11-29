@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 420" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker></defs>
+<rect width="820" height="420" fill="white"/>
+<circle cx="230" cy="215" r="150" fill="none" stroke="#1b3a6b" stroke-width="2.5"/>
+<circle cx="365.72405786990294" cy="151.13310626523912" r="6" fill="#14a38b"/><text x="375.72405786990294" y="139.13310626523912" text-anchor="middle" font-size="13" fill="#14a38b" font-weight="bold">키 K</text>
+<circle cx="318.2" cy="93.6" r="18" fill="#1b3a6b"/><text x="318.167787843871" y="98.64745084375788" text-anchor="middle" font-size="14" fill="white" font-weight="bold">A</text>
+<circle cx="379.8" cy="208.3" r="18" fill="#2e86c1"/><text x="379.8489599811972" y="213.27027544742276" text-anchor="middle" font-size="14" fill="white" font-weight="bold">B</text>
+<circle cx="328.7" cy="328.0" r="18" fill="#5b6b7b"/><text x="328.69080889095693" y="332.96071990054156" text-anchor="middle" font-size="14" fill="white" font-weight="bold">C</text>
+<line x1="316.69080889095693" y1="315.96071990054156" x2="340.69080889095693" y2="339.96071990054156" stroke="white" stroke-width="3"/><line x1="340.69080889095693" y1="315.96071990054156" x2="316.69080889095693" y2="339.96071990054156" stroke="white" stroke-width="3"/><circle cx="203.2" cy="362.6" r="18" fill="#2e86c1"/><text x="203.21646578020452" y="367.58943828979443" text-anchor="middle" font-size="14" fill="white" font-weight="bold">D</text>
+<circle cx="97.9" cy="286.1" r="18" fill="#d9611c"/><text x="97.91067022148931" y="291.08029937094983" text-anchor="middle" font-size="14" fill="white" font-weight="bold">E</text>
+<circle cx="92.1" cy="156.0" r="18" fill="#1b3a6b"/><text x="92.0708341172824" y="161.04624525191147" text-anchor="middle" font-size="14" fill="white" font-weight="bold">F</text>
+<circle cx="190.1" cy="70.4" r="18" fill="#1b3a6b"/><text x="190.0944731649987" y="75.40557089562202" text-anchor="middle" font-size="14" fill="white" font-weight="bold">G</text>
+<path d="M403.1,158.8 A182,182 0 0 1 123.0,362.2" fill="none" stroke="#2e86c1" stroke-width="3" marker-end="url(#ar)"/>
+<text x="470" y="60" text-anchor="start" font-size="14" fill="#1b3a6b" font-weight="bold">N = 3, R = 2, W = 2</text>
+<text x="470" y="90" text-anchor="start" font-size="14" fill="#2e86c1" font-weight="bold">선호 목록(K) = B, C, D</text>
+<text x="470" y="120" text-anchor="start" font-size="14" fill="#5b6b7b" font-weight="normal">C가 죽었다.</text>
+<text x="470" y="150" text-anchor="start" font-size="14" fill="#1b3a6b" font-weight="normal">쓰기: B, D 에 저장, C 몫은 목록 밖의</text>
+<text x="470" y="180" text-anchor="start" font-size="14" fill="#d9611c" font-weight="bold">다음 노드 E 가 힌트 "원래 C" 와 함께 보관</text>
+<text x="470" y="210" text-anchor="start" font-size="14" fill="#1b3a6b" font-weight="normal">W = 2 를 넘으므로 쓰기 성공(엉성한 정족수)</text>
+<text x="470" y="240" text-anchor="start" font-size="14" fill="#d9611c" font-weight="normal">C 가 살아나면 E 가 힌트를 C 로 넘긴다</text>
+<text x="470" y="270" text-anchor="start" font-size="14" fill="#d9611c" font-weight="normal">(힌트 전달, hinted handoff).</text>
+<text x="470" y="300" text-anchor="start" font-size="14" fill="#5b6b7b" font-weight="normal">그래도 어긋난 복제본은 읽기 복구와</text>
+<text x="470" y="330" text-anchor="start" font-size="14" fill="#5b6b7b" font-weight="normal">머클 트리 안티 엔트로피가 맞춘다.</text>
+</svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" font-family="Pretendard, sans-serif"><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs><rect width="900" height="640" fill="white"/><text x="450" y="24" font-size="15" fill="#1b3a6b" text-anchor="middle" font-weight="bold">삽입 수리: z(새 노드)의 부모 p가 빨강일 때</text>
+<text x="0" y="0" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal"></text>
+<text x="20" y="50" font-size="14" fill="#d9611c" text-anchor="start" font-weight="bold">경우 1 (삼촌 u 빨강)</text>
+<circle cx="220" cy="85" r="17" fill="#222831" stroke="white" stroke-width="1.5"/>
+<text x="220" y="90.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">g</text>
+<line x1="206.6325882400188" y1="95.50296638284236" x2="163.3674117599812" y2="129.49703361715763" stroke="#c0392b" stroke-width="3"/>
+<circle cx="150" cy="140" r="17" fill="#c0392b" stroke="white" stroke-width="1.5"/>
+<text x="150" y="145.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">p</text>
+<line x1="140.8731166327163" y1="154.34224529144583" x2="124.12688336728371" y2="180.65775470855417" stroke="#c0392b" stroke-width="3"/>
+<circle cx="115.0" cy="195" r="17" fill="#c0392b" stroke="white" stroke-width="1.5"/>
+<text x="115.0" y="200.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">z</text>
+<line x1="233.3674117599812" y1="95.50296638284236" x2="276.63258824001883" y2="129.49703361715763" stroke="#c0392b" stroke-width="3"/>
+<circle cx="290" cy="140" r="17" fill="#c0392b" stroke="white" stroke-width="1.5"/>
+<text x="290" y="145.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">u</text>
+<line x1="370" y1="140" x2="510" y2="140" stroke="#5b6b7b" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="440.0" y="130" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">색 뒤집기, z를 g로 올림</text>
+<circle cx="700" cy="85" r="17" fill="#c0392b" stroke="white" stroke-width="1.5"/>
+<text x="700" y="90.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">g</text>
+<line x1="686.6325882400188" y1="95.50296638284236" x2="643.3674117599812" y2="129.49703361715763" stroke="#5b6b7b" stroke-width="2"/>
+<circle cx="630" cy="140" r="17" fill="#222831" stroke="white" stroke-width="1.5"/>
+<text x="630" y="145.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">p</text>
+<line x1="620.8731166327163" y1="154.34224529144583" x2="604.1268833672837" y2="180.65775470855417" stroke="#c0392b" stroke-width="3"/>
+<circle cx="595.0" cy="195" r="17" fill="#c0392b" stroke="white" stroke-width="1.5"/>
+<text x="595.0" y="200.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">z</text>
+<line x1="713.3674117599812" y1="95.50296638284236" x2="756.6325882400188" y2="129.49703361715763" stroke="#5b6b7b" stroke-width="2"/>
+<circle cx="770" cy="140" r="17" fill="#222831" stroke="white" stroke-width="1.5"/>
+<text x="770" y="145.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">u</text>
+<text x="20" y="250" font-size="14" fill="#d9611c" text-anchor="start" font-weight="bold">경우 2 (꺾임)</text>
+<circle cx="220" cy="285" r="17" fill="#222831" stroke="white" stroke-width="1.5"/>
+<text x="220" y="290.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">g</text>
+<line x1="206.6325882400188" y1="295.5029663828424" x2="163.3674117599812" y2="329.4970336171576" stroke="#c0392b" stroke-width="3"/>
+<circle cx="150" cy="340" r="17" fill="#c0392b" stroke="white" stroke-width="1.5"/>
+<text x="150" y="345.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">p</text>
+<line x1="159.1268833672837" y1="354.3422452914458" x2="175.8731166327163" y2="380.6577547085542" stroke="#c0392b" stroke-width="3"/>
+<circle cx="185.0" cy="395" r="17" fill="#c0392b" stroke="white" stroke-width="1.5"/>
+<text x="185.0" y="400.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">z</text>
+<line x1="233.3674117599812" y1="295.5029663828424" x2="276.63258824001883" y2="329.4970336171576" stroke="#5b6b7b" stroke-width="2"/>
+<circle cx="290" cy="340" r="17" fill="#222831" stroke="white" stroke-width="1.5"/>
+<text x="290" y="345.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">u</text>
+<line x1="370" y1="340" x2="510" y2="340" stroke="#5b6b7b" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="440.0" y="330" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">p에서 왼쪽 회전</text>
+<circle cx="700" cy="285" r="17" fill="#222831" stroke="white" stroke-width="1.5"/>
+<text x="700" y="290.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">g</text>
+<line x1="686.6325882400188" y1="295.5029663828424" x2="643.3674117599812" y2="329.4970336171576" stroke="#c0392b" stroke-width="3"/>
+<circle cx="630" cy="340" r="17" fill="#c0392b" stroke="white" stroke-width="1.5"/>
+<text x="630" y="345.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">z</text>
+<line x1="620.8731166327163" y1="354.3422452914458" x2="604.1268833672837" y2="380.6577547085542" stroke="#c0392b" stroke-width="3"/>
+<circle cx="595.0" cy="395" r="17" fill="#c0392b" stroke="white" stroke-width="1.5"/>
+<text x="595.0" y="400.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">p</text>
+<line x1="713.3674117599812" y1="295.5029663828424" x2="756.6325882400188" y2="329.4970336171576" stroke="#5b6b7b" stroke-width="2"/>
+<circle cx="770" cy="340" r="17" fill="#222831" stroke="white" stroke-width="1.5"/>
+<text x="770" y="345.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">u</text>
+<text x="20" y="450" font-size="14" fill="#d9611c" text-anchor="start" font-weight="bold">경우 3 (일자)</text>
+<circle cx="220" cy="485" r="17" fill="#222831" stroke="white" stroke-width="1.5"/>
+<text x="220" y="490.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">g</text>
+<line x1="206.6325882400188" y1="495.5029663828424" x2="163.3674117599812" y2="529.4970336171576" stroke="#c0392b" stroke-width="3"/>
+<circle cx="150" cy="540" r="17" fill="#c0392b" stroke="white" stroke-width="1.5"/>
+<text x="150" y="545.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">p</text>
+<line x1="140.8731166327163" y1="554.3422452914458" x2="124.12688336728371" y2="580.6577547085542" stroke="#c0392b" stroke-width="3"/>
+<circle cx="115.0" cy="595" r="17" fill="#c0392b" stroke="white" stroke-width="1.5"/>
+<text x="115.0" y="600.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">z</text>
+<line x1="233.3674117599812" y1="495.5029663828424" x2="276.63258824001883" y2="529.4970336171576" stroke="#5b6b7b" stroke-width="2"/>
+<circle cx="290" cy="540" r="17" fill="#222831" stroke="white" stroke-width="1.5"/>
+<text x="290" y="545.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">u</text>
+<line x1="370" y1="540" x2="510" y2="540" stroke="#5b6b7b" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="440.0" y="530" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">g에서 오른쪽 회전</text>
+<circle cx="700" cy="485" r="17" fill="#222831" stroke="white" stroke-width="1.5"/>
+<text x="700" y="490.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">p</text>
+<line x1="686.6325882400188" y1="495.5029663828424" x2="643.3674117599812" y2="529.4970336171576" stroke="#c0392b" stroke-width="3"/>
+<circle cx="630" cy="540" r="17" fill="#c0392b" stroke="white" stroke-width="1.5"/>
+<text x="630" y="545.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">z</text>
+<line x1="713.3674117599812" y1="495.5029663828424" x2="756.6325882400188" y2="529.4970336171576" stroke="#c0392b" stroke-width="3"/>
+<circle cx="770" cy="540" r="17" fill="#c0392b" stroke="white" stroke-width="1.5"/>
+<text x="770" y="545.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">g</text>
+<line x1="779.1268833672837" y1="554.3422452914458" x2="795.8731166327163" y2="580.6577547085542" stroke="#5b6b7b" stroke-width="2"/>
+<circle cx="805.0" cy="595" r="17" fill="#222831" stroke="white" stroke-width="1.5"/>
+<text x="805.0" y="600.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">u</text></svg>

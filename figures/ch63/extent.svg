@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" font-family="Pretendard, sans-serif"><defs><marker id="amain" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b3a6b"/></marker><marker id="aacc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14a38b"/></marker><marker id="aorg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker><marker id="ablue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e86c1"/></marker><marker id="ayel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b7950b"/></marker><marker id="apur" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6c3483"/></marker><marker id="abg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#eef2f9"/></marker><marker id="agray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs><rect width="900" height="330" fill="white"/>
+<text x="450.0" y="26" font-size="15" fill="#1b3a6b" text-anchor="middle" font-weight="bold">블록 맵과 익스텐트: 1,000블록짜리 연속 파일</text>
+<text x="40" y="70" font-size="13" fill="#1b3a6b" text-anchor="start" font-weight="bold">블록 맵</text>
+<rect x="140" y="52" width="48" height="28" rx="2" fill="white" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="164.0" y="69.5" font-size="10" fill="#2e86c1" text-anchor="middle">5000</text>
+<rect x="190" y="52" width="48" height="28" rx="2" fill="white" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="214.0" y="69.5" font-size="10" fill="#2e86c1" text-anchor="middle">5001</text>
+<rect x="240" y="52" width="48" height="28" rx="2" fill="white" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="264.0" y="69.5" font-size="10" fill="#2e86c1" text-anchor="middle">5002</text>
+<rect x="290" y="52" width="48" height="28" rx="2" fill="white" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="314.0" y="69.5" font-size="10" fill="#2e86c1" text-anchor="middle">5003</text>
+<rect x="340" y="52" width="48" height="28" rx="2" fill="white" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="364.0" y="69.5" font-size="10" fill="#2e86c1" text-anchor="middle">5004</text>
+<rect x="390" y="52" width="48" height="28" rx="2" fill="white" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="414.0" y="69.5" font-size="10" fill="#2e86c1" text-anchor="middle">5005</text>
+<rect x="440" y="52" width="48" height="28" rx="2" fill="white" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="464.0" y="69.5" font-size="10" fill="#2e86c1" text-anchor="middle">5006</text>
+<rect x="490" y="52" width="48" height="28" rx="2" fill="white" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="514.0" y="69.5" font-size="10" fill="#2e86c1" text-anchor="middle">5007</text>
+<rect x="540" y="52" width="48" height="28" rx="2" fill="white" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="564.0" y="69.5" font-size="10" fill="#2e86c1" text-anchor="middle">5008</text>
+<rect x="590" y="52" width="48" height="28" rx="2" fill="white" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="614.0" y="69.5" font-size="10" fill="#2e86c1" text-anchor="middle">5009</text>
+<rect x="640" y="52" width="48" height="28" rx="2" fill="white" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="664.0" y="69.5" font-size="10" fill="#2e86c1" text-anchor="middle">5010</text>
+<rect x="690" y="52" width="48" height="28" rx="2" fill="white" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="714.0" y="69.5" font-size="10" fill="#2e86c1" text-anchor="middle">5011</text>
+<rect x="740" y="52" width="48" height="28" rx="2" fill="white" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="764.0" y="69.5" font-size="10" fill="#2e86c1" text-anchor="middle">5012</text>
+<rect x="790" y="52" width="48" height="28" rx="2" fill="white" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="814.0" y="69.5" font-size="10" fill="#2e86c1" text-anchor="middle">…</text>
+<text x="450" y="105" font-size="12" fill="#2e86c1" text-anchor="middle">논리 블록마다 포인터 하나: 1,000개 × 4바이트 = 4KB (간접 블록 1개)</text>
+<text x="40" y="165" font-size="13" fill="#1b3a6b" text-anchor="start" font-weight="bold">익스텐트</text>
+<rect x="140" y="145" width="300" height="30" rx="6" fill="#e6f6f2" stroke="#14a38b" stroke-width="1.5"/>
+<text x="290.0" y="164.2" font-size="12" fill="#14a38b" text-anchor="middle">(논리 0, 물리 5000, 길이 1000)</text>
+<text x="450" y="200" font-size="12" fill="#14a38b" text-anchor="middle">구간 하나 = 12바이트. ext4는 아이노드 안에 익스텐트 4개를 바로 담는다</text>
+<text x="40" y="255" font-size="13" fill="#1b3a6b" text-anchor="start" font-weight="bold">조각난 파일</text>
+<rect x="140" y="236" width="225" height="30" rx="6" fill="#fbe9df" stroke="#d9611c" stroke-width="1.5"/>
+<text x="252.5" y="255.2" font-size="12" fill="#d9611c" text-anchor="middle">(0, 5000, 300)</text>
+<rect x="375" y="236" width="225" height="30" rx="6" fill="#fbe9df" stroke="#d9611c" stroke-width="1.5"/>
+<text x="487.5" y="255.2" font-size="12" fill="#d9611c" text-anchor="middle">(300, 9100, 500)</text>
+<rect x="610" y="236" width="225" height="30" rx="6" fill="#fbe9df" stroke="#d9611c" stroke-width="1.5"/>
+<text x="722.5" y="255.2" font-size="12" fill="#d9611c" text-anchor="middle">(800, 7200, 200)</text>
+<text x="450" y="300" font-size="12" fill="#d9611c" text-anchor="middle">익스텐트가 많아지면 B-트리 형태의 익스텐트 트리로 키운다(깊이 = 헤더의 depth)</text></svg>

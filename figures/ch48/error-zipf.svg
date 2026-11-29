@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 300" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker></defs>
+<rect width="840" height="300" fill="white"/>
+<text x="220" y="28" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">평균 절대 오차(지프 s=1.1, N=10⁶, 칸 4096)</text>
+<rect x="130" y="60" width="358.20000000000005" height="40" fill="#d9611c" stroke="#d9611c" stroke-width="1.2" rx="3"/>
+<text x="120" y="86" font-size="13" fill="#1b3a6b" text-anchor="end" font-weight="normal">Count-Min</text>
+<text x="498.20000000000005" y="86" font-size="13" fill="#d9611c" text-anchor="start" font-weight="normal">238.8</text>
+<rect x="130" y="130" width="208.64999999999998" height="40" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.2" rx="3"/>
+<text x="120" y="156" font-size="13" fill="#1b3a6b" text-anchor="end" font-weight="normal">보수적 갱신</text>
+<text x="348.65" y="156" font-size="13" fill="#2e86c1" text-anchor="start" font-weight="normal">139.1</text>
+<rect x="130" y="200" width="111.75" height="40" fill="#14a38b" stroke="#14a38b" stroke-width="1.2" rx="3"/>
+<text x="120" y="226" font-size="13" fill="#1b3a6b" text-anchor="end" font-weight="normal">Count Sketch</text>
+<text x="251.75" y="226" font-size="13" fill="#14a38b" text-anchor="start" font-weight="normal">74.5</text>
+<text x="660" y="28" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">지프 분포: 소수 원소가 대부분의 빈도</text>
+<rect x="500" y="60.0" width="12" height="200.0" fill="#6c3483" stroke="#6c3483" stroke-width="0.8" rx="0"/>
+<rect x="515" y="166.69670084631926" width="12" height="93.30329915368074" fill="#6c3483" stroke="#6c3483" stroke-width="0.8" rx="0"/>
+<rect x="530" y="200.26943601061586" width="12" height="59.73056398938414" fill="#6c3483" stroke="#6c3483" stroke-width="0.8" rx="0"/>
+<rect x="545" y="216.4724718351938" width="12" height="43.527528164806206" fill="#eef2f9" stroke="#6c3483" stroke-width="0.8" rx="0"/>
+<rect x="560" y="225.9464030991686" width="12" height="34.05359690083138" fill="#eef2f9" stroke="#6c3483" stroke-width="0.8" rx="0"/>
+<rect x="575" y="232.1347065974021" width="12" height="27.865293402597892" fill="#eef2f9" stroke="#6c3483" stroke-width="0.8" rx="0"/>
+<rect x="590" y="236.48082131448444" width="12" height="23.519178685515545" fill="#eef2f9" stroke="#6c3483" stroke-width="0.8" rx="0"/>
+<rect x="605" y="239.6936900910941" width="12" height="20.306309908905884" fill="#eef2f9" stroke="#6c3483" stroke-width="0.8" rx="0"/>
+<rect x="620" y="242.16129862755042" width="12" height="17.838701372449567" fill="#eef2f9" stroke="#6c3483" stroke-width="0.8" rx="0"/>
+<rect x="635" y="244.11343530551437" width="12" height="15.886564694485626" fill="#eef2f9" stroke="#6c3483" stroke-width="0.8" rx="0"/>
+<rect x="650" y="245.69466468733143" width="12" height="14.305335312668582" fill="#eef2f9" stroke="#6c3483" stroke-width="0.8" rx="0"/>
+<rect x="665" y="247.00038096826162" width="12" height="12.999619031738387" fill="#eef2f9" stroke="#6c3483" stroke-width="0.8" rx="0"/>
+<rect x="680" y="248.0960167221369" width="12" height="11.903983277863103" fill="#eef2f9" stroke="#6c3483" stroke-width="0.8" rx="0"/>
+<rect x="695" y="249.02791517628236" width="12" height="10.972084823717644" fill="#eef2f9" stroke="#6c3483" stroke-width="0.8" rx="0"/>
+<rect x="710" y="249.829797256231" width="12" height="10.170202743769012" fill="#eef2f9" stroke="#6c3483" stroke-width="0.8" rx="0"/>
+<rect x="725" y="250.52677145931003" width="12" height="9.473228540689986" fill="#eef2f9" stroke="#6c3483" stroke-width="0.8" rx="0"/>
+<rect x="740" y="251.13790947147012" width="12" height="8.862090528529869" fill="#eef2f9" stroke="#6c3483" stroke-width="0.8" rx="0"/>
+<rect x="755" y="251.6779515466658" width="12" height="8.322048453334185" fill="#eef2f9" stroke="#6c3483" stroke-width="0.8" rx="0"/>
+<rect x="770" y="252.15846591392435" width="12" height="7.841534086075653" fill="#eef2f9" stroke="#6c3483" stroke-width="0.8" rx="0"/>
+<rect x="785" y="252.58865550893051" width="12" height="7.4113444910694755" fill="#eef2f9" stroke="#6c3483" stroke-width="0.8" rx="0"/>
+<text x="660" y="285" font-size="12" fill="#5b6b7b" text-anchor="middle" font-weight="normal">순위 1 → 20 (보라: 헤비 히터)</text>
+</svg>

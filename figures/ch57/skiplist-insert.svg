@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" font-family="Pretendard, sans-serif"><defs><marker id="a1b3a6b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b3a6b"/></marker><marker id="a14a38b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14a38b"/></marker><marker id="ad9611c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker><marker id="a2e86c1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e86c1"/></marker><marker id="ab7950b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b7950b"/></marker><marker id="a6c3483" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6c3483"/></marker><marker id="aeef2f9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#eef2f9"/></marker><marker id="a5b6b7b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs><rect width="900" height="400" fill="white"/><text x="450" y="26" font-size="15" fill="#1b3a6b" text-anchor="middle" font-weight="bold">락프리 스킵 리스트 삽입: 0층 CAS로 확정, 위층은 아래에서 위로</text>
+<text x="20" y="54" font-size="13" fill="#1b3a6b" text-anchor="start" font-weight="bold">(1) find: 층마다 pred(7 또는 H)와 succ를 구한다. 새 노드 10, 높이 3</text>
+<rect x="60" y="180" width="50" height="24" rx="6" fill="#f3f3f3" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="85.0" y="196.2" font-size="12" fill="#5b6b7b" text-anchor="middle" font-weight="normal">H</text>
+<rect x="60" y="150" width="50" height="24" rx="6" fill="#f3f3f3" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="85.0" y="166.2" font-size="12" fill="#5b6b7b" text-anchor="middle" font-weight="normal"></text>
+<rect x="60" y="120" width="50" height="24" rx="6" fill="#f3f3f3" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="85.0" y="136.2" font-size="12" fill="#5b6b7b" text-anchor="middle" font-weight="normal"></text>
+<rect x="60" y="90" width="50" height="24" rx="6" fill="#f3f3f3" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="85.0" y="106.2" font-size="12" fill="#5b6b7b" text-anchor="middle" font-weight="normal"></text>
+<rect x="170" y="180" width="50" height="24" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="195.0" y="196.2" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="normal">3</text>
+<rect x="280" y="180" width="50" height="24" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="305.0" y="196.2" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="normal">7</text>
+<rect x="280" y="150" width="50" height="24" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="305.0" y="166.2" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="normal"></text>
+<rect x="280" y="120" width="50" height="24" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="305.0" y="136.2" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="normal"></text>
+<rect x="500" y="180" width="50" height="24" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="525.0" y="196.2" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="normal">12</text>
+<rect x="610" y="180" width="50" height="24" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="635.0" y="196.2" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="normal">15</text>
+<rect x="610" y="150" width="50" height="24" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="635.0" y="166.2" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="normal"></text>
+<rect x="720" y="180" width="50" height="24" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="745.0" y="196.2" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="normal">21</text>
+<rect x="720" y="150" width="50" height="24" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="745.0" y="166.2" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="normal"></text>
+<rect x="720" y="120" width="50" height="24" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="745.0" y="136.2" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="normal"></text>
+<rect x="720" y="90" width="50" height="24" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="745.0" y="106.2" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="normal"></text>
+<rect x="390" y="180" width="50" height="24" rx="6" fill="white" stroke="#14a38b" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="415.0" y="196.2" font-size="12" fill="#14a38b" text-anchor="middle" font-weight="normal">10</text>
+<rect x="390" y="150" width="50" height="24" rx="6" fill="white" stroke="#14a38b" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="415.0" y="166.2" font-size="12" fill="#14a38b" text-anchor="middle" font-weight="normal"></text>
+<rect x="390" y="120" width="50" height="24" rx="6" fill="white" stroke="#14a38b" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="415.0" y="136.2" font-size="12" fill="#14a38b" text-anchor="middle" font-weight="normal"></text>
+<line x1="110" y1="192" x2="168" y2="192" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<line x1="220" y1="192" x2="278" y2="192" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<line x1="330" y1="192" x2="498" y2="192" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<line x1="550" y1="192" x2="608" y2="192" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<line x1="660" y1="192" x2="718" y2="192" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<line x1="110" y1="162" x2="278" y2="162" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<line x1="330" y1="162" x2="608" y2="162" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<line x1="660" y1="162" x2="718" y2="162" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<line x1="110" y1="132" x2="278" y2="132" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<line x1="330" y1="132" x2="718" y2="132" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<line x1="110" y1="102" x2="718" y2="102" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<text x="20" y="224" font-size="13" fill="#1b3a6b" text-anchor="start" font-weight="bold">(2) 0층 CAS(7.next[0], 12, 10) 성공 = 삽입 시점, 이어서 1층·2층 CAS</text>
+<rect x="60" y="350" width="50" height="24" rx="6" fill="#f3f3f3" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="85.0" y="366.2" font-size="12" fill="#5b6b7b" text-anchor="middle" font-weight="normal">H</text>
+<rect x="60" y="320" width="50" height="24" rx="6" fill="#f3f3f3" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="85.0" y="336.2" font-size="12" fill="#5b6b7b" text-anchor="middle" font-weight="normal"></text>
+<rect x="60" y="290" width="50" height="24" rx="6" fill="#f3f3f3" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="85.0" y="306.2" font-size="12" fill="#5b6b7b" text-anchor="middle" font-weight="normal"></text>
+<rect x="60" y="260" width="50" height="24" rx="6" fill="#f3f3f3" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="85.0" y="276.2" font-size="12" fill="#5b6b7b" text-anchor="middle" font-weight="normal"></text>
+<rect x="170" y="350" width="50" height="24" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="195.0" y="366.2" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="normal">3</text>
+<rect x="280" y="350" width="50" height="24" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="305.0" y="366.2" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="normal">7</text>
+<rect x="280" y="320" width="50" height="24" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="305.0" y="336.2" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="normal"></text>
+<rect x="280" y="290" width="50" height="24" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="305.0" y="306.2" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="normal"></text>
+<rect x="500" y="350" width="50" height="24" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="525.0" y="366.2" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="normal">12</text>
+<rect x="610" y="350" width="50" height="24" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="635.0" y="366.2" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="normal">15</text>
+<rect x="610" y="320" width="50" height="24" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="635.0" y="336.2" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="normal"></text>
+<rect x="720" y="350" width="50" height="24" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="745.0" y="366.2" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="normal">21</text>
+<rect x="720" y="320" width="50" height="24" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="745.0" y="336.2" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="normal"></text>
+<rect x="720" y="290" width="50" height="24" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="745.0" y="306.2" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="normal"></text>
+<rect x="720" y="260" width="50" height="24" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="745.0" y="276.2" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="normal"></text>
+<rect x="390" y="350" width="50" height="24" rx="6" fill="#e6f6f2" stroke="#14a38b" stroke-width="1.5"/>
+<text x="415.0" y="366.2" font-size="12" fill="#14a38b" text-anchor="middle" font-weight="normal">10</text>
+<rect x="390" y="320" width="50" height="24" rx="6" fill="#e6f6f2" stroke="#14a38b" stroke-width="1.5"/>
+<text x="415.0" y="336.2" font-size="12" fill="#14a38b" text-anchor="middle" font-weight="normal"></text>
+<rect x="390" y="290" width="50" height="24" rx="6" fill="#e6f6f2" stroke="#14a38b" stroke-width="1.5"/>
+<text x="415.0" y="306.2" font-size="12" fill="#14a38b" text-anchor="middle" font-weight="normal"></text>
+<line x1="110" y1="362" x2="168" y2="362" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<line x1="220" y1="362" x2="278" y2="362" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<line x1="330" y1="362" x2="388" y2="362" stroke="#14a38b" stroke-width="1.8" marker-end="url(#a14a38b)"/>
+<line x1="440" y1="362" x2="498" y2="362" stroke="#14a38b" stroke-width="1.8" marker-end="url(#a14a38b)"/>
+<line x1="550" y1="362" x2="608" y2="362" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<line x1="660" y1="362" x2="718" y2="362" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<line x1="110" y1="332" x2="278" y2="332" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<line x1="330" y1="332" x2="388" y2="332" stroke="#14a38b" stroke-width="1.8" marker-end="url(#a14a38b)"/>
+<line x1="440" y1="332" x2="608" y2="332" stroke="#14a38b" stroke-width="1.8" marker-end="url(#a14a38b)"/>
+<line x1="660" y1="332" x2="718" y2="332" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<line x1="110" y1="302" x2="278" y2="302" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<line x1="330" y1="302" x2="388" y2="302" stroke="#14a38b" stroke-width="1.8" marker-end="url(#a14a38b)"/>
+<line x1="440" y1="302" x2="718" y2="302" stroke="#14a38b" stroke-width="1.8" marker-end="url(#a14a38b)"/>
+<line x1="110" y1="272" x2="718" y2="272" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/></svg>

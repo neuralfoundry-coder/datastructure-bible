@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" font-family="Pretendard, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs>
+<rect width="800" height="330" fill="#ffffff"/>
+<text x="20" y="30" font-size="18" font-weight="bold" fill="#1b3a6b">메모리 계층과 외부 메모리(DAM) 모형</text>
+<g font-size="14">
+<rect x="30" y="60" width="110" height="44" rx="6" fill="#1b3a6b"/><text x="85" y="87" fill="#fff" text-anchor="middle">레지스터</text>
+<rect x="30" y="118" width="150" height="44" rx="6" fill="#2e86c1"/><text x="105" y="145" fill="#fff" text-anchor="middle">L1 32–48KB · 약 1ns</text>
+<rect x="30" y="176" width="200" height="44" rx="6" fill="#14a38b"/><text x="130" y="203" fill="#fff" text-anchor="middle">L2/L3 수 MB · 3–15ns</text>
+<rect x="30" y="234" width="250" height="44" rx="6" fill="#d9611c"/><text x="155" y="261" fill="#fff" text-anchor="middle">DRAM 수십 GB · 60–100ns</text>
+</g>
+<text x="30" y="305" font-size="13" fill="#5b6b7b">아래로 갈수록 크고 느리다. 옮기는 단위는 바이트가 아니라 블록(캐시 줄 64B)이다.</text>
+<rect x="400" y="60" width="160" height="200" rx="8" fill="#eef2f9" stroke="#1b3a6b" stroke-width="2"/>
+<text x="480" y="84" font-size="15" text-anchor="middle" fill="#1b3a6b" font-weight="bold">캐시 크기 M</text>
+<g fill="#2e86c1"><rect x="420" y="100" width="120" height="22"/><rect x="420" y="128" width="120" height="22"/><rect x="420" y="156" width="120" height="22"/><rect x="420" y="184" width="120" height="22"/></g>
+<text x="480" y="232" font-size="13" text-anchor="middle" fill="#5b6b7b">M/B 개의 줄</text>
+<rect x="640" y="40" width="130" height="250" rx="8" fill="#fff" stroke="#d9611c" stroke-width="2"/>
+<text x="705" y="64" font-size="15" text-anchor="middle" fill="#d9611c" font-weight="bold">무한한 디스크</text>
+<g fill="#f5d5c0" stroke="#d9611c"><rect x="655" y="80" width="100" height="22"/><rect x="655" y="108" width="100" height="22"/><rect x="655" y="136" width="100" height="22"/><rect x="655" y="164" width="100" height="22"/><rect x="655" y="192" width="100" height="22"/><rect x="655" y="220" width="100" height="22"/></g>
+<line x1="640" y1="147" x2="565" y2="140" stroke="#5b6b7b" stroke-width="2" marker-end="url(#a)"/>
+<text x="602" y="128" font-size="13" text-anchor="middle" fill="#1b3a6b">블록 B</text>
+<text x="600" y="290" font-size="13" text-anchor="middle" fill="#1b3a6b">비용 = 옮긴 블록 수</text>
+</svg>

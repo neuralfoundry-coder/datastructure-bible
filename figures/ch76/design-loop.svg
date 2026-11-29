@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" font-family="Pretendard, sans-serif">
+<defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1b3a6b"/></marker>
+<marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker></defs>
+<rect width="900" height="400" fill="#ffffff"/>
+<text x="450" y="30" font-size="20" font-weight="bold" text-anchor="middle" fill="#1b3a6b">데이터 구조 설계의 여섯 단계</text>
+<g font-size="15" text-anchor="middle">
+<rect x="30" y="70" width="180" height="90" rx="10" fill="#eef2f9" stroke="#1b3a6b" stroke-width="2"/>
+<text x="120" y="105" font-weight="bold" fill="#1b3a6b">1. 요구사항</text><text x="120" y="130" font-size="13" fill="#5b6b7b">지연 목표·규모·일관성</text>
+<rect x="250" y="70" width="180" height="90" rx="10" fill="#eef2f9" stroke="#1b3a6b" stroke-width="2"/>
+<text x="340" y="105" font-weight="bold" fill="#1b3a6b">2. 접근 패턴</text><text x="340" y="130" font-size="13" fill="#5b6b7b">읽기:쓰기, 분포, 범위</text>
+<rect x="470" y="70" width="180" height="90" rx="10" fill="#eef2f9" stroke="#1b3a6b" stroke-width="2"/>
+<text x="560" y="105" font-weight="bold" fill="#1b3a6b">3. 후보와 모델</text><text x="560" y="130" font-size="13" fill="#5b6b7b">복잡도·메모리 추정</text>
+<rect x="690" y="70" width="180" height="90" rx="10" fill="#eef2f9" stroke="#14a38b" stroke-width="2"/>
+<text x="780" y="105" font-weight="bold" fill="#14a38b">4. 벤치마크</text><text x="780" y="130" font-size="13" fill="#5b6b7b">마이크로에서 매크로로</text>
+<rect x="690" y="240" width="180" height="90" rx="10" fill="#eef2f9" stroke="#2e86c1" stroke-width="2"/>
+<text x="780" y="275" font-weight="bold" fill="#2e86c1">5. 프로덕션 검증</text><text x="780" y="300" font-size="13" fill="#5b6b7b">섀도·카나리·롤백</text>
+<rect x="470" y="240" width="180" height="90" rx="10" fill="#eef2f9" stroke="#6c3483" stroke-width="2"/>
+<text x="560" y="275" font-weight="bold" fill="#6c3483">6. 관측과 재설계</text><text x="560" y="300" font-size="13" fill="#5b6b7b">p99·메모리·오류율</text>
+</g>
+<g stroke="#1b3a6b" stroke-width="2" fill="none" marker-end="url(#m)">
+<line x1="210" y1="115" x2="246" y2="115"/><line x1="430" y1="115" x2="466" y2="115"/><line x1="650" y1="115" x2="686" y2="115"/>
+<line x1="780" y1="160" x2="780" y2="236"/><line x1="690" y1="285" x2="654" y2="285"/>
+</g>
+<path d="M470,300 C 300,370 140,300 120,164" stroke="#d9611c" stroke-width="2" fill="none" stroke-dasharray="7 5" marker-end="url(#o)"/>
+<text x="250" y="355" font-size="14" fill="#d9611c" text-anchor="middle">가정이 틀렸으면 처음으로</text>
+<path d="M690,140 C 620,200 420,200 345,164" stroke="#d9611c" stroke-width="2" fill="none" stroke-dasharray="7 5" marker-end="url(#o)"/>
+<text x="520" y="215" font-size="14" fill="#d9611c" text-anchor="middle">측정이 모델과 다르면</text>
+</svg>

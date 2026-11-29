@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker></defs>
+<rect width="900" height="320" fill="white"/>
+<text x="20" y="30" font-size="14" fill="#1b3a6b" text-anchor="start" font-weight="normal">지문 f = 몫 fq (상위 q 비트) | 나머지 fr (하위 r 비트). fq 는 칸 번호, fr 만 저장</text>
+<rect x="60" y="80" width="100" height="50" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.2" rx="0"/>
+<text x="110" y="112" font-size="16" fill="#1b3a6b" text-anchor="middle" font-weight="bold"></text>
+<text x="110" y="70" font-size="12" fill="#5b6b7b" text-anchor="middle" font-weight="normal">칸 0</text>
+<text x="110" y="152" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="normal">0 0 0</text>
+<rect x="160" y="80" width="100" height="50" fill="#c8ece5" stroke="#1b3a6b" stroke-width="1.2" rx="0"/>
+<text x="210" y="112" font-size="16" fill="#1b3a6b" text-anchor="middle" font-weight="bold">a1</text>
+<text x="210" y="70" font-size="12" fill="#5b6b7b" text-anchor="middle" font-weight="normal">칸 1</text>
+<text x="210" y="152" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="normal">1 0 0</text>
+<rect x="260" y="80" width="100" height="50" fill="#fbe0cf" stroke="#1b3a6b" stroke-width="1.2" rx="0"/>
+<text x="310" y="112" font-size="16" fill="#1b3a6b" text-anchor="middle" font-weight="bold">a2</text>
+<text x="310" y="70" font-size="12" fill="#5b6b7b" text-anchor="middle" font-weight="normal">칸 2</text>
+<text x="310" y="152" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="normal">1 1 1</text>
+<rect x="360" y="80" width="100" height="50" fill="#fbe0cf" stroke="#1b3a6b" stroke-width="1.2" rx="0"/>
+<text x="410" y="112" font-size="16" fill="#1b3a6b" text-anchor="middle" font-weight="bold">b1</text>
+<text x="410" y="70" font-size="12" fill="#5b6b7b" text-anchor="middle" font-weight="normal">칸 3</text>
+<text x="410" y="152" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="normal">0 0 1</text>
+<rect x="460" y="80" width="100" height="50" fill="#fbe0cf" stroke="#1b3a6b" stroke-width="1.2" rx="0"/>
+<text x="510" y="112" font-size="16" fill="#1b3a6b" text-anchor="middle" font-weight="bold">c1</text>
+<text x="510" y="70" font-size="12" fill="#5b6b7b" text-anchor="middle" font-weight="normal">칸 4</text>
+<text x="510" y="152" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="normal">1 0 1</text>
+<rect x="560" y="80" width="100" height="50" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.2" rx="0"/>
+<text x="610" y="112" font-size="16" fill="#1b3a6b" text-anchor="middle" font-weight="bold"></text>
+<text x="610" y="70" font-size="12" fill="#5b6b7b" text-anchor="middle" font-weight="normal">칸 5</text>
+<text x="610" y="152" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="normal">0 0 0</text>
+<rect x="660" y="80" width="100" height="50" fill="#c8ece5" stroke="#1b3a6b" stroke-width="1.2" rx="0"/>
+<text x="710" y="112" font-size="16" fill="#1b3a6b" text-anchor="middle" font-weight="bold">d1</text>
+<text x="710" y="70" font-size="12" fill="#5b6b7b" text-anchor="middle" font-weight="normal">칸 6</text>
+<text x="710" y="152" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="normal">1 0 0</text>
+<rect x="760" y="80" width="100" height="50" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.2" rx="0"/>
+<text x="810" y="112" font-size="16" fill="#1b3a6b" text-anchor="middle" font-weight="bold"></text>
+<text x="810" y="70" font-size="12" fill="#5b6b7b" text-anchor="middle" font-weight="normal">칸 7</text>
+<text x="810" y="152" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="normal">0 0 0</text>
+<text x="40" y="152" font-size="12" fill="#5b6b7b" text-anchor="end" font-weight="normal">o c s</text>
+<text x="450" y="190" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="normal">몫이 1 인 원소 둘(a1&lt;a2), 몫이 2 인 원소 b1, 몫이 4 인 c1, 몫이 6 인 d1</text>
+<text x="450" y="215" font-size="12" fill="#5b6b7b" text-anchor="middle" font-weight="normal">o = occupied(이 칸이 정위치인 원소가 있다), c = continuation(앞 칸과 같은 런), s = shifted(밀려남)</text>
+<line x1="164" y1="240" x2="356" y2="240" stroke="#14a38b" stroke-width="4"/><text x="260.0" y="262" font-size="12" fill="#14a38b" text-anchor="middle" font-weight="normal">런: 몫 1</text>
+<line x1="364" y1="240" x2="456" y2="240" stroke="#2e86c1" stroke-width="4"/><text x="410.0" y="262" font-size="12" fill="#2e86c1" text-anchor="middle" font-weight="normal">몫 2</text>
+<line x1="464" y1="240" x2="556" y2="240" stroke="#6c3483" stroke-width="4"/><text x="510.0" y="262" font-size="12" fill="#6c3483" text-anchor="middle" font-weight="normal">몫 4</text>
+<path d="M160,285 L560,285" stroke="#d9611c" stroke-width="2" fill="none" stroke-dasharray="6 4"/><text x="360" y="305" font-size="13" fill="#d9611c" text-anchor="middle" font-weight="normal">클러스터: shifted 가 꺼진 칸 1 에서 시작해 빈 칸 5 앞에서 끝난다</text>
+<path d="M410,78 C 400,40 320,40 312,74" fill="none" stroke="#5b6b7b" stroke-width="1.3" marker-end="url(#ar)"/><text x="425" y="48" font-size="11" fill="#5b6b7b" text-anchor="start" font-weight="normal">b1 의 정위치는 칸 2</text>
+</svg>

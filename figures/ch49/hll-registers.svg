@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Pretendard, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs>
+<rect width="800" height="420" fill="white"/>
+<text x="400" y="30" font-size="18" fill="#1b3a6b" text-anchor="middle" font-weight="bold">하이퍼로그로그: 해시 한 개를 두 부분으로 나눈다</text>
+<rect x="120" y="60" width="32" height="40" rx="4" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="136" y="87" font-size="18" fill="white" text-anchor="middle" font-weight="bold">1</text>
+<rect x="155" y="60" width="32" height="40" rx="4" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="171" y="87" font-size="18" fill="white" text-anchor="middle" font-weight="bold">0</text>
+<rect x="190" y="60" width="32" height="40" rx="4" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="206" y="87" font-size="18" fill="white" text-anchor="middle" font-weight="bold">1</text>
+<rect x="225" y="60" width="32" height="40" rx="4" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="241" y="87" font-size="18" fill="white" text-anchor="middle" font-weight="bold">1</text>
+<rect x="260" y="60" width="32" height="40" rx="4" fill="#d9611c" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="276" y="87" font-size="18" fill="white" text-anchor="middle" font-weight="bold">0</text>
+<rect x="295" y="60" width="32" height="40" rx="4" fill="#d9611c" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="311" y="87" font-size="18" fill="white" text-anchor="middle" font-weight="bold">0</text>
+<rect x="330" y="60" width="32" height="40" rx="4" fill="#d9611c" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="346" y="87" font-size="18" fill="white" text-anchor="middle" font-weight="bold">0</text>
+<rect x="365" y="60" width="32" height="40" rx="4" fill="#d9611c" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="381" y="87" font-size="18" fill="white" text-anchor="middle" font-weight="bold">1</text>
+<rect x="400" y="60" width="32" height="40" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="416" y="87" font-size="18" fill="#1b3a6b" text-anchor="middle" font-weight="bold">0</text>
+<rect x="435" y="60" width="32" height="40" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="451" y="87" font-size="18" fill="#1b3a6b" text-anchor="middle" font-weight="bold">1</text>
+<rect x="470" y="60" width="32" height="40" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="486" y="87" font-size="18" fill="#1b3a6b" text-anchor="middle" font-weight="bold">1</text>
+<rect x="505" y="60" width="32" height="40" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="521" y="87" font-size="18" fill="#1b3a6b" text-anchor="middle" font-weight="bold">0</text>
+<rect x="540" y="60" width="32" height="40" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="556" y="87" font-size="18" fill="#1b3a6b" text-anchor="middle" font-weight="bold">1</text>
+<rect x="575" y="60" width="32" height="40" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="591" y="87" font-size="18" fill="#1b3a6b" text-anchor="middle" font-weight="bold">1</text>
+<rect x="610" y="60" width="32" height="40" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="626" y="87" font-size="18" fill="#1b3a6b" text-anchor="middle" font-weight="bold">0</text>
+<rect x="645" y="60" width="32" height="40" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="661" y="87" font-size="18" fill="#1b3a6b" text-anchor="middle" font-weight="bold">0</text>
+<text x="190" y="125" font-size="13" fill="#2e86c1" text-anchor="middle" font-weight="normal">앞 p = 4비트: 레지스터 번호 1011₂ = 11</text>
+<text x="470" y="125" font-size="13" fill="#d9611c" text-anchor="middle" font-weight="normal">나머지: 처음 1의 위치 ρ = 4</text>
+<text x="680" y="87" font-size="18" fill="#1b3a6b" text-anchor="middle" font-weight="normal">…</text>
+<text x="240" y="175" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">레지스터 배열 M[0..15] (각 칸은 지금까지 본 가장 큰 ρ)</text>
+<rect x="60" y="190" width="38" height="40" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="79" y="217" font-size="16" fill="#1b3a6b" text-anchor="middle" font-weight="bold">2</text>
+<text x="79" y="248" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">0</text>
+<rect x="103" y="190" width="38" height="40" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="122" y="217" font-size="16" fill="#1b3a6b" text-anchor="middle" font-weight="bold">0</text>
+<text x="122" y="248" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">1</text>
+<rect x="146" y="190" width="38" height="40" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="165" y="217" font-size="16" fill="#1b3a6b" text-anchor="middle" font-weight="bold">5</text>
+<text x="165" y="248" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">2</text>
+<rect x="189" y="190" width="38" height="40" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="208" y="217" font-size="16" fill="#1b3a6b" text-anchor="middle" font-weight="bold">1</text>
+<text x="208" y="248" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">3</text>
+<rect x="232" y="190" width="38" height="40" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="251" y="217" font-size="16" fill="#1b3a6b" text-anchor="middle" font-weight="bold">3</text>
+<text x="251" y="248" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">4</text>
+<rect x="275" y="190" width="38" height="40" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="294" y="217" font-size="16" fill="#1b3a6b" text-anchor="middle" font-weight="bold">2</text>
+<text x="294" y="248" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">5</text>
+<rect x="318" y="190" width="38" height="40" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="337" y="217" font-size="16" fill="#1b3a6b" text-anchor="middle" font-weight="bold">1</text>
+<text x="337" y="248" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">6</text>
+<rect x="361" y="190" width="38" height="40" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="380" y="217" font-size="16" fill="#1b3a6b" text-anchor="middle" font-weight="bold">4</text>
+<text x="380" y="248" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">7</text>
+<rect x="404" y="190" width="38" height="40" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="423" y="217" font-size="16" fill="#1b3a6b" text-anchor="middle" font-weight="bold">2</text>
+<text x="423" y="248" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">8</text>
+<rect x="447" y="190" width="38" height="40" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="466" y="217" font-size="16" fill="#1b3a6b" text-anchor="middle" font-weight="bold">0</text>
+<text x="466" y="248" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">9</text>
+<rect x="490" y="190" width="38" height="40" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="509" y="217" font-size="16" fill="#1b3a6b" text-anchor="middle" font-weight="bold">1</text>
+<text x="509" y="248" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">10</text>
+<rect x="533" y="190" width="38" height="40" rx="4" fill="#14a38b" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="552" y="217" font-size="16" fill="white" text-anchor="middle" font-weight="bold">4</text>
+<text x="552" y="248" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">11</text>
+<rect x="576" y="190" width="38" height="40" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="595" y="217" font-size="16" fill="#1b3a6b" text-anchor="middle" font-weight="bold">3</text>
+<text x="595" y="248" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">12</text>
+<rect x="619" y="190" width="38" height="40" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="638" y="217" font-size="16" fill="#1b3a6b" text-anchor="middle" font-weight="bold">1</text>
+<text x="638" y="248" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">13</text>
+<rect x="662" y="190" width="38" height="40" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="681" y="217" font-size="16" fill="#1b3a6b" text-anchor="middle" font-weight="bold">2</text>
+<text x="681" y="248" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">14</text>
+<rect x="705" y="190" width="38" height="40" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="724" y="217" font-size="16" fill="#1b3a6b" text-anchor="middle" font-weight="bold">6</text>
+<text x="724" y="248" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">15</text>
+<line x1="190" y1="130" x2="552" y2="188" stroke="#2e86c1" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="640" y="175" font-size="13" fill="#14a38b" text-anchor="middle" font-weight="normal">M[11] = max(3, 4) = 4</text>
+<rect x="60" y="280" width="680" height="120" rx="4" fill="white" stroke="#5b6b7b" stroke-width="1.5" stroke-dasharray="5,4"/>
+<text x="400" y="310" font-size="15" fill="#1b3a6b" text-anchor="middle" font-weight="normal">추정: E = α · m² / Σ 2^(−M[j])   (조화 평균으로 이상치를 누른다)</text>
+<text x="400" y="340" font-size="14" fill="#5b6b7b" text-anchor="middle" font-weight="normal">E ≤ 2.5m 이고 빈 칸 V &gt; 0 이면 선형 계수 m·ln(m/V) 로 바꾼다</text>
+<text x="400" y="370" font-size="14" fill="#14a38b" text-anchor="middle" font-weight="normal">합집합: 레지스터별 max — 서버마다 따로 세고 나중에 합칠 수 있다</text>
+</svg>

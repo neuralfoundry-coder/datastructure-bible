@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" font-family="Pretendard, sans-serif">
+<rect width="800" height="430" fill="#ffffff"/>
+<text x="400" y="26" text-anchor="middle" font-size="17" font-weight="bold" fill="#1b3a6b">슬롯 페이지 (4 KiB): 삽입, 삭제, 압축</text>
+<g font-size="13">
+<text x="20" y="72" fill="#1b3a6b" font-weight="bold">(1) 세 레코드 삽입</text>
+<rect x="20" y="82" width="60" height="44" fill="#1b3a6b"/><text x="50" y="109" text-anchor="middle" fill="#fff">헤더</text>
+<rect x="80" y="82" width="40" height="44" fill="#2e86c1"/><text x="100" y="109" text-anchor="middle" fill="#fff">s0</text>
+<rect x="120" y="82" width="40" height="44" fill="#2e86c1"/><text x="140" y="109" text-anchor="middle" fill="#fff">s1</text>
+<rect x="160" y="82" width="40" height="44" fill="#2e86c1"/><text x="180" y="109" text-anchor="middle" fill="#fff">s2</text>
+<rect x="200" y="82" width="330" height="44" fill="#eef2f9" stroke="#5b6b7b" stroke-dasharray="4 3"/><text x="365" y="109" text-anchor="middle" fill="#5b6b7b">빈 공간</text>
+<rect x="530" y="82" width="70" height="44" fill="#d9611c"/><text x="565" y="109" text-anchor="middle" fill="#fff">C</text>
+<rect x="600" y="82" width="90" height="44" fill="#14a38b"/><text x="645" y="109" text-anchor="middle" fill="#fff">B</text>
+<rect x="690" y="82" width="90" height="44" fill="#b7950b"/><text x="735" y="109" text-anchor="middle" fill="#fff">A</text>
+<path d="M100 126 C 100 160, 735 160, 735 128" fill="none" stroke="#b7950b" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M140 126 C 140 150, 645 150, 645 128" fill="none" stroke="#14a38b" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M180 126 C 180 140, 565 140, 565 128" fill="none" stroke="#d9611c" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="200" y="176" fill="#5b6b7b">슬롯 배열은 앞에서 뒤로, 레코드는 뒤에서 앞으로 자란다</text>
+
+<text x="20" y="214" fill="#1b3a6b" font-weight="bold">(2) B 삭제: 슬롯 s1은 "죽음" 표시만, 구멍이 남는다</text>
+<rect x="20" y="224" width="60" height="44" fill="#1b3a6b"/><text x="50" y="251" text-anchor="middle" fill="#fff">헤더</text>
+<rect x="80" y="224" width="40" height="44" fill="#2e86c1"/><text x="100" y="251" text-anchor="middle" fill="#fff">s0</text>
+<rect x="120" y="224" width="40" height="44" fill="#5b6b7b"/><text x="140" y="251" text-anchor="middle" fill="#fff">X</text>
+<rect x="160" y="224" width="40" height="44" fill="#2e86c1"/><text x="180" y="251" text-anchor="middle" fill="#fff">s2</text>
+<rect x="200" y="224" width="330" height="44" fill="#eef2f9" stroke="#5b6b7b" stroke-dasharray="4 3"/>
+<rect x="530" y="224" width="70" height="44" fill="#d9611c"/><text x="565" y="251" text-anchor="middle" fill="#fff">C</text>
+<rect x="600" y="224" width="90" height="44" fill="#fff" stroke="#d9611c" stroke-dasharray="5 3"/><text x="645" y="251" text-anchor="middle" fill="#d9611c">구멍</text>
+<rect x="690" y="224" width="90" height="44" fill="#b7950b"/><text x="735" y="251" text-anchor="middle" fill="#fff">A</text>
+
+<text x="20" y="314" fill="#1b3a6b" font-weight="bold">(3) 압축: 레코드를 끝으로 모은다. 슬롯 번호(RID)는 그대로, 오프셋만 바뀐다</text>
+<rect x="20" y="324" width="60" height="44" fill="#1b3a6b"/><text x="50" y="351" text-anchor="middle" fill="#fff">헤더</text>
+<rect x="80" y="324" width="40" height="44" fill="#2e86c1"/><text x="100" y="351" text-anchor="middle" fill="#fff">s0</text>
+<rect x="120" y="324" width="40" height="44" fill="#5b6b7b"/><text x="140" y="351" text-anchor="middle" fill="#fff">X</text>
+<rect x="160" y="324" width="40" height="44" fill="#2e86c1"/><text x="180" y="351" text-anchor="middle" fill="#fff">s2</text>
+<rect x="200" y="324" width="420" height="44" fill="#eef2f9" stroke="#5b6b7b" stroke-dasharray="4 3"/><text x="410" y="351" text-anchor="middle" fill="#5b6b7b">연속된 빈 공간 (90 B 늘어남)</text>
+<rect x="620" y="324" width="70" height="44" fill="#d9611c"/><text x="655" y="351" text-anchor="middle" fill="#fff">C</text>
+<rect x="690" y="324" width="90" height="44" fill="#b7950b"/><text x="735" y="351" text-anchor="middle" fill="#fff">A</text>
+<path d="M180 368 C 180 392, 655 392, 655 370" fill="none" stroke="#d9611c" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="20" y="418" fill="#5b6b7b">외부 색인은 (페이지 번호, 슬롯 번호)만 기억하므로 페이지 안에서 레코드를 옮겨도 깨지지 않는다</text>
+</g>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#5b6b7b"/></marker></defs>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" font-family="Pretendard, sans-serif">
+  <rect width="800" height="340" fill="#ffffff"/>
+  <text x="400" y="28" font-size="18" text-anchor="middle" fill="#1b3a6b" font-weight="bold">n = 100만, 평균 차수 10 (m = 1000만) 일 때 대략의 메모리</text>
+  <g stroke="#d5dde6"><line x1="200" y1="60" x2="200" y2="280"/><line x1="350" y1="60" x2="350" y2="280"/><line x1="500" y1="60" x2="500" y2="280"/><line x1="650" y1="60" x2="650" y2="280"/></g>
+  <g font-size="12" fill="#5b6b7b" text-anchor="middle"><text x="200" y="298">0</text><text x="350" y="298">100 MB</text><text x="500" y="298">200 MB</text><text x="650" y="298">300 MB</text></g>
+  <g font-size="14" fill="#1b3a6b" text-anchor="end">
+    <text x="190" y="85">인접 행렬(비트)</text>
+    <text x="190" y="130">간선 리스트(u32 쌍)</text>
+    <text x="190" y="175">인접 리스트(Vec)</text>
+    <text x="190" y="220">CSR(u32)</text>
+    <text x="190" y="265">압축 CSR(지역성 좋음)</text>
+  </g>
+  <rect x="200" y="68" width="560" height="26" fill="#d9611c"/>
+  <text x="755" y="86" font-size="13" fill="#ffffff" text-anchor="end">약 125 GB (축 밖)</text>
+  <rect x="200" y="113" width="120" height="26" fill="#b7950b"/><text x="328" y="131" font-size="13" fill="#5b6b7b">80 MB</text>
+  <rect x="200" y="158" width="96" height="26" fill="#2e86c1"/><text x="304" y="176" font-size="13" fill="#5b6b7b">64 MB + 할당 100만 번</text>
+  <rect x="200" y="203" width="72" height="26" fill="#14a38b"/><text x="280" y="221" font-size="13" fill="#5b6b7b">48 MB</text>
+  <rect x="200" y="248" width="33" height="26" fill="#6c3483"/><text x="241" y="266" font-size="13" fill="#5b6b7b">약 22 MB (간선당 1바이트 + 색인 12 MB 가정)</text>
+  <text x="400" y="325" font-size="13" text-anchor="middle" fill="#5b6b7b">인접 리스트는 Vec 머리 24바이트 × n + 이웃 4바이트 × m 으로 계산(할당기 여분 제외)</text>
+</svg>

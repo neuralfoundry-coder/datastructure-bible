@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" font-family="Pretendard, sans-serif">
+<rect width="800" height="470" fill="#fff"/>
+<text x="20" y="28" font-size="18" font-weight="bold" fill="#1b3a6b">블렐록 배타 스캔: 상향 단계(합 모으기)와 하향 단계(접두사 나눠 주기)</text>
+<text x="20" y="76" font-size="14" fill="#5b6b7b">입력</text>
+<rect x="140" y="50" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="175" y="75" font-size="15" text-anchor="middle" fill="#1b3a6b">3</text>
+<rect x="218" y="50" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="253" y="75" font-size="15" text-anchor="middle" fill="#1b3a6b">1</text>
+<rect x="296" y="50" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="331" y="75" font-size="15" text-anchor="middle" fill="#1b3a6b">7</text>
+<rect x="374" y="50" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="409" y="75" font-size="15" text-anchor="middle" fill="#1b3a6b">0</text>
+<rect x="452" y="50" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="487" y="75" font-size="15" text-anchor="middle" fill="#1b3a6b">4</text>
+<rect x="530" y="50" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="565" y="75" font-size="15" text-anchor="middle" fill="#1b3a6b">1</text>
+<rect x="608" y="50" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="643" y="75" font-size="15" text-anchor="middle" fill="#1b3a6b">6</text>
+<rect x="686" y="50" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="721" y="75" font-size="15" text-anchor="middle" fill="#1b3a6b">3</text>
+<text x="20" y="126" font-size="14" fill="#5b6b7b">상향 d=1</text>
+<rect x="140" y="100" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="175" y="125" font-size="15" text-anchor="middle" fill="#1b3a6b">3</text>
+<rect x="218" y="100" width="70" height="38" rx="5" fill="#14a38b" stroke="#5b6b7b" stroke-width="0.8"/><text x="253" y="125" font-size="15" text-anchor="middle" fill="#fff">4</text>
+<rect x="296" y="100" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="331" y="125" font-size="15" text-anchor="middle" fill="#1b3a6b">7</text>
+<rect x="374" y="100" width="70" height="38" rx="5" fill="#14a38b" stroke="#5b6b7b" stroke-width="0.8"/><text x="409" y="125" font-size="15" text-anchor="middle" fill="#fff">7</text>
+<rect x="452" y="100" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="487" y="125" font-size="15" text-anchor="middle" fill="#1b3a6b">4</text>
+<rect x="530" y="100" width="70" height="38" rx="5" fill="#14a38b" stroke="#5b6b7b" stroke-width="0.8"/><text x="565" y="125" font-size="15" text-anchor="middle" fill="#fff">5</text>
+<rect x="608" y="100" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="643" y="125" font-size="15" text-anchor="middle" fill="#1b3a6b">6</text>
+<rect x="686" y="100" width="70" height="38" rx="5" fill="#14a38b" stroke="#5b6b7b" stroke-width="0.8"/><text x="721" y="125" font-size="15" text-anchor="middle" fill="#fff">9</text>
+<text x="20" y="176" font-size="14" fill="#5b6b7b">상향 d=2</text>
+<rect x="140" y="150" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="175" y="175" font-size="15" text-anchor="middle" fill="#1b3a6b">3</text>
+<rect x="218" y="150" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="253" y="175" font-size="15" text-anchor="middle" fill="#1b3a6b">4</text>
+<rect x="296" y="150" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="331" y="175" font-size="15" text-anchor="middle" fill="#1b3a6b">7</text>
+<rect x="374" y="150" width="70" height="38" rx="5" fill="#14a38b" stroke="#5b6b7b" stroke-width="0.8"/><text x="409" y="175" font-size="15" text-anchor="middle" fill="#fff">11</text>
+<rect x="452" y="150" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="487" y="175" font-size="15" text-anchor="middle" fill="#1b3a6b">4</text>
+<rect x="530" y="150" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="565" y="175" font-size="15" text-anchor="middle" fill="#1b3a6b">5</text>
+<rect x="608" y="150" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="643" y="175" font-size="15" text-anchor="middle" fill="#1b3a6b">6</text>
+<rect x="686" y="150" width="70" height="38" rx="5" fill="#14a38b" stroke="#5b6b7b" stroke-width="0.8"/><text x="721" y="175" font-size="15" text-anchor="middle" fill="#fff">14</text>
+<text x="20" y="226" font-size="14" fill="#5b6b7b">상향 d=4</text>
+<rect x="140" y="200" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="175" y="225" font-size="15" text-anchor="middle" fill="#1b3a6b">3</text>
+<rect x="218" y="200" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="253" y="225" font-size="15" text-anchor="middle" fill="#1b3a6b">4</text>
+<rect x="296" y="200" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="331" y="225" font-size="15" text-anchor="middle" fill="#1b3a6b">7</text>
+<rect x="374" y="200" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="409" y="225" font-size="15" text-anchor="middle" fill="#1b3a6b">11</text>
+<rect x="452" y="200" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="487" y="225" font-size="15" text-anchor="middle" fill="#1b3a6b">4</text>
+<rect x="530" y="200" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="565" y="225" font-size="15" text-anchor="middle" fill="#1b3a6b">5</text>
+<rect x="608" y="200" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="643" y="225" font-size="15" text-anchor="middle" fill="#1b3a6b">6</text>
+<rect x="686" y="200" width="70" height="38" rx="5" fill="#14a38b" stroke="#5b6b7b" stroke-width="0.8"/><text x="721" y="225" font-size="15" text-anchor="middle" fill="#fff">25</text>
+<text x="20" y="276" font-size="14" fill="#5b6b7b">뿌리를 0으로</text>
+<rect x="140" y="250" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="175" y="275" font-size="15" text-anchor="middle" fill="#1b3a6b">3</text>
+<rect x="218" y="250" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="253" y="275" font-size="15" text-anchor="middle" fill="#1b3a6b">4</text>
+<rect x="296" y="250" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="331" y="275" font-size="15" text-anchor="middle" fill="#1b3a6b">7</text>
+<rect x="374" y="250" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="409" y="275" font-size="15" text-anchor="middle" fill="#1b3a6b">11</text>
+<rect x="452" y="250" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="487" y="275" font-size="15" text-anchor="middle" fill="#1b3a6b">4</text>
+<rect x="530" y="250" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="565" y="275" font-size="15" text-anchor="middle" fill="#1b3a6b">5</text>
+<rect x="608" y="250" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="643" y="275" font-size="15" text-anchor="middle" fill="#1b3a6b">6</text>
+<rect x="686" y="250" width="70" height="38" rx="5" fill="#b7950b" stroke="#5b6b7b" stroke-width="0.8"/><text x="721" y="275" font-size="15" text-anchor="middle" fill="#fff">0</text>
+<text x="20" y="326" font-size="14" fill="#5b6b7b">하향 d=4</text>
+<rect x="140" y="300" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="175" y="325" font-size="15" text-anchor="middle" fill="#1b3a6b">3</text>
+<rect x="218" y="300" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="253" y="325" font-size="15" text-anchor="middle" fill="#1b3a6b">4</text>
+<rect x="296" y="300" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="331" y="325" font-size="15" text-anchor="middle" fill="#1b3a6b">7</text>
+<rect x="374" y="300" width="70" height="38" rx="5" fill="#d9611c" stroke="#5b6b7b" stroke-width="0.8"/><text x="409" y="325" font-size="15" text-anchor="middle" fill="#fff">0</text>
+<rect x="452" y="300" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="487" y="325" font-size="15" text-anchor="middle" fill="#1b3a6b">4</text>
+<rect x="530" y="300" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="565" y="325" font-size="15" text-anchor="middle" fill="#1b3a6b">5</text>
+<rect x="608" y="300" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="643" y="325" font-size="15" text-anchor="middle" fill="#1b3a6b">6</text>
+<rect x="686" y="300" width="70" height="38" rx="5" fill="#d9611c" stroke="#5b6b7b" stroke-width="0.8"/><text x="721" y="325" font-size="15" text-anchor="middle" fill="#fff">11</text>
+<text x="20" y="376" font-size="14" fill="#5b6b7b">하향 d=2</text>
+<rect x="140" y="350" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="175" y="375" font-size="15" text-anchor="middle" fill="#1b3a6b">3</text>
+<rect x="218" y="350" width="70" height="38" rx="5" fill="#d9611c" stroke="#5b6b7b" stroke-width="0.8"/><text x="253" y="375" font-size="15" text-anchor="middle" fill="#fff">0</text>
+<rect x="296" y="350" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="331" y="375" font-size="15" text-anchor="middle" fill="#1b3a6b">7</text>
+<rect x="374" y="350" width="70" height="38" rx="5" fill="#d9611c" stroke="#5b6b7b" stroke-width="0.8"/><text x="409" y="375" font-size="15" text-anchor="middle" fill="#fff">4</text>
+<rect x="452" y="350" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="487" y="375" font-size="15" text-anchor="middle" fill="#1b3a6b">4</text>
+<rect x="530" y="350" width="70" height="38" rx="5" fill="#d9611c" stroke="#5b6b7b" stroke-width="0.8"/><text x="565" y="375" font-size="15" text-anchor="middle" fill="#fff">11</text>
+<rect x="608" y="350" width="70" height="38" rx="5" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/><text x="643" y="375" font-size="15" text-anchor="middle" fill="#1b3a6b">6</text>
+<rect x="686" y="350" width="70" height="38" rx="5" fill="#d9611c" stroke="#5b6b7b" stroke-width="0.8"/><text x="721" y="375" font-size="15" text-anchor="middle" fill="#fff">16</text>
+<text x="20" y="426" font-size="14" fill="#5b6b7b">하향 d=1</text>
+<rect x="140" y="400" width="70" height="38" rx="5" fill="#1b3a6b" stroke="#5b6b7b" stroke-width="0.8"/><text x="175" y="425" font-size="15" text-anchor="middle" fill="#fff">0</text>
+<rect x="218" y="400" width="70" height="38" rx="5" fill="#1b3a6b" stroke="#5b6b7b" stroke-width="0.8"/><text x="253" y="425" font-size="15" text-anchor="middle" fill="#fff">3</text>
+<rect x="296" y="400" width="70" height="38" rx="5" fill="#1b3a6b" stroke="#5b6b7b" stroke-width="0.8"/><text x="331" y="425" font-size="15" text-anchor="middle" fill="#fff">4</text>
+<rect x="374" y="400" width="70" height="38" rx="5" fill="#1b3a6b" stroke="#5b6b7b" stroke-width="0.8"/><text x="409" y="425" font-size="15" text-anchor="middle" fill="#fff">11</text>
+<rect x="452" y="400" width="70" height="38" rx="5" fill="#1b3a6b" stroke="#5b6b7b" stroke-width="0.8"/><text x="487" y="425" font-size="15" text-anchor="middle" fill="#fff">11</text>
+<rect x="530" y="400" width="70" height="38" rx="5" fill="#1b3a6b" stroke="#5b6b7b" stroke-width="0.8"/><text x="565" y="425" font-size="15" text-anchor="middle" fill="#fff">15</text>
+<rect x="608" y="400" width="70" height="38" rx="5" fill="#1b3a6b" stroke="#5b6b7b" stroke-width="0.8"/><text x="643" y="425" font-size="15" text-anchor="middle" fill="#fff">16</text>
+<rect x="686" y="400" width="70" height="38" rx="5" fill="#1b3a6b" stroke="#5b6b7b" stroke-width="0.8"/><text x="721" y="425" font-size="15" text-anchor="middle" fill="#fff">22</text>
+<text x="20" y="462" font-size="13" fill="#5b6b7b">색칠한 칸이 그 단계에서 갱신된 칸이다. 한 단계의 갱신은 서로 다른 칸을 쓰므로 GPU 스레드들이 동시에 처리한다. 일은 모두 O(n).</text>
+</svg>

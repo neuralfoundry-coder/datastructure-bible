@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" font-family="Pretendard, sans-serif"><defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker><marker id="at" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14a38b"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b3a6b"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e86c1"/></marker></defs><rect width="900" height="330" fill="#ffffff"/><text x="440" y="28" font-size="17" fill="#1b3a6b" text-anchor="middle" font-weight="bold">배열 스택의 push와 pop: top(len)만 움직인다</text>
+<text x="70" y="62" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">시작</text>
+<rect x="40" y="260" width="60" height="40" rx="3" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="70.0" y="285.76" font-size="16" fill="#fff" text-anchor="middle"></text>
+<text x="30" y="285" font-size="11" fill="#5b6b7b" text-anchor="end">0</text>
+<rect x="40" y="214" width="60" height="40" rx="3" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="70.0" y="239.76" font-size="16" fill="#fff" text-anchor="middle"></text>
+<text x="30" y="239" font-size="11" fill="#5b6b7b" text-anchor="end">1</text>
+<rect x="40" y="168" width="60" height="40" rx="3" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="70.0" y="193.76" font-size="16" fill="#fff" text-anchor="middle"></text>
+<text x="30" y="193" font-size="11" fill="#5b6b7b" text-anchor="end">2</text>
+<rect x="40" y="122" width="60" height="40" rx="3" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="70.0" y="147.76" font-size="16" fill="#fff" text-anchor="middle"></text>
+<text x="30" y="147" font-size="11" fill="#5b6b7b" text-anchor="end">3</text>
+<line x1="132" y1="280" x2="104" y2="280" stroke="#d9611c" stroke-width="1.6" marker-end="url(#ao)"/>
+<text x="134" y="272" font-size="11" fill="#d9611c" text-anchor="start">len=0</text>
+<text x="212" y="62" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">push(3)</text>
+<rect x="182" y="260" width="60" height="40" rx="3" fill="#14a38b" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="212.0" y="285.76" font-size="16" fill="#fff" text-anchor="middle">3</text>
+<text x="172" y="285" font-size="11" fill="#5b6b7b" text-anchor="end">0</text>
+<rect x="182" y="214" width="60" height="40" rx="3" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="212.0" y="239.76" font-size="16" fill="#fff" text-anchor="middle"></text>
+<text x="172" y="239" font-size="11" fill="#5b6b7b" text-anchor="end">1</text>
+<rect x="182" y="168" width="60" height="40" rx="3" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="212.0" y="193.76" font-size="16" fill="#fff" text-anchor="middle"></text>
+<text x="172" y="193" font-size="11" fill="#5b6b7b" text-anchor="end">2</text>
+<rect x="182" y="122" width="60" height="40" rx="3" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="212.0" y="147.76" font-size="16" fill="#fff" text-anchor="middle"></text>
+<text x="172" y="147" font-size="11" fill="#5b6b7b" text-anchor="end">3</text>
+<line x1="274" y1="234" x2="246" y2="234" stroke="#d9611c" stroke-width="1.6" marker-end="url(#ao)"/>
+<text x="276" y="226" font-size="11" fill="#d9611c" text-anchor="start">len=1</text>
+<text x="354" y="62" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">push(8)</text>
+<rect x="324" y="260" width="60" height="40" rx="3" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="354.0" y="285.76" font-size="16" fill="#fff" text-anchor="middle">3</text>
+<text x="314" y="285" font-size="11" fill="#5b6b7b" text-anchor="end">0</text>
+<rect x="324" y="214" width="60" height="40" rx="3" fill="#14a38b" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="354.0" y="239.76" font-size="16" fill="#fff" text-anchor="middle">8</text>
+<text x="314" y="239" font-size="11" fill="#5b6b7b" text-anchor="end">1</text>
+<rect x="324" y="168" width="60" height="40" rx="3" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="354.0" y="193.76" font-size="16" fill="#fff" text-anchor="middle"></text>
+<text x="314" y="193" font-size="11" fill="#5b6b7b" text-anchor="end">2</text>
+<rect x="324" y="122" width="60" height="40" rx="3" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="354.0" y="147.76" font-size="16" fill="#fff" text-anchor="middle"></text>
+<text x="314" y="147" font-size="11" fill="#5b6b7b" text-anchor="end">3</text>
+<line x1="416" y1="188" x2="388" y2="188" stroke="#d9611c" stroke-width="1.6" marker-end="url(#ao)"/>
+<text x="418" y="180" font-size="11" fill="#d9611c" text-anchor="start">len=2</text>
+<text x="496" y="62" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">push(5)</text>
+<rect x="466" y="260" width="60" height="40" rx="3" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="496.0" y="285.76" font-size="16" fill="#fff" text-anchor="middle">3</text>
+<text x="456" y="285" font-size="11" fill="#5b6b7b" text-anchor="end">0</text>
+<rect x="466" y="214" width="60" height="40" rx="3" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="496.0" y="239.76" font-size="16" fill="#fff" text-anchor="middle">8</text>
+<text x="456" y="239" font-size="11" fill="#5b6b7b" text-anchor="end">1</text>
+<rect x="466" y="168" width="60" height="40" rx="3" fill="#14a38b" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="496.0" y="193.76" font-size="16" fill="#fff" text-anchor="middle">5</text>
+<text x="456" y="193" font-size="11" fill="#5b6b7b" text-anchor="end">2</text>
+<rect x="466" y="122" width="60" height="40" rx="3" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="496.0" y="147.76" font-size="16" fill="#fff" text-anchor="middle"></text>
+<text x="456" y="147" font-size="11" fill="#5b6b7b" text-anchor="end">3</text>
+<line x1="558" y1="142" x2="530" y2="142" stroke="#d9611c" stroke-width="1.6" marker-end="url(#ao)"/>
+<text x="560" y="134" font-size="11" fill="#d9611c" text-anchor="start">len=3</text>
+<text x="638" y="62" font-size="14" fill="#d9611c" text-anchor="middle" font-weight="bold">pop() → 5</text>
+<rect x="608" y="260" width="60" height="40" rx="3" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="638.0" y="285.76" font-size="16" fill="#fff" text-anchor="middle">3</text>
+<text x="598" y="285" font-size="11" fill="#5b6b7b" text-anchor="end">0</text>
+<rect x="608" y="214" width="60" height="40" rx="3" fill="#14a38b" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="638.0" y="239.76" font-size="16" fill="#fff" text-anchor="middle">8</text>
+<text x="598" y="239" font-size="11" fill="#5b6b7b" text-anchor="end">1</text>
+<rect x="608" y="168" width="60" height="40" rx="3" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="638.0" y="193.76" font-size="16" fill="#fff" text-anchor="middle"></text>
+<text x="598" y="193" font-size="11" fill="#5b6b7b" text-anchor="end">2</text>
+<rect x="608" y="122" width="60" height="40" rx="3" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="638.0" y="147.76" font-size="16" fill="#fff" text-anchor="middle"></text>
+<text x="598" y="147" font-size="11" fill="#5b6b7b" text-anchor="end">3</text>
+<line x1="700" y1="188" x2="672" y2="188" stroke="#d9611c" stroke-width="1.6" marker-end="url(#ao)"/>
+<text x="702" y="180" font-size="11" fill="#d9611c" text-anchor="start">len=2</text>
+<text x="780" y="62" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">push(1)</text>
+<rect x="750" y="260" width="60" height="40" rx="3" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="780.0" y="285.76" font-size="16" fill="#fff" text-anchor="middle">3</text>
+<text x="740" y="285" font-size="11" fill="#5b6b7b" text-anchor="end">0</text>
+<rect x="750" y="214" width="60" height="40" rx="3" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="780.0" y="239.76" font-size="16" fill="#fff" text-anchor="middle">8</text>
+<text x="740" y="239" font-size="11" fill="#5b6b7b" text-anchor="end">1</text>
+<rect x="750" y="168" width="60" height="40" rx="3" fill="#14a38b" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="780.0" y="193.76" font-size="16" fill="#fff" text-anchor="middle">1</text>
+<text x="740" y="193" font-size="11" fill="#5b6b7b" text-anchor="end">2</text>
+<rect x="750" y="122" width="60" height="40" rx="3" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="780.0" y="147.76" font-size="16" fill="#fff" text-anchor="middle"></text>
+<text x="740" y="147" font-size="11" fill="#5b6b7b" text-anchor="end">3</text>
+<line x1="842" y1="142" x2="814" y2="142" stroke="#d9611c" stroke-width="1.6" marker-end="url(#ao)"/>
+<text x="844" y="134" font-size="11" fill="#d9611c" text-anchor="start">len=3</text>
+<text x="440" y="322" font-size="13" fill="#5b6b7b" text-anchor="middle">초록 칸이 맨 위(top). 빈 칸은 용량만 잡혀 있고 값이 없다.</text></svg>

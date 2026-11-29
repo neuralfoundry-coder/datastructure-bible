@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" font-family="Pretendard, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1b3a6b"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14a38b"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="360" fill="#ffffff"/>
+  <rect x="10" y="10" width="380" height="340" rx="10" fill="#eef2f9"/>
+  <rect x="410" y="10" width="380" height="340" rx="10" fill="#eef2f9"/>
+  <text x="200" y="40" text-anchor="middle" font-size="18" font-weight="bold" fill="#1b3a6b">트라이: 노드 8개</text>
+  <text x="600" y="40" text-anchor="middle" font-size="18" font-weight="bold" fill="#1b3a6b">최소 DAWG: 노드 5개</text>
+  <!-- trie -->
+  <g stroke="#1b3a6b" stroke-width="2" fill="none" marker-end="url(#a)">
+    <line x1="58" y1="190" x2="98" y2="190"/>
+    <line x1="134" y1="180" x2="178" y2="128"/>
+    <line x1="134" y1="200" x2="178" y2="252"/>
+    <line x1="218" y1="120" x2="258" y2="120"/>
+    <line x1="218" y1="260" x2="258" y2="260"/>
+    <line x1="298" y1="120" x2="338" y2="120"/>
+    <line x1="298" y1="260" x2="338" y2="260"/>
+  </g>
+  <g font-size="16" fill="#d9611c" font-weight="bold" text-anchor="middle">
+    <text x="78" y="182">t</text><text x="146" y="146">a</text><text x="146" y="246">o</text>
+    <text x="238" y="112">p</text><text x="238" y="252">p</text>
+    <text x="318" y="112">s</text><text x="318" y="252">s</text>
+  </g>
+  <g stroke="#1b3a6b" stroke-width="2" fill="#ffffff">
+    <circle cx="40" cy="190" r="18"/><circle cx="116" cy="190" r="18"/>
+    <circle cx="200" cy="120" r="18"/><circle cx="200" cy="260" r="18"/>
+  </g>
+  <g stroke="#14a38b" stroke-width="3" fill="#ffffff">
+    <circle cx="280" cy="120" r="18"/><circle cx="280" cy="260" r="18"/>
+    <circle cx="356" cy="120" r="16"/><circle cx="356" cy="260" r="16"/>
+  </g>
+  <g fill="#14a38b"><circle cx="280" cy="120" r="12" fill="none" stroke="#14a38b" stroke-width="1.5"/><circle cx="280" cy="260" r="12" fill="none" stroke="#14a38b" stroke-width="1.5"/><circle cx="356" cy="120" r="10" fill="none" stroke="#14a38b" stroke-width="1.5"/><circle cx="356" cy="260" r="10" fill="none" stroke="#14a38b" stroke-width="1.5"/></g>
+  <text x="200" y="320" text-anchor="middle" font-size="14" fill="#5b6b7b">접두사만 공유: ap, op 뒤의 p, s 가 두 번씩</text>
+  <!-- dawg -->
+  <g stroke="#1b3a6b" stroke-width="2" fill="none" marker-end="url(#a)">
+    <line x1="468" y1="190" x2="508" y2="190"/>
+    <path d="M543,180 Q580,120 618,178"/>
+    <path d="M543,200 Q580,260 618,202"/>
+    <line x1="654" y1="190" x2="680" y2="190"/>
+    <line x1="716" y1="190" x2="742" y2="190"/>
+  </g>
+  <g font-size="16" fill="#d9611c" font-weight="bold" text-anchor="middle">
+    <text x="488" y="182">t</text><text x="580" y="132">a</text><text x="580" y="262">o</text>
+    <text x="667" y="182">p</text><text x="729" y="182">s</text>
+  </g>
+  <g stroke="#1b3a6b" stroke-width="2" fill="#ffffff">
+    <circle cx="450" cy="190" r="18"/><circle cx="526" cy="190" r="18"/><circle cx="636" cy="190" r="18"/>
+  </g>
+  <g stroke="#14a38b" stroke-width="3" fill="#ffffff">
+    <circle cx="698" cy="190" r="18"/><circle cx="760" cy="190" r="18"/>
+  </g>
+  <g fill="none" stroke="#14a38b" stroke-width="1.5"><circle cx="698" cy="190" r="12"/><circle cx="760" cy="190" r="12"/></g>
+  <text x="600" y="300" text-anchor="middle" font-size="14" fill="#5b6b7b">접미사 p, ps 도 공유한다</text>
+  <text x="600" y="322" text-anchor="middle" font-size="14" fill="#5b6b7b">이중 원 = 종료 상태(단어 끝)</text>
+  <text x="40" y="196" text-anchor="middle" font-size="12" fill="#5b6b7b">시작</text>
+  <text x="450" y="196" text-anchor="middle" font-size="12" fill="#5b6b7b">시작</text>
+</svg>

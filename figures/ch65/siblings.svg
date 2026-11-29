@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 380" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker></defs>
+<rect width="820" height="380" fill="white"/>
+<line x1="190" y1="190" x2="218" y2="190" stroke="#5b6b7b" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="380" y1="190" x2="428" y2="90" stroke="#5b6b7b" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="380" y1="190" x2="428" y2="290" stroke="#5b6b7b" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="590" y1="90" x2="638" y2="190" stroke="#5b6b7b" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="590" y1="290" x2="638" y2="190" stroke="#5b6b7b" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="30.0" y="164" width="160" height="52" rx="8" fill="#eef2f9" stroke="#1b3a6b" stroke-width="2"/><text x="110" y="186" text-anchor="middle" font-size="13" font-weight="bold" fill="#1b3a6b">D1 ([Sx,1])</text><text x="110" y="206" text-anchor="middle" font-size="12" fill="#5b6b7b">Sx가 처리한 쓰기</text>
+<rect x="220.0" y="164" width="160" height="52" rx="8" fill="#eef2f9" stroke="#1b3a6b" stroke-width="2"/><text x="300" y="186" text-anchor="middle" font-size="13" font-weight="bold" fill="#1b3a6b">D2 ([Sx,2])</text><text x="300" y="206" text-anchor="middle" font-size="12" fill="#5b6b7b">Sx가 다시 쓰기</text>
+<rect x="430.0" y="64" width="160" height="52" rx="8" fill="#eef2f9" stroke="#d9611c" stroke-width="2"/><text x="510" y="86" text-anchor="middle" font-size="13" font-weight="bold" fill="#d9611c">D3 ([Sx,2],[Sy,1])</text><text x="510" y="106" text-anchor="middle" font-size="12" fill="#5b6b7b">Sy가 처리</text>
+<rect x="430.0" y="264" width="160" height="52" rx="8" fill="#eef2f9" stroke="#d9611c" stroke-width="2"/><text x="510" y="286" text-anchor="middle" font-size="13" font-weight="bold" fill="#d9611c">D4 ([Sx,2],[Sz,1])</text><text x="510" y="306" text-anchor="middle" font-size="12" fill="#5b6b7b">Sz가 처리</text>
+<rect x="620.0" y="164" width="200" height="52" rx="8" fill="#eef2f9" stroke="#14a38b" stroke-width="2"/><text x="720" y="186" text-anchor="middle" font-size="13" font-weight="bold" fill="#14a38b">D5 ([Sx,3],[Sy,1],[Sz,1])</text><text x="720" y="206" text-anchor="middle" font-size="12" fill="#5b6b7b">Sx가 조정·병합</text>
+<text x="510" y="195" text-anchor="middle" font-size="13" fill="#d9611c" font-weight="bold">D3와 D4는 동시: 형제(sibling)</text>
+<text x="410" y="360" text-anchor="middle" font-size="13" fill="#5b6b7b">다이나모 논문의 예. 두 갈래로 갈라진 버전은 읽기 때 둘 다 돌려주고, 클라이언트가 합친 쓰기가 둘을 모두 덮는다.</text>
+</svg>

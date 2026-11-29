@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" font-family="Pretendard, sans-serif"><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs><rect width="800" height="360" fill="#ffffff"/>
+<text x="130" y="26" font-size="15" font-weight="bold" fill="#1b3a6b" text-anchor="middle">넘친 노드(M=4, 항목 5)</text>
+<text x="400" y="26" font-size="15" font-weight="bold" fill="#d9611c" text-anchor="middle">나쁜 분할(겹침 큼)</text>
+<text x="670" y="26" font-size="15" font-weight="bold" fill="#14a38b" text-anchor="middle">R* 분할(둘레·겹침 최소)</text>
+<g id="items">
+<rect x="20" y="50" width="220" height="220" fill="#eef2f9" stroke="#5b6b7b"/>
+<rect x="35" y="65" width="40" height="40" fill="#2e86c1" opacity="0.55"/>
+<rect x="85" y="80" width="40" height="40" fill="#2e86c1" opacity="0.55"/>
+<rect x="45" y="200" width="45" height="50" fill="#2e86c1" opacity="0.55"/>
+<rect x="170" y="70" width="50" height="40" fill="#2e86c1" opacity="0.55"/>
+<rect x="160" y="190" width="55" height="55" fill="#2e86c1" opacity="0.55"/>
+<text x="51" y="90" font-size="14" fill="#1b3a6b">1</text><text x="101" y="105" font-size="14" fill="#1b3a6b">2</text><text x="63" y="230" font-size="14" fill="#1b3a6b">3</text><text x="191" y="95" font-size="14" fill="#1b3a6b">4</text><text x="183" y="222" font-size="14" fill="#1b3a6b">5</text></g>
+<use href="#items" x="270"/><use href="#items" x="540"/>
+<rect x="300" y="60" width="190" height="190" fill="none" stroke="#d9611c" stroke-width="2.5"/>
+<rect x="310" y="65" width="185" height="190" fill="none" stroke="#6c3483" stroke-width="2.5" stroke-dasharray="6 3"/>
+<rect x="571" y="61" width="98" height="193" fill="none" stroke="#14a38b" stroke-width="2.5"/>
+<rect x="697" y="67" width="66" height="181" fill="none" stroke="#b7950b" stroke-width="2.5"/>
+<text x="400" y="300" font-size="13" fill="#5b6b7b" text-anchor="middle">{1,5} / {2,3,4}: 두 MBR 이 거의 포개진다</text>
+<text x="670" y="300" font-size="13" fill="#5b6b7b" text-anchor="middle">x 축 정렬 후 {1,2,3} / {4,5}</text>
+<text x="670" y="320" font-size="13" fill="#5b6b7b" text-anchor="middle">왼쪽 띠와 오른쪽 띠, 겹침 0</text>
+<text x="400" y="345" font-size="13" fill="#1b3a6b" text-anchor="middle">겹침이 작을수록 질의가 내려가는 가지 수가 준다</text>
+</svg>

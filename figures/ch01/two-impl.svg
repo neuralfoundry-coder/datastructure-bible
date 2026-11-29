@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Pretendard, sans-serif">
+<rect width="800" height="420" fill="#ffffff"/>
+<text x="400" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#1b3a6b">같은 연산, 다른 표현: insert 5, 2, 8, 2 다음 remove 5</text>
+<text x="200" y="60" text-anchor="middle" font-size="15" font-weight="bold" fill="#2e86c1">UnsortedVecSet</text>
+<text x="600" y="60" text-anchor="middle" font-size="15" font-weight="bold" fill="#6c3483">SortedVecSet</text>
+<g font-size="13" fill="#5b6b7b">
+<text x="20" y="98">insert 5</text><text x="20" y="153">insert 2</text><text x="20" y="208">insert 8</text><text x="20" y="263">insert 2</text><text x="20" y="318">remove 5</text>
+</g>
+<g font-size="14" text-anchor="middle">
+<!-- unsorted -->
+<rect x="110" y="78" width="40" height="30" fill="#eef2f9" stroke="#2e86c1"/><text x="130" y="98">5</text>
+<rect x="110" y="133" width="40" height="30" fill="#eef2f9" stroke="#2e86c1"/><text x="130" y="153">5</text><rect x="150" y="133" width="40" height="30" fill="#14a38b" fill-opacity="0.3" stroke="#2e86c1"/><text x="170" y="153">2</text>
+<rect x="110" y="188" width="40" height="30" fill="#eef2f9" stroke="#2e86c1"/><text x="130" y="208">5</text><rect x="150" y="188" width="40" height="30" fill="#eef2f9" stroke="#2e86c1"/><text x="170" y="208">2</text><rect x="190" y="188" width="40" height="30" fill="#14a38b" fill-opacity="0.3" stroke="#2e86c1"/><text x="210" y="208">8</text>
+<rect x="110" y="243" width="40" height="30" fill="#eef2f9" stroke="#2e86c1"/><text x="130" y="263">5</text><rect x="150" y="243" width="40" height="30" fill="#eef2f9" stroke="#2e86c1"/><text x="170" y="263">2</text><rect x="190" y="243" width="40" height="30" fill="#eef2f9" stroke="#2e86c1"/><text x="210" y="263">8</text><text x="290" y="263" font-size="12" fill="#d9611c">중복: false</text>
+<rect x="110" y="298" width="40" height="30" fill="#d9611c" fill-opacity="0.3" stroke="#2e86c1"/><text x="130" y="318">8</text><rect x="150" y="298" width="40" height="30" fill="#eef2f9" stroke="#2e86c1"/><text x="170" y="318">2</text><text x="290" y="318" font-size="12" fill="#d9611c">끝 원소로 메움</text>
+<!-- sorted -->
+<rect x="510" y="78" width="40" height="30" fill="#eef2f9" stroke="#6c3483"/><text x="530" y="98">5</text>
+<rect x="510" y="133" width="40" height="30" fill="#14a38b" fill-opacity="0.3" stroke="#6c3483"/><text x="530" y="153">2</text><rect x="550" y="133" width="40" height="30" fill="#eef2f9" stroke="#6c3483"/><text x="570" y="153">5</text><text x="680" y="153" font-size="12" fill="#d9611c">5를 한 칸 밀기</text>
+<rect x="510" y="188" width="40" height="30" fill="#eef2f9" stroke="#6c3483"/><text x="530" y="208">2</text><rect x="550" y="188" width="40" height="30" fill="#eef2f9" stroke="#6c3483"/><text x="570" y="208">5</text><rect x="590" y="188" width="40" height="30" fill="#14a38b" fill-opacity="0.3" stroke="#6c3483"/><text x="610" y="208">8</text>
+<rect x="510" y="243" width="40" height="30" fill="#eef2f9" stroke="#6c3483"/><text x="530" y="263">2</text><rect x="550" y="243" width="40" height="30" fill="#eef2f9" stroke="#6c3483"/><text x="570" y="263">5</text><rect x="590" y="243" width="40" height="30" fill="#eef2f9" stroke="#6c3483"/><text x="610" y="263">8</text><text x="690" y="263" font-size="12" fill="#d9611c">이진 탐색: 있음</text>
+<rect x="510" y="298" width="40" height="30" fill="#eef2f9" stroke="#6c3483"/><text x="530" y="318">2</text><rect x="550" y="298" width="40" height="30" fill="#d9611c" fill-opacity="0.3" stroke="#6c3483"/><text x="570" y="318">8</text><text x="680" y="318" font-size="12" fill="#d9611c">8을 당기기</text>
+</g>
+<line x1="400" y1="70" x2="400" y2="340" stroke="#5b6b7b" stroke-dasharray="4 4"/>
+<rect x="40" y="355" width="720" height="50" rx="6" fill="#eef2f9"/>
+<text x="400" y="377" text-anchor="middle" font-size="13" fill="#1b3a6b">겉으로 보이는 답(contains, len)은 언제나 같다. 내부 배치와 비용만 다르다.</text>
+<text x="400" y="396" text-anchor="middle" font-size="13" fill="#5b6b7b">왼쪽: 찾기 O(n), 넣기 O(n)  |  오른쪽: 찾기 O(log n), 넣기 O(n) 이동</text>
+</svg>

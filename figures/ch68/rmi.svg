@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" font-family="Pretendard, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs>
+<rect width="800" height="330" fill="#fff"/>
+<text x="20" y="28" font-size="18" font-weight="bold" fill="#1b3a6b">2단계 재귀 모델 색인(RMI)의 질의 경로</text>
+<rect x="330" y="45" width="140" height="40" rx="6" fill="#1b3a6b"/><text x="400" y="70" font-size="14" fill="#fff" text-anchor="middle">질의 키 x</text>
+<rect x="300" y="105" width="200" height="44" rx="6" fill="#2e86c1"/><text x="400" y="132" font-size="14" fill="#fff" text-anchor="middle">1단계 모델 f₀(x)</text>
+<line x1="400" y1="85" x2="400" y2="102" stroke="#5b6b7b" stroke-width="2" marker-end="url(#a)"/>
+<g font-size="13" text-anchor="middle">
+<rect x="60" y="185" width="120" height="44" rx="6" fill="#eef2f9" stroke="#5b6b7b"/><text x="120" y="212" fill="#1b3a6b">모델 f₁,₁</text>
+<rect x="230" y="185" width="120" height="44" rx="6" fill="#14a38b"/><text x="290" y="212" fill="#fff">모델 f₁,₂</text>
+<rect x="400" y="185" width="120" height="44" rx="6" fill="#eef2f9" stroke="#5b6b7b"/><text x="460" y="212" fill="#1b3a6b">모델 f₁,₃</text>
+<text x="575" y="212" fill="#5b6b7b">· · ·</text>
+<rect x="620" y="185" width="120" height="44" rx="6" fill="#eef2f9" stroke="#5b6b7b"/><text x="680" y="212" fill="#1b3a6b">모델 f₁,m</text>
+</g>
+<line x1="380" y1="149" x2="300" y2="182" stroke="#14a38b" stroke-width="3" marker-end="url(#a)"/>
+<text x="365" y="172" font-size="12" fill="#14a38b">어느 모델로 갈지 고른다</text>
+<g>
+<rect x="60" y="270" width="680" height="30" fill="#eef2f9" stroke="#5b6b7b"/>
+<rect x="250" y="270" width="90" height="30" fill="#d9611c" opacity="0.85"/>
+<line x1="290" y1="229" x2="295" y2="267" stroke="#d9611c" stroke-width="3" marker-end="url(#a)"/>
+<text x="295" y="290" font-size="12" fill="#fff" text-anchor="middle">[p+lo, p+hi]</text>
+<text x="400" y="320" font-size="13" text-anchor="middle" fill="#5b6b7b">정렬된 키 배열: 예측 위치 p 주변의 오차 범위만 이진 탐색, 빗나가면 지수 탐색으로 보정</text>
+<text x="370" y="257" font-size="12" fill="#d9611c">위치 p 예측 + 저장된 오차 [lo, hi]</text>
+</g>
+</svg>

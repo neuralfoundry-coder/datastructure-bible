@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" font-family="Pretendard, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs>
+<rect width="800" height="330" fill="#fff"/>
+<text x="400" y="24" font-size="17" text-anchor="middle" fill="#1b3a6b">벡터 RAG와 그래프 RAG의 색인 구조</text>
+<g font-size="14" text-anchor="middle">
+<rect x="20" y="50" width="120" height="44" rx="6" fill="#eef2f9" stroke="#5b6b7b"/><text x="80" y="77">문서 조각</text>
+<rect x="190" y="50" width="120" height="44" rx="6" fill="#2e86c1"/><text x="250" y="77" fill="#fff">임베딩</text>
+<rect x="360" y="50" width="160" height="44" rx="6" fill="#1b3a6b"/><text x="440" y="77" fill="#fff">벡터 색인 (HNSW)</text>
+<rect x="570" y="50" width="200" height="44" rx="6" fill="#eef2f9" stroke="#5b6b7b"/><text x="670" y="77">top-k 조각을 프롬프트에</text>
+<g stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"><line x1="140" y1="72" x2="188" y2="72"/><line x1="310" y1="72" x2="358" y2="72"/><line x1="520" y1="72" x2="568" y2="72"/></g>
+<rect x="20" y="150" width="120" height="44" rx="6" fill="#eef2f9" stroke="#5b6b7b"/><text x="80" y="177">문서 조각</text>
+<rect x="180" y="150" width="140" height="44" rx="6" fill="#6c3483"/><text x="250" y="170" fill="#fff">LLM 추출</text><text x="250" y="187" fill="#fff" font-size="12">개체·관계·주장</text>
+<g stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"><line x1="140" y1="172" x2="178" y2="172"/><line x1="320" y1="172" x2="358" y2="172"/></g>
+<g stroke="#5b6b7b"><line x1="400" y1="160" x2="450" y2="140"/><line x1="400" y1="160" x2="430" y2="210"/><line x1="450" y1="140" x2="430" y2="210"/><line x1="430" y1="210" x2="500" y2="230"/><line x1="500" y1="230" x2="540" y2="180"/><line x1="540" y1="180" x2="500" y2="150"/><line x1="500" y1="150" x2="450" y2="140"/></g>
+<circle cx="400" cy="160" r="9" fill="#14a38b"/><circle cx="450" cy="140" r="9" fill="#14a38b"/><circle cx="430" cy="210" r="9" fill="#14a38b"/>
+<circle cx="500" cy="230" r="9" fill="#d9611c"/><circle cx="540" cy="180" r="9" fill="#d9611c"/><circle cx="500" cy="150" r="9" fill="#d9611c"/>
+<ellipse cx="425" cy="172" rx="48" ry="55" fill="none" stroke="#14a38b" stroke-dasharray="4 3"/>
+<ellipse cx="515" cy="188" rx="40" ry="55" fill="none" stroke="#d9611c" stroke-dasharray="4 3"/>
+<text x="460" y="275" font-size="13" fill="#5b6b7b">지식 그래프 + 라이덴 공동체</text>
+<rect x="590" y="150" width="190" height="44" rx="6" fill="#b7950b"/><text x="685" y="170" fill="#fff">공동체 요약 (계층별)</text><text x="685" y="187" fill="#fff" font-size="12">미리 LLM 으로 생성</text>
+<g stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"><line x1="560" y1="172" x2="588" y2="172"/></g>
+</g>
+<g font-size="13" fill="#1c2733">
+<text x="20" y="300">전역 질문("이 자료 전체의 주요 주제는?"): 공동체 요약마다 부분 답(map), 합쳐서 최종 답(reduce)</text>
+<text x="20" y="322">국소 질문("A사와 B사의 관계는?"): 개체 노드에서 이웃을 따라 근거 조각을 모은다</text>
+</g>
+</svg>

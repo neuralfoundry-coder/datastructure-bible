@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 250" font-family="Pretendard, sans-serif"><defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker><marker id="at" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14a38b"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b3a6b"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e86c1"/></marker></defs><rect width="880" height="250" fill="#ffffff"/><text x="440" y="28" font-size="16" fill="#1b3a6b" text-anchor="middle" font-weight="bold">상한 있는 작업 큐: 가득 차면 생산자가, 비면 소비자가 기다린다</text>
+<rect x="30" y="60" width="130" height="44" rx="3" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="95.0" y="87.04" font-size="14" fill="#fff" text-anchor="middle">생산자 1</text>
+<line x1="162" y1="82" x2="282" y2="140" stroke="#5b6b7b" stroke-width="1.6" marker-end="url(#ag)"/>
+<rect x="30" y="120" width="130" height="44" rx="3" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="95.0" y="147.04" font-size="14" fill="#fff" text-anchor="middle">생산자 2</text>
+<line x1="162" y1="142" x2="282" y2="140" stroke="#5b6b7b" stroke-width="1.6" marker-end="url(#ag)"/>
+<rect x="30" y="180" width="130" height="44" rx="3" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="95.0" y="207.04" font-size="14" fill="#fff" text-anchor="middle">생산자 3</text>
+<line x1="162" y1="202" x2="282" y2="140" stroke="#5b6b7b" stroke-width="1.6" marker-end="url(#ag)"/>
+<rect x="290" y="120" width="46" height="44" rx="3" fill="#14a38b" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="313.0" y="146.32" font-size="12" fill="#fff" text-anchor="middle">작업</text>
+<rect x="340" y="120" width="46" height="44" rx="3" fill="#14a38b" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="363.0" y="146.32" font-size="12" fill="#fff" text-anchor="middle">작업</text>
+<rect x="390" y="120" width="46" height="44" rx="3" fill="#14a38b" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="413.0" y="146.32" font-size="12" fill="#fff" text-anchor="middle">작업</text>
+<rect x="440" y="120" width="46" height="44" rx="3" fill="#14a38b" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="463.0" y="146.32" font-size="12" fill="#fff" text-anchor="middle">작업</text>
+<rect x="490" y="120" width="46" height="44" rx="3" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="513.0" y="146.32" font-size="12" fill="#fff" text-anchor="middle"></text>
+<rect x="540" y="120" width="46" height="44" rx="3" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="563.0" y="146.32" font-size="12" fill="#fff" text-anchor="middle"></text>
+<text x="440" y="104" font-size="13" fill="#1b3a6b" text-anchor="middle">용량 6 (4개 대기 중)</text>
+<rect x="720" y="80" width="130" height="44" rx="3" fill="#6c3483" stroke="#6c3483" stroke-width="1.5"/>
+<text x="785.0" y="107.04" font-size="14" fill="#fff" text-anchor="middle">소비자 1</text>
+<line x1="592" y1="142" x2="716" y2="102" stroke="#5b6b7b" stroke-width="1.6" marker-end="url(#ag)"/>
+<rect x="720" y="160" width="130" height="44" rx="3" fill="#6c3483" stroke="#6c3483" stroke-width="1.5"/>
+<text x="785.0" y="187.04" font-size="14" fill="#fff" text-anchor="middle">소비자 2</text>
+<line x1="592" y1="142" x2="716" y2="182" stroke="#5b6b7b" stroke-width="1.6" marker-end="url(#ag)"/>
+<text x="440" y="200" font-size="13" fill="#d9611c" text-anchor="middle">push: 가득 차면 not_full 조건 변수에서 대기 (배압)</text>
+<text x="440" y="222" font-size="13" fill="#1b3a6b" text-anchor="middle">pop: 비면 not_empty 조건 변수에서 대기</text></svg>

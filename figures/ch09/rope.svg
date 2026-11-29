@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" font-family="Pretendard, sans-serif"><defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker><marker id="at" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14a38b"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b3a6b"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e86c1"/></marker></defs><rect width="880" height="340" fill="#ffffff"/><text x="440" y="28" font-size="16" fill="#1b3a6b" text-anchor="middle" font-weight="bold">로프: 잎에 짧은 문자열, 내부 노드에 왼쪽 길이(weight)</text>
+<rect x="400" y="60" width="80" height="34" rx="3" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="440.0" y="81.68" font-size="13" fill="#fff" text-anchor="middle">w = 11</text>
+<rect x="200" y="140" width="80" height="34" rx="3" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="240.0" y="161.68" font-size="13" fill="#fff" text-anchor="middle">w = 6</text>
+<rect x="600" y="140" width="80" height="34" rx="3" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="640.0" y="161.68" font-size="13" fill="#fff" text-anchor="middle">w = 4</text>
+<rect x="82" y="230" width="116" height="34" rx="3" fill="#eef2f9" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="140.0" y="251.68" font-size="13" fill="#1b3a6b" text-anchor="middle">"Hello_"</text>
+<rect x="262" y="230" width="116" height="34" rx="3" fill="#eef2f9" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="320.0" y="251.68" font-size="13" fill="#1b3a6b" text-anchor="middle">"world"</text>
+<rect x="502" y="230" width="116" height="34" rx="3" fill="#eef2f9" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="560.0" y="251.68" font-size="13" fill="#1b3a6b" text-anchor="middle">"_and"</text>
+<rect x="682" y="230" width="116" height="34" rx="3" fill="#eef2f9" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="740.0" y="251.68" font-size="13" fill="#1b3a6b" text-anchor="middle">"_rope"</text>
+<line x1="440" y1="94" x2="240" y2="140" stroke="#1b3a6b" stroke-width="1.5"/>
+<line x1="440" y1="94" x2="640" y2="140" stroke="#1b3a6b" stroke-width="1.5"/>
+<line x1="240" y1="174" x2="140" y2="230" stroke="#1b3a6b" stroke-width="1.5"/>
+<line x1="240" y1="174" x2="320" y2="230" stroke="#1b3a6b" stroke-width="1.5"/>
+<line x1="640" y1="174" x2="560" y2="230" stroke="#1b3a6b" stroke-width="1.5"/>
+<line x1="640" y1="174" x2="740" y2="230" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="440" y="300" font-size="13" fill="#d9611c" text-anchor="middle">byte_at(13): 13 ≥ 11 → 오른쪽, 13 − 11 = 2 &lt; 4 → 왼쪽 잎 "_and"의 2번 = 'n'</text>
+<text x="440" y="324" font-size="12" fill="#5b6b7b" text-anchor="middle">전체 = "Hello_world_and_rope" (20바이트). 삽입·삭제는 split 두 번 + concat 두 번.</text></svg>

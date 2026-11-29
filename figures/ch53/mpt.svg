@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" font-family="Pretendard, sans-serif"><defs><marker id="aP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1b3a6b"/></marker><marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14a38b"/></marker><marker id="aO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker><marker id="aB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e86c1"/></marker><marker id="aY" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b7950b"/></marker><marker id="aV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6c3483"/></marker><marker id="aL" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#eef2f9"/></marker><marker id="aK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs><rect width="880" height="440" fill="white"/><text x="440" y="30" font-size="17" fill="#1b3a6b" text-anchor="middle" font-weight="bold">머클 패트리샤 트라이: 분기·확장·잎 노드, 자식은 해시로 가리킨다</text>
+<rect x="330" y="60" width="220" height="56" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="440" y="84" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">확장 노드</text>
+<text x="440" y="104" font-size="13" fill="#5b6b7b" text-anchor="middle">공통 접두 a7</text>
+<rect x="160" y="170" width="560" height="60" rx="6" fill="#f4ecf7" stroke="#6c3483" stroke-width="1.5"/>
+<text x="440" y="192" font-size="14" fill="#6c3483" text-anchor="middle" font-weight="bold">분기 노드: 16칸(0..f) + 값</text>
+<rect x="178" y="203" width="28" height="22" rx="6" fill="#fff" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="192.0" y="218.2" font-size="12" fill="#1b3a6b" text-anchor="middle">0</text>
+<rect x="211" y="203" width="28" height="22" rx="6" fill="#fff" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="225.0" y="218.2" font-size="12" fill="#1b3a6b" text-anchor="middle">1</text>
+<rect x="244" y="203" width="28" height="22" rx="6" fill="#fff" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="258.0" y="218.2" font-size="12" fill="#1b3a6b" text-anchor="middle">2</text>
+<rect x="277" y="203" width="28" height="22" rx="6" fill="#fff" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="291.0" y="218.2" font-size="12" fill="#1b3a6b" text-anchor="middle">3</text>
+<rect x="310" y="203" width="28" height="22" rx="6" fill="#fff" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="324.0" y="218.2" font-size="12" fill="#1b3a6b" text-anchor="middle">4</text>
+<rect x="343" y="203" width="28" height="22" rx="6" fill="#fff" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="357.0" y="218.2" font-size="12" fill="#1b3a6b" text-anchor="middle">5</text>
+<rect x="376" y="203" width="28" height="22" rx="6" fill="#fff" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="390.0" y="218.2" font-size="12" fill="#1b3a6b" text-anchor="middle">6</text>
+<rect x="409" y="203" width="28" height="22" rx="6" fill="#fff" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="423.0" y="218.2" font-size="12" fill="#1b3a6b" text-anchor="middle">7</text>
+<rect x="442" y="203" width="28" height="22" rx="6" fill="#fff" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="456.0" y="218.2" font-size="12" fill="#1b3a6b" text-anchor="middle">8</text>
+<rect x="475" y="203" width="28" height="22" rx="6" fill="#fff" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="489.0" y="218.2" font-size="12" fill="#1b3a6b" text-anchor="middle">9</text>
+<rect x="508" y="203" width="28" height="22" rx="6" fill="#fff" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="522.0" y="218.2" font-size="12" fill="#1b3a6b" text-anchor="middle">a</text>
+<rect x="541" y="203" width="28" height="22" rx="6" fill="#fff" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="555.0" y="218.2" font-size="12" fill="#1b3a6b" text-anchor="middle">b</text>
+<rect x="574" y="203" width="28" height="22" rx="6" fill="#fff" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="588.0" y="218.2" font-size="12" fill="#1b3a6b" text-anchor="middle">c</text>
+<rect x="607" y="203" width="28" height="22" rx="6" fill="#fff" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="621.0" y="218.2" font-size="12" fill="#1b3a6b" text-anchor="middle">d</text>
+<rect x="640" y="203" width="28" height="22" rx="6" fill="#fff" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="654.0" y="218.2" font-size="12" fill="#1b3a6b" text-anchor="middle">e</text>
+<rect x="673" y="203" width="28" height="22" rx="6" fill="#fff" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="687.0" y="218.2" font-size="12" fill="#1b3a6b" text-anchor="middle">f</text>
+<line x1="440" y1="116" x2="440" y2="168" stroke="#1b3a6b" stroke-width="1.6" marker-end="url(#aP)"/>
+<rect x="10" y="300" width="220" height="60" rx="6" fill="#d5f2ec" stroke="#14a38b" stroke-width="1.5"/>
+<text x="120" y="324" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="bold">잎: 남은 경로 1355</text>
+<text x="120" y="346" font-size="13" fill="#5b6b7b" text-anchor="middle">값 45.0 ETH</text>
+<rect x="330" y="300" width="220" height="60" rx="6" fill="#d5f2ec" stroke="#14a38b" stroke-width="1.5"/>
+<text x="440" y="324" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="bold">잎: 남은 경로 d337</text>
+<text x="440" y="346" font-size="13" fill="#5b6b7b" text-anchor="middle">값 1.0 ETH</text>
+<rect x="630" y="300" width="220" height="60" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="740" y="324" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="bold">확장: 9 이후...</text>
+<text x="740" y="346" font-size="13" fill="#5b6b7b" text-anchor="middle">(더 깊은 분기)</text>
+<line x1="225" y1="225" x2="120" y2="298" stroke="#14a38b" stroke-width="1.6" marker-end="url(#aG)"/>
+<line x1="423" y1="225" x2="440" y2="298" stroke="#14a38b" stroke-width="1.6" marker-end="url(#aG)"/>
+<line x1="687" y1="225" x2="740" y2="298" stroke="#1b3a6b" stroke-width="1.6" marker-end="url(#aP)"/>
+<text x="440" y="395" font-size="14" fill="#5b6b7b" text-anchor="middle">키 a711355 = a7 / 1 / 1355,   키 a77d337 = a7 / 7 / d337</text>
+<text x="440" y="422" font-size="14" fill="#14a38b" text-anchor="middle" font-weight="bold">부모는 자식의 해시를 저장하므로 루트 해시 하나가 전체 상태를 요약한다</text></svg>

@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif">
+<rect width="760" height="360" fill="#fff"/>
+<text x="150" y="30" font-size="15" fill="#1b3a6b" text-anchor="middle" font-weight="bold">1. 모든 회전</text>
+<text x="480" y="30" font-size="15" fill="#1b3a6b" text-anchor="middle" font-weight="bold">2. 사전순 정렬 ($가 가장 작다)</text>
+<text x="60" y="80" font-size="13" fill="#5b6b7b">0</text>
+<text x="100" y="80" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">b</text>
+<text x="122" y="80" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">a</text>
+<text x="144" y="80" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">n</text>
+<text x="166" y="80" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">a</text>
+<text x="188" y="80" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">n</text>
+<text x="210" y="80" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">a</text>
+<text x="232" y="80" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">$</text>
+<text x="60" y="118" font-size="13" fill="#5b6b7b">1</text>
+<text x="100" y="118" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">a</text>
+<text x="122" y="118" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">n</text>
+<text x="144" y="118" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">a</text>
+<text x="166" y="118" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">n</text>
+<text x="188" y="118" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">a</text>
+<text x="210" y="118" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">$</text>
+<text x="232" y="118" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">b</text>
+<text x="60" y="156" font-size="13" fill="#5b6b7b">2</text>
+<text x="100" y="156" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">n</text>
+<text x="122" y="156" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">a</text>
+<text x="144" y="156" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">n</text>
+<text x="166" y="156" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">a</text>
+<text x="188" y="156" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">$</text>
+<text x="210" y="156" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">b</text>
+<text x="232" y="156" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">a</text>
+<text x="60" y="194" font-size="13" fill="#5b6b7b">3</text>
+<text x="100" y="194" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">a</text>
+<text x="122" y="194" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">n</text>
+<text x="144" y="194" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">a</text>
+<text x="166" y="194" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">$</text>
+<text x="188" y="194" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">b</text>
+<text x="210" y="194" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">a</text>
+<text x="232" y="194" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">n</text>
+<text x="60" y="232" font-size="13" fill="#5b6b7b">4</text>
+<text x="100" y="232" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">n</text>
+<text x="122" y="232" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">a</text>
+<text x="144" y="232" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">$</text>
+<text x="166" y="232" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">b</text>
+<text x="188" y="232" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">a</text>
+<text x="210" y="232" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">n</text>
+<text x="232" y="232" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">a</text>
+<text x="60" y="270" font-size="13" fill="#5b6b7b">5</text>
+<text x="100" y="270" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">a</text>
+<text x="122" y="270" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">$</text>
+<text x="144" y="270" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">b</text>
+<text x="166" y="270" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">a</text>
+<text x="188" y="270" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">n</text>
+<text x="210" y="270" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">a</text>
+<text x="232" y="270" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">n</text>
+<text x="60" y="308" font-size="13" fill="#5b6b7b">6</text>
+<text x="100" y="308" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">$</text>
+<text x="122" y="308" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">b</text>
+<text x="144" y="308" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">a</text>
+<text x="166" y="308" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">n</text>
+<text x="188" y="308" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">a</text>
+<text x="210" y="308" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">n</text>
+<text x="232" y="308" font-size="17" fill="#1b3a6b" font-family="Menlo, monospace">a</text>
+<text x="340" y="80" font-size="13" fill="#5b6b7b">0</text>
+<rect x="370" y="60" width="28" height="30" rx="3" fill="#2e86c1"/><text x="384" y="81" font-size="17" fill="#fff" text-anchor="middle" font-family="Menlo, monospace">$</text>
+<rect x="400" y="60" width="28" height="30" rx="3" fill="#eef2f9"/><text x="414" y="81" font-size="17" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">b</text>
+<rect x="430" y="60" width="28" height="30" rx="3" fill="#eef2f9"/><text x="444" y="81" font-size="17" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">a</text>
+<rect x="460" y="60" width="28" height="30" rx="3" fill="#eef2f9"/><text x="474" y="81" font-size="17" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">n</text>
+<rect x="490" y="60" width="28" height="30" rx="3" fill="#eef2f9"/><text x="504" y="81" font-size="17" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">a</text>
+<rect x="520" y="60" width="28" height="30" rx="3" fill="#eef2f9"/><text x="534" y="81" font-size="17" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">n</text>
+<rect x="550" y="60" width="28" height="30" rx="3" fill="#d9611c"/><text x="564" y="81" font-size="17" fill="#fff" text-anchor="middle" font-family="Menlo, monospace">a</text>
+<text x="600" y="80" font-size="14" fill="#5b6b7b">SA = 6</text>
+<text x="340" y="118" font-size="13" fill="#5b6b7b">1</text>
+<rect x="370" y="98" width="28" height="30" rx="3" fill="#2e86c1"/><text x="384" y="119" font-size="17" fill="#fff" text-anchor="middle" font-family="Menlo, monospace">a</text>
+<rect x="400" y="98" width="28" height="30" rx="3" fill="#eef2f9"/><text x="414" y="119" font-size="17" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">$</text>
+<rect x="430" y="98" width="28" height="30" rx="3" fill="#eef2f9"/><text x="444" y="119" font-size="17" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">b</text>
+<rect x="460" y="98" width="28" height="30" rx="3" fill="#eef2f9"/><text x="474" y="119" font-size="17" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">a</text>
+<rect x="490" y="98" width="28" height="30" rx="3" fill="#eef2f9"/><text x="504" y="119" font-size="17" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">n</text>
+<rect x="520" y="98" width="28" height="30" rx="3" fill="#eef2f9"/><text x="534" y="119" font-size="17" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">a</text>
+<rect x="550" y="98" width="28" height="30" rx="3" fill="#d9611c"/><text x="564" y="119" font-size="17" fill="#fff" text-anchor="middle" font-family="Menlo, monospace">n</text>
+<text x="600" y="118" font-size="14" fill="#5b6b7b">SA = 5</text>
+<text x="340" y="156" font-size="13" fill="#5b6b7b">2</text>
+<rect x="370" y="136" width="28" height="30" rx="3" fill="#2e86c1"/><text x="384" y="157" font-size="17" fill="#fff" text-anchor="middle" font-family="Menlo, monospace">a</text>
+<rect x="400" y="136" width="28" height="30" rx="3" fill="#eef2f9"/><text x="414" y="157" font-size="17" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">n</text>
+<rect x="430" y="136" width="28" height="30" rx="3" fill="#eef2f9"/><text x="444" y="157" font-size="17" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">a</text>
+<rect x="460" y="136" width="28" height="30" rx="3" fill="#eef2f9"/><text x="474" y="157" font-size="17" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">$</text>
+<rect x="490" y="136" width="28" height="30" rx="3" fill="#eef2f9"/><text x="504" y="157" font-size="17" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">b</text>
+<rect x="520" y="136" width="28" height="30" rx="3" fill="#eef2f9"/><text x="534" y="157" font-size="17" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">a</text>
+<rect x="550" y="136" width="28" height="30" rx="3" fill="#d9611c"/><text x="564" y="157" font-size="17" fill="#fff" text-anchor="middle" font-family="Menlo, monospace">n</text>
+<text x="600" y="156" font-size="14" fill="#5b6b7b">SA = 3</text>
+<text x="340" y="194" font-size="13" fill="#5b6b7b">3</text>
+<rect x="370" y="174" width="28" height="30" rx="3" fill="#2e86c1"/><text x="384" y="195" font-size="17" fill="#fff" text-anchor="middle" font-family="Menlo, monospace">a</text>
+<rect x="400" y="174" width="28" height="30" rx="3" fill="#eef2f9"/><text x="414" y="195" font-size="17" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">n</text>
+<rect x="430" y="174" width="28" height="30" rx="3" fill="#eef2f9"/><text x="444" y="195" font-size="17" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">a</text>
+<rect x="460" y="174" width="28" height="30" rx="3" fill="#eef2f9"/><text x="474" y="195" font-size="17" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">n</text>
+<rect x="490" y="174" width="28" height="30" rx="3" fill="#eef2f9"/><text x="504" y="195" font-size="17" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">a</text>
+<rect x="520" y="174" width="28" height="30" rx="3" fill="#eef2f9"/><text x="534" y="195" font-size="17" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">$</text>
+<rect x="550" y="174" width="28" height="30" rx="3" fill="#d9611c"/><text x="564" y="195" font-size="17" fill="#fff" text-anchor="middle" font-family="Menlo, monospace">b</text>
+<text x="600" y="194" font-size="14" fill="#5b6b7b">SA = 1</text>
+<text x="340" y="232" font-size="13" fill="#5b6b7b">4</text>
+<rect x="370" y="212" width="28" height="30" rx="3" fill="#2e86c1"/><text x="384" y="233" font-size="17" fill="#fff" text-anchor="middle" font-family="Menlo, monospace">b</text>
+<rect x="400" y="212" width="28" height="30" rx="3" fill="#eef2f9"/><text x="414" y="233" font-size="17" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">a</text>
+<rect x="430" y="212" width="28" height="30" rx="3" fill="#eef2f9"/><text x="444" y="233" font-size="17" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">n</text>
+<rect x="460" y="212" width="28" height="30" rx="3" fill="#eef2f9"/><text x="474" y="233" font-size="17" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">a</text>
+<rect x="490" y="212" width="28" height="30" rx="3" fill="#eef2f9"/><text x="504" y="233" font-size="17" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">n</text>
+<rect x="520" y="212" width="28" height="30" rx="3" fill="#eef2f9"/><text x="534" y="233" font-size="17" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">a</text>
+<rect x="550" y="212" width="28" height="30" rx="3" fill="#d9611c"/><text x="564" y="233" font-size="17" fill="#fff" text-anchor="middle" font-family="Menlo, monospace">$</text>
+<text x="600" y="232" font-size="14" fill="#5b6b7b">SA = 0</text>
+<text x="340" y="270" font-size="13" fill="#5b6b7b">5</text>
+<rect x="370" y="250" width="28" height="30" rx="3" fill="#2e86c1"/><text x="384" y="271" font-size="17" fill="#fff" text-anchor="middle" font-family="Menlo, monospace">n</text>
+<rect x="400" y="250" width="28" height="30" rx="3" fill="#eef2f9"/><text x="414" y="271" font-size="17" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">a</text>
+<rect x="430" y="250" width="28" height="30" rx="3" fill="#eef2f9"/><text x="444" y="271" font-size="17" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">$</text>
+<rect x="460" y="250" width="28" height="30" rx="3" fill="#eef2f9"/><text x="474" y="271" font-size="17" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">b</text>
+<rect x="490" y="250" width="28" height="30" rx="3" fill="#eef2f9"/><text x="504" y="271" font-size="17" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">a</text>
+<rect x="520" y="250" width="28" height="30" rx="3" fill="#eef2f9"/><text x="534" y="271" font-size="17" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">n</text>
+<rect x="550" y="250" width="28" height="30" rx="3" fill="#d9611c"/><text x="564" y="271" font-size="17" fill="#fff" text-anchor="middle" font-family="Menlo, monospace">a</text>
+<text x="600" y="270" font-size="14" fill="#5b6b7b">SA = 4</text>
+<text x="340" y="308" font-size="13" fill="#5b6b7b">6</text>
+<rect x="370" y="288" width="28" height="30" rx="3" fill="#2e86c1"/><text x="384" y="309" font-size="17" fill="#fff" text-anchor="middle" font-family="Menlo, monospace">n</text>
+<rect x="400" y="288" width="28" height="30" rx="3" fill="#eef2f9"/><text x="414" y="309" font-size="17" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">a</text>
+<rect x="430" y="288" width="28" height="30" rx="3" fill="#eef2f9"/><text x="444" y="309" font-size="17" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">n</text>
+<rect x="460" y="288" width="28" height="30" rx="3" fill="#eef2f9"/><text x="474" y="309" font-size="17" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">a</text>
+<rect x="490" y="288" width="28" height="30" rx="3" fill="#eef2f9"/><text x="504" y="309" font-size="17" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">$</text>
+<rect x="520" y="288" width="28" height="30" rx="3" fill="#eef2f9"/><text x="534" y="309" font-size="17" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">b</text>
+<rect x="550" y="288" width="28" height="30" rx="3" fill="#d9611c"/><text x="564" y="309" font-size="17" fill="#fff" text-anchor="middle" font-family="Menlo, monospace">a</text>
+<text x="600" y="308" font-size="14" fill="#5b6b7b">SA = 2</text>
+<text x="384" y="345" font-size="14" fill="#2e86c1" text-anchor="middle" font-weight="bold">F</text><text x="564" y="345" font-size="14" fill="#d9611c" text-anchor="middle" font-weight="bold">L = BWT</text>
+<text x="650" y="345" font-size="13" fill="#5b6b7b" text-anchor="middle">annb$aa</text>
+</svg>

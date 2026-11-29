@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" font-family="Pretendard, sans-serif"><defs><marker id="a1b3a6b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b3a6b"/></marker><marker id="a14a38b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14a38b"/></marker><marker id="ad9611c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker><marker id="a2e86c1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e86c1"/></marker><marker id="ab7950b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b7950b"/></marker><marker id="a6c3483" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6c3483"/></marker><marker id="aeef2f9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#eef2f9"/></marker><marker id="a5b6b7b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs><rect width="900" height="330" fill="white"/><text x="450" y="26" font-size="15" fill="#1b3a6b" text-anchor="middle" font-weight="bold">RCU 갱신: 복사, 포인터 교체, 유예 기간, 옛 사본 해제</text>
+<line x1="80" y1="280" x2="860" y2="280" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="860" y="300" font-size="12" fill="#5b6b7b" text-anchor="end" font-weight="normal">시간</text>
+<rect x="40" y="60" width="90" height="36" rx="6" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="85.0" y="82.55" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">ptr</text>
+<rect x="200" y="50" width="120" height="36" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="260.0" y="72.55" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="normal">옛 사본 v1</text>
+<rect x="200" y="110" width="120" height="36" rx="6" fill="#e6f6f2" stroke="#14a38b" stroke-width="1.5"/>
+<text x="260.0" y="132.55" font-size="13" fill="#14a38b" text-anchor="middle" font-weight="normal">새 사본 v2</text>
+<line x1="130" y1="72" x2="198" y2="68" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)" stroke-dasharray="5 3"/>
+<line x1="130" y1="82" x2="198" y2="124" stroke="#14a38b" stroke-width="1.8" marker-end="url(#a14a38b)"/>
+<text x="260" y="170" font-size="12" fill="#14a38b" text-anchor="middle" font-weight="normal">① 복사·수정  ② 원자적 교체</text>
+<rect x="360" y="60" width="200" height="30" rx="6" fill="white" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="460.0" y="80" font-size="12" fill="#2e86c1" text-anchor="middle" font-weight="normal">독자 R1: v1을 읽는 중</text>
+<rect x="400" y="104" width="240" height="30" rx="6" fill="white" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="520.0" y="124" font-size="12" fill="#2e86c1" text-anchor="middle" font-weight="normal">독자 R2: v1</text>
+<rect x="500" y="148" width="200" height="30" rx="6" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<text x="600.0" y="168" font-size="12" fill="#14a38b" text-anchor="middle" font-weight="normal">독자 R3: v2 (새 사본)</text>
+<rect x="350" y="200" width="300" height="40" rx="6" fill="#fdf6e0" stroke="#b7950b" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="500" y="225" font-size="12" fill="#b7950b" text-anchor="middle" font-weight="normal">유예 기간: 교체 전에 시작한 독자가 모두 끝날 때까지</text>
+<rect x="690" y="200" width="160" height="40" rx="6" fill="#fbe9df" stroke="#d9611c" stroke-width="1.5"/>
+<text x="770.0" y="224.55" font-size="13" fill="#d9611c" text-anchor="middle" font-weight="normal">③ v1 해제</text>
+<line x1="350" y1="40" x2="350" y2="280" stroke="#1b3a6b" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="350" y="296" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="normal">교체</text>
+<line x1="650" y1="40" x2="650" y2="280" stroke="#d9611c" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="650" y="296" font-size="12" fill="#d9611c" text-anchor="middle" font-weight="normal">마지막 옛 독자 종료</text></svg>

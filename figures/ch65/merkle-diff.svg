@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 380" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker></defs>
+<rect width="820" height="380" fill="white"/>
+<text x="200" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#1b3a6b">복제본 A</text>
+<line x1="200.0" y1="60" x2="110.0" y2="140" stroke="#c9d1db" stroke-width="1.5"/>
+<line x1="200.0" y1="60" x2="290.0" y2="140" stroke="#c9d1db" stroke-width="1.5"/>
+<line x1="110.0" y1="140" x2="65.0" y2="220" stroke="#c9d1db" stroke-width="1.5"/>
+<line x1="110.0" y1="140" x2="155.0" y2="220" stroke="#c9d1db" stroke-width="1.5"/>
+<line x1="290.0" y1="140" x2="245.0" y2="220" stroke="#c9d1db" stroke-width="1.5"/>
+<line x1="290.0" y1="140" x2="335.0" y2="220" stroke="#c9d1db" stroke-width="1.5"/>
+<line x1="65.0" y1="220" x2="42.5" y2="300" stroke="#c9d1db" stroke-width="1.5"/>
+<line x1="65.0" y1="220" x2="87.5" y2="300" stroke="#c9d1db" stroke-width="1.5"/>
+<line x1="155.0" y1="220" x2="132.5" y2="300" stroke="#c9d1db" stroke-width="1.5"/>
+<line x1="155.0" y1="220" x2="177.5" y2="300" stroke="#c9d1db" stroke-width="1.5"/>
+<line x1="245.0" y1="220" x2="222.5" y2="300" stroke="#c9d1db" stroke-width="1.5"/>
+<line x1="245.0" y1="220" x2="267.5" y2="300" stroke="#c9d1db" stroke-width="1.5"/>
+<line x1="335.0" y1="220" x2="312.5" y2="300" stroke="#c9d1db" stroke-width="1.5"/>
+<line x1="335.0" y1="220" x2="357.5" y2="300" stroke="#c9d1db" stroke-width="1.5"/>
+<rect x="165.0" y="45" width="70" height="30" rx="6" fill="#14a38b" opacity="0.85"/>
+<text x="200.0" y="65" text-anchor="middle" font-size="12" fill="white" font-weight="bold">Hroot</text>
+<rect x="75.0" y="125" width="70" height="30" rx="6" fill="#14a38b" opacity="0.85"/>
+<text x="110.0" y="145" text-anchor="middle" font-size="12" fill="white" font-weight="bold">H0</text>
+<rect x="255.0" y="125" width="70" height="30" rx="6" fill="#14a38b" opacity="0.85"/>
+<text x="290.0" y="145" text-anchor="middle" font-size="12" fill="white" font-weight="bold">H1</text>
+<rect x="30.0" y="205" width="70" height="30" rx="6" fill="#14a38b" opacity="0.85"/>
+<text x="65.0" y="225" text-anchor="middle" font-size="12" fill="white" font-weight="bold">H00</text>
+<rect x="120.0" y="205" width="70" height="30" rx="6" fill="#14a38b" opacity="0.85"/>
+<text x="155.0" y="225" text-anchor="middle" font-size="12" fill="white" font-weight="bold">H01</text>
+<rect x="210.0" y="205" width="70" height="30" rx="6" fill="#14a38b" opacity="0.85"/>
+<text x="245.0" y="225" text-anchor="middle" font-size="12" fill="white" font-weight="bold">H10</text>
+<rect x="300.0" y="205" width="70" height="30" rx="6" fill="#14a38b" opacity="0.85"/>
+<text x="335.0" y="225" text-anchor="middle" font-size="12" fill="white" font-weight="bold">H11</text>
+<rect x="22.5" y="285" width="40" height="30" rx="6" fill="#14a38b" opacity="0.85"/>
+<text x="42.5" y="305" text-anchor="middle" font-size="10" fill="white" font-weight="bold">0</text>
+<rect x="67.5" y="285" width="40" height="30" rx="6" fill="#14a38b" opacity="0.85"/>
+<text x="87.5" y="305" text-anchor="middle" font-size="10" fill="white" font-weight="bold">1</text>
+<rect x="112.5" y="285" width="40" height="30" rx="6" fill="#14a38b" opacity="0.85"/>
+<text x="132.5" y="305" text-anchor="middle" font-size="10" fill="white" font-weight="bold">2</text>
+<rect x="157.5" y="285" width="40" height="30" rx="6" fill="#14a38b" opacity="0.85"/>
+<text x="177.5" y="305" text-anchor="middle" font-size="10" fill="white" font-weight="bold">3</text>
+<rect x="202.5" y="285" width="40" height="30" rx="6" fill="#14a38b" opacity="0.85"/>
+<text x="222.5" y="305" text-anchor="middle" font-size="10" fill="white" font-weight="bold">4</text>
+<rect x="247.5" y="285" width="40" height="30" rx="6" fill="#14a38b" opacity="0.85"/>
+<text x="267.5" y="305" text-anchor="middle" font-size="10" fill="white" font-weight="bold">5</text>
+<rect x="292.5" y="285" width="40" height="30" rx="6" fill="#14a38b" opacity="0.85"/>
+<text x="312.5" y="305" text-anchor="middle" font-size="10" fill="white" font-weight="bold">6</text>
+<rect x="337.5" y="285" width="40" height="30" rx="6" fill="#14a38b" opacity="0.85"/>
+<text x="357.5" y="305" text-anchor="middle" font-size="10" fill="white" font-weight="bold">7</text>
+<text x="620" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#1b3a6b">복제본 B (구간 5의 키 하나가 다름)</text>
+<line x1="620.0" y1="60" x2="530.0" y2="140" stroke="#c9d1db" stroke-width="1.5"/>
+<line x1="620.0" y1="60" x2="710.0" y2="140" stroke="#c9d1db" stroke-width="1.5"/>
+<line x1="530.0" y1="140" x2="485.0" y2="220" stroke="#c9d1db" stroke-width="1.5"/>
+<line x1="530.0" y1="140" x2="575.0" y2="220" stroke="#c9d1db" stroke-width="1.5"/>
+<line x1="710.0" y1="140" x2="665.0" y2="220" stroke="#c9d1db" stroke-width="1.5"/>
+<line x1="710.0" y1="140" x2="755.0" y2="220" stroke="#c9d1db" stroke-width="1.5"/>
+<line x1="485.0" y1="220" x2="462.5" y2="300" stroke="#c9d1db" stroke-width="1.5"/>
+<line x1="485.0" y1="220" x2="507.5" y2="300" stroke="#c9d1db" stroke-width="1.5"/>
+<line x1="575.0" y1="220" x2="552.5" y2="300" stroke="#c9d1db" stroke-width="1.5"/>
+<line x1="575.0" y1="220" x2="597.5" y2="300" stroke="#c9d1db" stroke-width="1.5"/>
+<line x1="665.0" y1="220" x2="642.5" y2="300" stroke="#c9d1db" stroke-width="1.5"/>
+<line x1="665.0" y1="220" x2="687.5" y2="300" stroke="#c9d1db" stroke-width="1.5"/>
+<line x1="755.0" y1="220" x2="732.5" y2="300" stroke="#c9d1db" stroke-width="1.5"/>
+<line x1="755.0" y1="220" x2="777.5" y2="300" stroke="#c9d1db" stroke-width="1.5"/>
+<rect x="585.0" y="45" width="70" height="30" rx="6" fill="#d9611c" opacity="1"/>
+<text x="620.0" y="65" text-anchor="middle" font-size="12" fill="white" font-weight="bold">Hroot</text>
+<rect x="495.0" y="125" width="70" height="30" rx="6" fill="#14a38b" opacity="0.85"/>
+<text x="530.0" y="145" text-anchor="middle" font-size="12" fill="white" font-weight="bold">H0</text>
+<rect x="675.0" y="125" width="70" height="30" rx="6" fill="#d9611c" opacity="1"/>
+<text x="710.0" y="145" text-anchor="middle" font-size="12" fill="white" font-weight="bold">H1</text>
+<rect x="450.0" y="205" width="70" height="30" rx="6" fill="#14a38b" opacity="0.85"/>
+<text x="485.0" y="225" text-anchor="middle" font-size="12" fill="white" font-weight="bold">H00</text>
+<rect x="540.0" y="205" width="70" height="30" rx="6" fill="#14a38b" opacity="0.85"/>
+<text x="575.0" y="225" text-anchor="middle" font-size="12" fill="white" font-weight="bold">H01</text>
+<rect x="630.0" y="205" width="70" height="30" rx="6" fill="#d9611c" opacity="1"/>
+<text x="665.0" y="225" text-anchor="middle" font-size="12" fill="white" font-weight="bold">H10</text>
+<rect x="720.0" y="205" width="70" height="30" rx="6" fill="#14a38b" opacity="0.85"/>
+<text x="755.0" y="225" text-anchor="middle" font-size="12" fill="white" font-weight="bold">H11</text>
+<rect x="442.5" y="285" width="40" height="30" rx="6" fill="#14a38b" opacity="0.85"/>
+<text x="462.5" y="305" text-anchor="middle" font-size="10" fill="white" font-weight="bold">0</text>
+<rect x="487.5" y="285" width="40" height="30" rx="6" fill="#14a38b" opacity="0.85"/>
+<text x="507.5" y="305" text-anchor="middle" font-size="10" fill="white" font-weight="bold">1</text>
+<rect x="532.5" y="285" width="40" height="30" rx="6" fill="#14a38b" opacity="0.85"/>
+<text x="552.5" y="305" text-anchor="middle" font-size="10" fill="white" font-weight="bold">2</text>
+<rect x="577.5" y="285" width="40" height="30" rx="6" fill="#14a38b" opacity="0.85"/>
+<text x="597.5" y="305" text-anchor="middle" font-size="10" fill="white" font-weight="bold">3</text>
+<rect x="622.5" y="285" width="40" height="30" rx="6" fill="#14a38b" opacity="0.85"/>
+<text x="642.5" y="305" text-anchor="middle" font-size="10" fill="white" font-weight="bold">4</text>
+<rect x="667.5" y="285" width="40" height="30" rx="6" fill="#d9611c" opacity="1"/>
+<text x="687.5" y="305" text-anchor="middle" font-size="10" fill="white" font-weight="bold">5</text>
+<rect x="712.5" y="285" width="40" height="30" rx="6" fill="#14a38b" opacity="0.85"/>
+<text x="732.5" y="305" text-anchor="middle" font-size="10" fill="white" font-weight="bold">6</text>
+<rect x="757.5" y="285" width="40" height="30" rx="6" fill="#14a38b" opacity="0.85"/>
+<text x="777.5" y="305" text-anchor="middle" font-size="10" fill="white" font-weight="bold">7</text>
+<text x="410" y="365" text-anchor="middle" font-size="13" fill="#5b6b7b">루트가 다르면 자식을 비교한다. 같은 쪽(초록)은 더 내려가지 않는다. 노드 7개만 보고 구간 5만 주고받으면 된다.</text>
+</svg>

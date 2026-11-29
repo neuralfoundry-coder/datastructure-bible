@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" font-family="Pretendard, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1b3a6b"/></marker>
+<marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker></defs>
+<rect width="800" height="330" fill="#fff"/>
+<text x="130" y="28" font-size="16" text-anchor="middle" fill="#1b3a6b" font-weight="bold">방향 그래프</text>
+<g stroke="#1b3a6b" stroke-width="2" marker-end="url(#a)" fill="none">
+<line x1="78" y1="80" x2="172" y2="80"/><line x1="62" y1="96" x2="62" y2="184"/><line x1="180" y1="94" x2="78" y2="190"/><line x1="78" y1="200" x2="172" y2="200"/><line x1="200" y1="184" x2="200" y2="98"/>
+</g>
+<g font-size="16" text-anchor="middle" fill="#fff" font-weight="bold">
+<circle cx="60" cy="80" r="18" fill="#1b3a6b"/><text x="60" y="86">0</text>
+<circle cx="200" cy="80" r="18" fill="#1b3a6b"/><text x="200" y="86">1</text>
+<circle cx="60" cy="200" r="18" fill="#1b3a6b"/><text x="60" y="206">2</text>
+<circle cx="200" cy="200" r="18" fill="#1b3a6b"/><text x="200" y="206">3</text></g>
+<g font-size="13" fill="#5b6b7b"><text x="20" y="260">간선: 0→1, 0→2, 1→2,</text><text x="20" y="280">2→3, 3→1</text></g>
+<text x="530" y="28" font-size="16" text-anchor="middle" fill="#1b3a6b" font-weight="bold">CSR: 두 배열</text>
+<text x="290" y="85" font-size="14" fill="#14a38b" font-weight="bold">offsets</text>
+<g font-size="15" text-anchor="middle">
+<g transform="translate(370,60)">
+<rect width="60" height="38" fill="#e8f6f3" stroke="#14a38b"/><text x="30" y="25">0</text>
+<rect x="60" width="60" height="38" fill="#e8f6f3" stroke="#14a38b"/><text x="90" y="25">2</text>
+<rect x="120" width="60" height="38" fill="#e8f6f3" stroke="#14a38b"/><text x="150" y="25">3</text>
+<rect x="180" width="60" height="38" fill="#e8f6f3" stroke="#14a38b"/><text x="210" y="25">4</text>
+<rect x="240" width="60" height="38" fill="#e8f6f3" stroke="#14a38b"/><text x="270" y="25">5</text>
+</g>
+<g font-size="12" fill="#5b6b7b"><text x="400" y="52">u=0</text><text x="460" y="52">1</text><text x="520" y="52">2</text><text x="580" y="52">3</text><text x="640" y="52">끝(m)</text></g>
+<text x="290" y="215" font-size="14" fill="#2e86c1" font-weight="bold" text-anchor="start">targets</text>
+<g transform="translate(370,190)">
+<rect width="60" height="38" fill="#d6eaf8" stroke="#2e86c1"/><text x="30" y="25">1</text>
+<rect x="60" width="60" height="38" fill="#d6eaf8" stroke="#2e86c1"/><text x="90" y="25">2</text>
+<rect x="120" width="60" height="38" fill="#fbe5d6" stroke="#d9611c"/><text x="150" y="25">2</text>
+<rect x="180" width="60" height="38" fill="#d6eaf8" stroke="#2e86c1"/><text x="210" y="25">3</text>
+<rect x="240" width="60" height="38" fill="#d6eaf8" stroke="#2e86c1"/><text x="270" y="25">1</text>
+</g>
+<g font-size="12" fill="#5b6b7b"><text x="400" y="248">0</text><text x="460" y="248">1</text><text x="520" y="248">2</text><text x="580" y="248">3</text><text x="640" y="248">4</text></g>
+</g>
+<g stroke="#d9611c" stroke-width="2" marker-end="url(#o)" fill="none">
+<path d="M460,100 C470,140 500,160 505,186"/><path d="M520,100 C530,140 550,160 548,186"/></g>
+<text x="590" y="150" font-size="13" fill="#d9611c">u=1의 이웃 = targets[2..3]</text>
+<text x="530" y="295" font-size="13" text-anchor="middle" fill="#5b6b7b">메모리 (n+1) + m 칸, 이웃 순회는 연속 메모리 읽기</text>
+</svg>

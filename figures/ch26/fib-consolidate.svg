@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs>
+<rect width="900" height="430" fill="#ffffff"/>
+<text x="200" y="24" font-size="15" fill="#1b3a6b" text-anchor="middle" font-weight="bold">(가) 최솟값을 꺼낸 직후의 뿌리 리스트</text>
+<circle cx="40" cy="70" r="17" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="40" y="75.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">7</text>
+<text x="40" y="108" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">차수 0</text>
+<circle cx="105" cy="70" r="17" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="105" y="75.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">18</text>
+<line x1="57" y1="70" x2="88" y2="70" stroke="#1b3a6b" stroke-width="1.4"/>
+<text x="105" y="108" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">차수 0</text>
+<circle cx="170" cy="70" r="17" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="170" y="75.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">3</text>
+<line x1="122" y1="70" x2="153" y2="70" stroke="#1b3a6b" stroke-width="1.4"/>
+<text x="170" y="108" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">차수 1</text>
+<circle cx="235" cy="70" r="17" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="235" y="75.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">20</text>
+<line x1="187" y1="70" x2="218" y2="70" stroke="#1b3a6b" stroke-width="1.4"/>
+<text x="235" y="108" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">차수 1</text>
+<circle cx="300" cy="70" r="17" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="300" y="75.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">10</text>
+<line x1="252" y1="70" x2="283" y2="70" stroke="#1b3a6b" stroke-width="1.4"/>
+<text x="300" y="108" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">차수 0</text>
+<circle cx="365" cy="70" r="17" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="365" y="75.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">23</text>
+<line x1="317" y1="70" x2="348" y2="70" stroke="#1b3a6b" stroke-width="1.4"/>
+<text x="365" y="108" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">차수 0</text>
+<circle cx="170" cy="150" r="14" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="170" y="155.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">9</text>
+<line x1="170.0" y1="86.0" x2="170.0" y2="134.0" stroke="#5b6b7b" stroke-width="1.6"/>
+<circle cx="235" cy="150" r="14" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="235" y="155.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">35</text>
+<line x1="235.0" y1="86.0" x2="235.0" y2="134.0" stroke="#5b6b7b" stroke-width="1.6"/>
+<text x="200" y="200" font-size="12" fill="#5b6b7b" text-anchor="middle" font-weight="normal">뿌리를 왼쪽부터 하나씩 차수 표 A에 넣는다</text>
+<text x="200" y="235" font-size="15" fill="#1b3a6b" text-anchor="middle" font-weight="bold">(나) 차수 표 A의 변화</text>
+<text x="30" y="262" font-size="13" fill="#d9611c" text-anchor="start" font-weight="bold">7</text>
+<text x="60" y="262" font-size="13" fill="#1b3a6b" text-anchor="start" font-weight="normal">A[0]=7</text>
+<text x="30" y="284" font-size="13" fill="#d9611c" text-anchor="start" font-weight="bold">18</text>
+<text x="60" y="284" font-size="13" fill="#1b3a6b" text-anchor="start" font-weight="normal">A[0]과 충돌: 7 아래 18, A[1]=7</text>
+<text x="30" y="306" font-size="13" fill="#d9611c" text-anchor="start" font-weight="bold">3</text>
+<text x="60" y="306" font-size="13" fill="#1b3a6b" text-anchor="start" font-weight="normal">A[1]과 충돌: 3 아래 7, A[2]=3</text>
+<text x="30" y="328" font-size="13" fill="#d9611c" text-anchor="start" font-weight="bold">20</text>
+<text x="60" y="328" font-size="13" fill="#1b3a6b" text-anchor="start" font-weight="normal">A[1]=20</text>
+<text x="30" y="350" font-size="13" fill="#d9611c" text-anchor="start" font-weight="bold">10</text>
+<text x="60" y="350" font-size="13" fill="#1b3a6b" text-anchor="start" font-weight="normal">A[0]=10</text>
+<text x="30" y="372" font-size="13" fill="#d9611c" text-anchor="start" font-weight="bold">23</text>
+<text x="60" y="372" font-size="13" fill="#1b3a6b" text-anchor="start" font-weight="normal">10 아래 23(차수1), 20과 충돌</text>
+<text x="60" y="394" font-size="13" fill="#1b3a6b" text-anchor="start" font-weight="normal">  10 아래 20(차수2), 3과 충돌</text>
+<text x="60" y="416" font-size="13" fill="#1b3a6b" text-anchor="start" font-weight="normal">  3 아래 10, A[3]=3</text>
+<text x="690" y="24" font-size="15" fill="#1b3a6b" text-anchor="middle" font-weight="bold">(다) 통합 결과: 뿌리 하나(차수 3)</text>
+<line x1="675.5218086160228" y1="78.90965623629369" x2="574.4781913839772" y2="141.0903437637063" stroke="#5b6b7b" stroke-width="1.6"/>
+<line x1="682.3973688765008" y1="85.20526224699857" x2="657.6026311234992" y2="134.79473775300144" stroke="#5b6b7b" stroke-width="1.6"/>
+<line x1="702.7059584176222" y1="81.29418526010863" x2="767.2940415823778" y2="138.70581473989137" stroke="#5b6b7b" stroke-width="1.6"/>
+<line x1="650.0" y1="167.0" x2="650.0" y2="213.0" stroke="#5b6b7b" stroke-width="1.6"/>
+<line x1="772.3973688765008" y1="165.20526224699856" x2="747.6026311234992" y2="214.79473775300144" stroke="#5b6b7b" stroke-width="1.6"/>
+<line x1="787.6026311234992" y1="165.20526224699856" x2="812.3973688765008" y2="214.79473775300144" stroke="#5b6b7b" stroke-width="1.6"/>
+<line x1="820.0" y1="247.0" x2="820.0" y2="293.0" stroke="#5b6b7b" stroke-width="1.6"/>
+<circle cx="690" cy="70" r="17" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="690" y="75.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="560" cy="150" r="17" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="560" y="155.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">9</text>
+<circle cx="650" cy="150" r="17" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="650" y="155.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">7</text>
+<circle cx="780" cy="150" r="17" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="780" y="155.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">10</text>
+<circle cx="650" cy="230" r="17" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="650" y="235.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">18</text>
+<circle cx="740" cy="230" r="17" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="740" y="235.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">23</text>
+<circle cx="820" cy="230" r="17" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="820" y="235.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">20</text>
+<circle cx="820" cy="310" r="17" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="820" y="315.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">35</text>
+<text x="690" y="370" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">같은 차수끼리 잇고 자식은 하나까지만 잃으므로, 차수 d인 트리는</text>
+<text x="690" y="390" font-size="13" fill="#d9611c" text-anchor="middle" font-weight="normal">노드를 F(d+2)개 이상 가진다(피보나치 수)</text>
+</svg>

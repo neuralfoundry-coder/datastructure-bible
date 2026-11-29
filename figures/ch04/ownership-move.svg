@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" font-family="Pretendard, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1b3a6b"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs>
+<rect width="800" height="330" fill="#ffffff"/>
+<text x="200" y="28" font-size="17" font-weight="bold" fill="#1b3a6b" text-anchor="middle">(1) let a = Box::new(Node)</text>
+<text x="600" y="28" font-size="17" font-weight="bold" fill="#1b3a6b" text-anchor="middle">(2) let b = a; (이동)</text>
+<line x1="400" y1="10" x2="400" y2="320" stroke="#d5dde6" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="30" y="62" font-size="14" fill="#5b6b7b">스택</text>
+<text x="30" y="212" font-size="14" fill="#5b6b7b">힙</text>
+<rect x="30" y="72" width="340" height="100" rx="6" fill="#eef2f9"/>
+<rect x="30" y="222" width="340" height="90" rx="6" fill="#f4f8f6"/>
+<rect x="60" y="95" width="120" height="50" rx="4" fill="#ffffff" stroke="#1b3a6b" stroke-width="2"/>
+<text x="120" y="126" font-size="16" text-anchor="middle" fill="#1b3a6b">a: 주소</text>
+<rect x="150" y="240" width="160" height="55" rx="4" fill="#ffffff" stroke="#14a38b" stroke-width="2"/>
+<text x="230" y="273" font-size="16" text-anchor="middle" fill="#14a38b">Node { 7, None }</text>
+<path d="M120,145 C120,200 180,210 200,238" fill="none" stroke="#1b3a6b" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="250" y="190" font-size="13" fill="#1b3a6b">소유</text>
+<rect x="430" y="72" width="340" height="100" rx="6" fill="#eef2f9"/>
+<rect x="430" y="222" width="340" height="90" rx="6" fill="#f4f8f6"/>
+<rect x="460" y="95" width="120" height="50" rx="4" fill="#f3f3f3" stroke="#5b6b7b" stroke-width="2" stroke-dasharray="5 3"/>
+<text x="520" y="126" font-size="15" text-anchor="middle" fill="#5b6b7b">a: 무효</text>
+<rect x="620" y="95" width="120" height="50" rx="4" fill="#ffffff" stroke="#d9611c" stroke-width="2"/>
+<text x="680" y="126" font-size="16" text-anchor="middle" fill="#d9611c">b: 주소</text>
+<path d="M580,120 L615,120" stroke="#5b6b7b" stroke-width="1.6" marker-end="url(#g)" stroke-dasharray="4 3"/>
+<rect x="550" y="240" width="160" height="55" rx="4" fill="#ffffff" stroke="#14a38b" stroke-width="2"/>
+<text x="630" y="273" font-size="16" text-anchor="middle" fill="#14a38b">Node { 7, None }</text>
+<path d="M680,145 C680,200 650,210 640,238" fill="none" stroke="#d9611c" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="690" y="200" font-size="13" fill="#d9611c">새 소유자</text>
+<text x="470" y="200" font-size="13" fill="#5b6b7b">힙 데이터는 복사되지 않는다</text>
+</svg>

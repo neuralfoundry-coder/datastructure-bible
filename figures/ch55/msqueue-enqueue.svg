@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" font-family="Pretendard, sans-serif"><defs><marker id="a1b3a6b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b3a6b"/></marker><marker id="a14a38b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14a38b"/></marker><marker id="ad9611c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker><marker id="a2e86c1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e86c1"/></marker><marker id="ab7950b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b7950b"/></marker><marker id="a6c3483" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6c3483"/></marker><marker id="aeef2f9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#eef2f9"/></marker><marker id="a5b6b7b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs><rect width="900" height="380" fill="white"/><rect x="10" y="10" width="880" height="112" rx="6" fill="white" stroke="#5b6b7b" stroke-width="1"/>
+<text x="20" y="34" font-size="13" fill="#1b3a6b" text-anchor="start" font-weight="bold">(1) 시작: head=더미, tail=마지막 노드 B</text>
+<rect x="120" y="60" width="80" height="34" rx="6" fill="#f3f3f3" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="160.0" y="81.9" font-size="14" fill="#5b6b7b" text-anchor="middle" font-weight="normal">더미</text>
+<line x1="200" y1="77" x2="258" y2="77" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<rect x="260" y="60" width="80" height="34" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="300.0" y="81.9" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">A</text>
+<line x1="340" y1="77" x2="398" y2="77" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<rect x="400" y="60" width="80" height="34" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="440.0" y="81.9" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">B</text>
+<rect x="560" y="60" width="80" height="34" rx="6" fill="#e6f6f2" stroke="#14a38b" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="600.0" y="81.9" font-size="14" fill="#14a38b" text-anchor="middle" font-weight="normal">C</text>
+<text x="55" y="82" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">head</text>
+<line x1="80" y1="77" x2="118" y2="77" stroke="#5b6b7b" stroke-width="1.8" marker-end="url(#a5b6b7b)"/>
+<text x="540" y="114" font-size="13" fill="#d9611c" text-anchor="middle" font-weight="normal">tail</text>
+<path d="M528,110 L480,96" fill="none" stroke="#d9611c" stroke-width="1.8" marker-end="url(#ad9611c)"/>
+<rect x="10" y="132" width="880" height="112" rx="6" fill="white" stroke="#5b6b7b" stroke-width="1"/>
+<text x="20" y="156" font-size="13" fill="#1b3a6b" text-anchor="start" font-weight="bold">(2) 1단계 CAS: B.next = C (선형화 지점)</text>
+<rect x="120" y="182" width="80" height="34" rx="6" fill="#f3f3f3" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="160.0" y="203.9" font-size="14" fill="#5b6b7b" text-anchor="middle" font-weight="normal">더미</text>
+<line x1="200" y1="199" x2="258" y2="199" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<rect x="260" y="182" width="80" height="34" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="300.0" y="203.9" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">A</text>
+<line x1="340" y1="199" x2="398" y2="199" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<rect x="400" y="182" width="80" height="34" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="440.0" y="203.9" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">B</text>
+<rect x="560" y="182" width="80" height="34" rx="6" fill="#eef2f9" stroke="#14a38b" stroke-width="1.5"/>
+<text x="600.0" y="203.9" font-size="14" fill="#14a38b" text-anchor="middle" font-weight="normal">C</text>
+<line x1="480" y1="199" x2="558" y2="199" stroke="#14a38b" stroke-width="1.8" marker-end="url(#a14a38b)"/>
+<text x="55" y="204" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">head</text>
+<line x1="80" y1="199" x2="118" y2="199" stroke="#5b6b7b" stroke-width="1.8" marker-end="url(#a5b6b7b)"/>
+<text x="540" y="236" font-size="13" fill="#d9611c" text-anchor="middle" font-weight="normal">tail</text>
+<path d="M528,232 L480,218" fill="none" stroke="#d9611c" stroke-width="1.8" marker-end="url(#ad9611c)"/>
+<rect x="10" y="254" width="880" height="112" rx="6" fill="white" stroke="#5b6b7b" stroke-width="1"/>
+<text x="20" y="278" font-size="13" fill="#1b3a6b" text-anchor="start" font-weight="bold">(3) 2단계 CAS: tail = C (실패하면 다른 스레드가 도와줌)</text>
+<rect x="120" y="304" width="80" height="34" rx="6" fill="#f3f3f3" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="160.0" y="325.9" font-size="14" fill="#5b6b7b" text-anchor="middle" font-weight="normal">더미</text>
+<line x1="200" y1="321" x2="258" y2="321" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<rect x="260" y="304" width="80" height="34" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="300.0" y="325.9" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">A</text>
+<line x1="340" y1="321" x2="398" y2="321" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<rect x="400" y="304" width="80" height="34" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="440.0" y="325.9" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">B</text>
+<rect x="560" y="304" width="80" height="34" rx="6" fill="#eef2f9" stroke="#14a38b" stroke-width="1.5"/>
+<text x="600.0" y="325.9" font-size="14" fill="#14a38b" text-anchor="middle" font-weight="normal">C</text>
+<line x1="480" y1="321" x2="558" y2="321" stroke="#14a38b" stroke-width="1.8" marker-end="url(#a14a38b)"/>
+<text x="55" y="326" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">head</text>
+<line x1="80" y1="321" x2="118" y2="321" stroke="#5b6b7b" stroke-width="1.8" marker-end="url(#a5b6b7b)"/>
+<text x="700" y="358" font-size="13" fill="#d9611c" text-anchor="middle" font-weight="normal">tail</text>
+<path d="M688,354 L640,340" fill="none" stroke="#d9611c" stroke-width="1.8" marker-end="url(#ad9611c)"/></svg>

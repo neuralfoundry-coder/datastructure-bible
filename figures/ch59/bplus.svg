@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" font-family="Pretendard, sans-serif">
+<rect width="800" height="440" fill="#fff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#5b6b7b"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14a38b"/></marker></defs>
+<text x="400" y="26" text-anchor="middle" font-size="17" font-weight="bold" fill="#1b3a6b">B+트리 잎 분할 (노드당 최대 3키): 25 삽입</text>
+<g font-size="14">
+<text x="20" y="62" fill="#1b3a6b" font-weight="bold">전</text>
+<rect x="330" y="50" width="140" height="34" fill="#1b3a6b"/><text x="400" y="72" text-anchor="middle" fill="#fff">20 | 40</text>
+<rect x="60" y="140" width="170" height="34" fill="#eef2f9" stroke="#2e86c1"/><text x="145" y="162" text-anchor="middle" fill="#1b3a6b">5  10  15</text>
+<rect x="315" y="140" width="170" height="34" fill="#fde9dc" stroke="#d9611c" stroke-width="2"/><text x="400" y="162" text-anchor="middle" fill="#1b3a6b">20  22  30</text>
+<rect x="570" y="140" width="170" height="34" fill="#eef2f9" stroke="#2e86c1"/><text x="655" y="162" text-anchor="middle" fill="#1b3a6b">40  50</text>
+<line x1="350" y1="84" x2="160" y2="138" stroke="#5b6b7b" marker-end="url(#a)"/>
+<line x1="400" y1="84" x2="400" y2="138" stroke="#5b6b7b" marker-end="url(#a)"/>
+<line x1="450" y1="84" x2="640" y2="138" stroke="#5b6b7b" marker-end="url(#a)"/>
+<line x1="230" y1="157" x2="313" y2="157" stroke="#14a38b" stroke-width="2" marker-end="url(#g)"/>
+<line x1="485" y1="157" x2="568" y2="157" stroke="#14a38b" stroke-width="2" marker-end="url(#g)"/>
+<text x="400" y="196" text-anchor="middle" fill="#d9611c" font-size="13">25가 들어갈 잎이 꽉 참</text>
+
+<text x="20" y="242" fill="#1b3a6b" font-weight="bold">후</text>
+<rect x="300" y="230" width="200" height="34" fill="#1b3a6b"/><text x="400" y="252" text-anchor="middle" fill="#fff">20 | <tspan fill="#f5b041">25</tspan> | 40</text>
+<rect x="20" y="330" width="150" height="34" fill="#eef2f9" stroke="#2e86c1"/><text x="95" y="352" text-anchor="middle" fill="#1b3a6b">5  10  15</text>
+<rect x="215" y="330" width="150" height="34" fill="#eef2f9" stroke="#d9611c" stroke-width="2"/><text x="290" y="352" text-anchor="middle" fill="#1b3a6b">20  22</text>
+<rect x="410" y="330" width="150" height="34" fill="#eef2f9" stroke="#d9611c" stroke-width="2"/><text x="485" y="352" text-anchor="middle" fill="#1b3a6b">25  30</text>
+<rect x="605" y="330" width="150" height="34" fill="#eef2f9" stroke="#2e86c1"/><text x="680" y="352" text-anchor="middle" fill="#1b3a6b">40  50</text>
+<line x1="320" y1="264" x2="100" y2="328" stroke="#5b6b7b" marker-end="url(#a)"/>
+<line x1="370" y1="264" x2="290" y2="328" stroke="#5b6b7b" marker-end="url(#a)"/>
+<line x1="430" y1="264" x2="485" y2="328" stroke="#5b6b7b" marker-end="url(#a)"/>
+<line x1="480" y1="264" x2="670" y2="328" stroke="#5b6b7b" marker-end="url(#a)"/>
+<line x1="170" y1="347" x2="213" y2="347" stroke="#14a38b" stroke-width="2" marker-end="url(#g)"/>
+<line x1="365" y1="347" x2="408" y2="347" stroke="#14a38b" stroke-width="2" marker-end="url(#g)"/>
+<line x1="560" y1="347" x2="603" y2="347" stroke="#14a38b" stroke-width="2" marker-end="url(#g)"/>
+<text x="400" y="400" text-anchor="middle" fill="#5b6b7b" font-size="13">오른쪽 잎의 첫 키 25가 부모로 복사된다(값은 잎에만). 초록 화살표는 범위 검색용 잎 연결</text>
+<text x="400" y="422" text-anchor="middle" fill="#5b6b7b" font-size="13">부모도 넘치면 가운데 키가 올라가며 분할이 위로 번지고, 뿌리가 쪼개지면 높이가 1 는다</text>
+</g>
+</svg>

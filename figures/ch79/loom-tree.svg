@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" font-family="Pretendard, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs>
+<rect width="800" height="430" fill="#fff"/>
+<text x="400" y="26" text-anchor="middle" font-size="18" font-weight="bold" fill="#1b3a6b">loom이 탐색하는 실행 순서 나무 (스레드마다 원자 연산 2개)</text>
+<text x="400" y="50" text-anchor="middle" font-size="13" fill="#5b6b7b">A1 = A가 len 읽기, A2 = A가 len+1 쓰기 / B1, B2도 같다 (load 뒤 store, 즉 fetch_add가 아닌 코드)</text>
+<g stroke="#5b6b7b" stroke-width="1.5" fill="none">
+<line x1="400" y1="88" x2="220" y2="140"/><line x1="400" y1="88" x2="580" y2="140"/>
+<line x1="220" y1="160" x2="120" y2="210"/><line x1="220" y1="160" x2="320" y2="210"/>
+<line x1="580" y1="160" x2="520" y2="210"/><line x1="580" y1="160" x2="680" y2="210"/>
+<line x1="120" y1="230" x2="120" y2="280"/><line x1="320" y1="230" x2="270" y2="280"/><line x1="320" y1="230" x2="370" y2="280"/>
+<line x1="520" y1="230" x2="470" y2="280"/><line x1="520" y1="230" x2="570" y2="280"/><line x1="680" y1="230" x2="680" y2="280"/>
+</g>
+<g font-size="13" text-anchor="middle">
+<circle cx="400" cy="78" r="14" fill="#1b3a6b"/><text x="400" y="83" fill="#fff">시작</text>
+<rect x="195" y="140" width="50" height="22" rx="4" fill="#2e86c1"/><text x="220" y="156" fill="#fff">A1</text>
+<rect x="555" y="140" width="50" height="22" rx="4" fill="#b7950b"/><text x="580" y="156" fill="#fff">B1</text>
+<rect x="95" y="210" width="50" height="22" rx="4" fill="#2e86c1"/><text x="120" y="226" fill="#fff">A2</text>
+<rect x="295" y="210" width="50" height="22" rx="4" fill="#b7950b"/><text x="320" y="226" fill="#fff">B1</text>
+<rect x="495" y="210" width="50" height="22" rx="4" fill="#2e86c1"/><text x="520" y="226" fill="#fff">A1</text>
+<rect x="655" y="210" width="50" height="22" rx="4" fill="#b7950b"/><text x="680" y="226" fill="#fff">B2</text>
+</g>
+<g font-size="12" text-anchor="middle">
+<rect x="85" y="280" width="70" height="40" rx="4" fill="#14a38b"/><text x="120" y="297" fill="#fff">B1 B2</text><text x="120" y="313" fill="#fff">len=2</text>
+<rect x="235" y="280" width="70" height="40" rx="4" fill="#d9611c"/><text x="270" y="297" fill="#fff">A2 B2</text><text x="270" y="313" fill="#fff">len=1</text>
+<rect x="335" y="280" width="70" height="40" rx="4" fill="#d9611c"/><text x="370" y="297" fill="#fff">B2 A2</text><text x="370" y="313" fill="#fff">len=1</text>
+<rect x="435" y="280" width="70" height="40" rx="4" fill="#d9611c"/><text x="470" y="297" fill="#fff">A2 B2</text><text x="470" y="313" fill="#fff">len=1</text>
+<rect x="535" y="280" width="70" height="40" rx="4" fill="#d9611c"/><text x="570" y="297" fill="#fff">B2 A2</text><text x="570" y="313" fill="#fff">len=1</text>
+<rect x="645" y="280" width="70" height="40" rx="4" fill="#14a38b"/><text x="680" y="297" fill="#fff">A1 A2</text><text x="680" y="313" fill="#fff">len=2</text>
+</g>
+<rect x="60" y="345" width="680" height="70" rx="6" fill="#eef2f9"/>
+<text x="400" y="370" text-anchor="middle" font-size="14" fill="#1b3a6b">서로 다른 순서는 4!/(2!·2!) = 6가지. 그중 4가지(주황)가 갱신 하나를 잃는다.</text>
+<text x="400" y="395" text-anchor="middle" font-size="14" fill="#1b3a6b">무작위 스트레스 테스트는 운에 맡기지만, loom은 6가지를 모두 돌려 반드시 찾는다.</text>
+</svg>

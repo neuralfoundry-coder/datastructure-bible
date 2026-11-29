@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs>
+<rect width="900" height="470" fill="white"/>
+<text x="450" y="28" font-size="17" fill="#1b3a6b" text-anchor="middle" font-weight="bold">해시 링: 노드 D를 더하면 한 구간의 키만 옮겨진다</text>
+<circle cx="220" cy="225" r="140" fill="none" stroke="#5b6b7b" stroke-width="2" fill-opacity="1"/>
+<text x="220" y="230" font-size="15" fill="#1b3a6b" text-anchor="middle" font-weight="bold">노드 A, B, C</text>
+<circle cx="220.0" cy="85.0" r="16" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1.5" fill-opacity="1"/>
+<text x="220.0" y="90.0" font-size="13" fill="white" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="341.24355652982143" cy="295.0" r="16" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5" fill-opacity="1"/>
+<text x="341.24355652982143" y="300.0" font-size="13" fill="white" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="98.75644347017858" cy="295.0" r="16" fill="#6c3483" stroke="#6c3483" stroke-width="1.5" fill-opacity="1"/>
+<text x="98.75644347017858" y="300.0" font-size="13" fill="white" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="341.24355652982143" cy="155.0" r="7" fill="white" stroke="#2e86c1" stroke-width="2.5" fill-opacity="1"/>
+<text x="365.4922678357857" y="145.0" font-size="12" fill="#2e86c1" text-anchor="middle" font-weight="normal">k1</text>
+<circle cx="357.8730854217091" cy="249.31074487337025" r="7" fill="white" stroke="#2e86c1" stroke-width="2.5" fill-opacity="1"/>
+<text x="385.447702506051" y="258.1728938480443" font-size="12" fill="#2e86c1" text-anchor="middle" font-weight="normal">k2</text>
+<circle cx="244.31074487337025" cy="362.8730854217091" r="7" fill="white" stroke="#6c3483" stroke-width="2.5" fill-opacity="1"/>
+<text x="249.1728938480443" y="394.447702506051" font-size="12" fill="#6c3483" text-anchor="middle" font-weight="normal">k3</text>
+<circle cx="172.11717993440638" cy="356.5569669100272" r="7" fill="white" stroke="#6c3483" stroke-width="2.5" fill-opacity="1"/>
+<text x="162.54061592128767" y="386.8683602920326" font-size="12" fill="#6c3483" text-anchor="middle" font-weight="normal">k4</text>
+<circle cx="98.7564434701786" cy="155.0" r="7" fill="white" stroke="#1b3a6b" stroke-width="2.5" fill-opacity="1"/>
+<text x="74.5077321642143" y="145.0" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="normal">k5</text>
+<path d="M239.10129954336236,116.67114716865711 A110,110 0 0 1 290.7066370655193,140.73511125691243" stroke="#5b6b7b" stroke-width="1.5" fill="none" marker-end="url(#ar)"/>
+<circle cx="680" cy="225" r="140" fill="none" stroke="#5b6b7b" stroke-width="2" fill-opacity="1"/>
+<text x="680" y="230" font-size="15" fill="#1b3a6b" text-anchor="middle" font-weight="bold">D 추가 후</text>
+<circle cx="680.0" cy="85.0" r="16" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1.5" fill-opacity="1"/>
+<text x="680.0" y="90.0" font-size="13" fill="white" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="801.2435565298214" cy="295.0" r="16" fill="#2e86c1" stroke="#2e86c1" stroke-width="1.5" fill-opacity="1"/>
+<text x="801.2435565298214" y="300.0" font-size="13" fill="white" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="558.7564434701786" cy="295.0" r="16" fill="#6c3483" stroke="#6c3483" stroke-width="1.5" fill-opacity="1"/>
+<text x="558.7564434701786" y="300.0" font-size="13" fill="white" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="680.0" cy="365.0" r="16" fill="#d9611c" stroke="#d9611c" stroke-width="1.5" fill-opacity="1"/>
+<text x="680.0" y="370.0" font-size="13" fill="white" text-anchor="middle" font-weight="bold">D</text>
+<circle cx="801.2435565298214" cy="155.0" r="7" fill="white" stroke="#2e86c1" stroke-width="2.5" fill-opacity="1"/>
+<text x="825.4922678357857" y="145.0" font-size="12" fill="#2e86c1" text-anchor="middle" font-weight="normal">k1</text>
+<circle cx="817.8730854217091" cy="249.31074487337025" r="7" fill="white" stroke="#2e86c1" stroke-width="2.5" fill-opacity="1"/>
+<text x="845.447702506051" y="258.1728938480443" font-size="12" fill="#2e86c1" text-anchor="middle" font-weight="normal">k2</text>
+<circle cx="704.3107448733703" cy="362.8730854217091" r="7" fill="white" stroke="#d9611c" stroke-width="2.5" fill-opacity="1"/>
+<text x="709.1728938480443" y="394.447702506051" font-size="12" fill="#d9611c" text-anchor="middle" font-weight="normal">k3</text>
+<circle cx="632.1171799344064" cy="356.5569669100272" r="7" fill="white" stroke="#6c3483" stroke-width="2.5" fill-opacity="1"/>
+<text x="622.5406159212877" y="386.8683602920326" font-size="12" fill="#6c3483" text-anchor="middle" font-weight="normal">k4</text>
+<circle cx="558.7564434701786" cy="155.0" r="7" fill="white" stroke="#1b3a6b" stroke-width="2.5" fill-opacity="1"/>
+<text x="534.5077321642143" y="145.0" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="normal">k5</text>
+<path d="M699.1012995433623,116.67114716865711 A110,110 0 0 1 750.7066370655193,140.73511125691243" stroke="#5b6b7b" stroke-width="1.5" fill="none" marker-end="url(#ar)"/>
+<text x="450" y="452" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">키는 시계 방향으로 처음 만나는 노드에 간다. D가 B와 C 사이에 들어오면 (B, D] 구간의 k3만 C에서 D로 옮겨진다.</text>
+</svg>

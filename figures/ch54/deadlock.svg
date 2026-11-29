@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 380" font-family="Pretendard, sans-serif"><defs><marker id="aP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1b3a6b"/></marker><marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14a38b"/></marker><marker id="aO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker><marker id="aB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e86c1"/></marker><marker id="aY" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b7950b"/></marker><marker id="aV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6c3483"/></marker><marker id="aL" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#eef2f9"/></marker><marker id="aK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs><rect width="880" height="380" fill="white"/><text x="440" y="30" font-size="17" fill="#1b3a6b" text-anchor="middle" font-weight="bold">교착: 두 스레드가 락을 반대 순서로 잡을 때</text>
+<circle cx="160" cy="190" r="55" fill="#eef2f9" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="160" y="194.9" font-size="14" fill="#1b3a6b" text-anchor="middle">스레드 1</text>
+<circle cx="400" cy="190" r="55" fill="#eef2f9" stroke="#d9611c" stroke-width="1.5"/>
+<text x="400" y="194.9" font-size="14" fill="#1b3a6b" text-anchor="middle">스레드 2</text>
+<rect x="220" y="80" width="120" height="44" rx="6" fill="#d5f2ec" stroke="#14a38b" stroke-width="1.5"/>
+<text x="280.0" y="107.25" font-size="15" fill="#1b3a6b" text-anchor="middle">조각 A</text>
+<rect x="220" y="256" width="120" height="44" rx="6" fill="#d5f2ec" stroke="#14a38b" stroke-width="1.5"/>
+<text x="280.0" y="283.25" font-size="15" fill="#1b3a6b" text-anchor="middle">조각 B</text>
+<line x1="195" y1="148" x2="225" y2="124" stroke="#2e86c1" stroke-width="1.6" marker-end="url(#aB)"/>
+<text x="150" y="120" font-size="13" fill="#2e86c1" text-anchor="middle">쥠</text>
+<line x1="365" y1="148" x2="335" y2="124" stroke="#d9611c" stroke-width="1.6" marker-end="url(#aO)" stroke-dasharray="5,4"/>
+<text x="400" y="120" font-size="13" fill="#d9611c" text-anchor="middle">기다림</text>
+<line x1="365" y1="232" x2="335" y2="256" stroke="#d9611c" stroke-width="1.6" marker-end="url(#aO)"/>
+<text x="400" y="282" font-size="13" fill="#d9611c" text-anchor="middle">쥠</text>
+<line x1="195" y1="232" x2="225" y2="256" stroke="#2e86c1" stroke-width="1.6" marker-end="url(#aB)" stroke-dasharray="5,4"/>
+<text x="140" y="282" font-size="13" fill="#2e86c1" text-anchor="middle">기다림</text>
+<text x="280" y="345" font-size="14" fill="#5b6b7b" text-anchor="middle">원형 대기: 1은 B를, 2는 A를 영원히 기다린다</text>
+<rect x="520" y="90" width="330" height="220" rx="6" fill="#fff" stroke="#14a38b" stroke-width="1.5"/>
+<text x="685" y="120" font-size="16" fill="#14a38b" text-anchor="middle" font-weight="bold">해법: 전역 순서로 잡기</text>
+<text x="540" y="160" font-size="14" fill="#1b3a6b" text-anchor="start">1) 두 조각 번호를 정렬한다</text>
+<text x="540" y="190" font-size="14" fill="#1b3a6b" text-anchor="start">2) 작은 번호부터 잡는다</text>
+<text x="540" y="220" font-size="14" fill="#1b3a6b" text-anchor="start">3) 같은 조각이면 한 번만 잡는다</text>
+<text x="540" y="260" font-size="13" fill="#5b6b7b" text-anchor="start">모든 스레드가 A 다음 B 순서이므로</text>
+<text x="540" y="284" font-size="13" fill="#5b6b7b" text-anchor="start">원형 대기가 생길 수 없다</text></svg>

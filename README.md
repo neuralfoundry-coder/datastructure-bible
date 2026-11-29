@@ -3,7 +3,7 @@
 > 배열에서 벡터 색인까지, Rust로 구현하는 데이터 구조의 모든 것
 
 - 지은이: **neuralfoundry-coder** ([YATAV](https://www.yatavai.com/) CPO)
-- 분량: 2,000쪽 이상 (17부 80장 + 부록 A–E)
+- 분량: 2,752쪽 (17부 80장 + 부록 A–E, Rust crate 80개)
 - 조판: [Typst](https://typst.app), 본문 Pretendard
 - 예제: `code/crates/` 아래 장별 Rust crate (`cargo test`로 검증)
 - 자매편: [알고리즘 바이블](https://github.com/neuralfoundry-coder/algorithm-bible)

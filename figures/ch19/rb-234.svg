@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 330" font-family="Pretendard, sans-serif"><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs><rect width="820" height="330" fill="white"/><text x="410" y="24" font-size="15" fill="#1b3a6b" text-anchor="middle" font-weight="bold">2-3-4 트리 노드와 레드–블랙 묶음의 대응</text>
+<rect x="87.0" y="50" width="46" height="36" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="110.0" y="74" font-size="16" fill="#1b3a6b" text-anchor="middle" font-weight="bold">B</text>
+<text x="110" y="110" font-size="14" fill="#5b6b7b" text-anchor="middle" font-weight="normal">2-노드</text>
+<line x1="110" y1="125" x2="110" y2="150" stroke="#5b6b7b" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="284.0" y="50" width="92" height="36" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="307.0" y="74" font-size="16" fill="#1b3a6b" text-anchor="middle" font-weight="bold">A</text>
+<text x="353.0" y="74" font-size="16" fill="#1b3a6b" text-anchor="middle" font-weight="bold">B</text>
+<text x="330" y="110" font-size="14" fill="#5b6b7b" text-anchor="middle" font-weight="normal">3-노드</text>
+<line x1="330" y1="125" x2="330" y2="150" stroke="#5b6b7b" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="551.0" y="50" width="138" height="36" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="574.0" y="74" font-size="16" fill="#1b3a6b" text-anchor="middle" font-weight="bold">A</text>
+<text x="620.0" y="74" font-size="16" fill="#1b3a6b" text-anchor="middle" font-weight="bold">B</text>
+<text x="666.0" y="74" font-size="16" fill="#1b3a6b" text-anchor="middle" font-weight="bold">C</text>
+<text x="620" y="110" font-size="14" fill="#5b6b7b" text-anchor="middle" font-weight="normal">4-노드</text>
+<line x1="620" y1="125" x2="620" y2="150" stroke="#5b6b7b" stroke-width="2" marker-end="url(#ar)"/>
+<circle cx="110" cy="185" r="17" fill="#222831" stroke="white" stroke-width="1.5"/>
+<text x="110" y="190.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="260" cy="185" r="17" fill="#222831" stroke="white" stroke-width="1.5"/>
+<text x="260" y="190.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">B</text>
+<line x1="250.5700966641711" y1="199.14485500374334" x2="229.4299033358289" y2="230.85514499625666" stroke="#c0392b" stroke-width="3"/>
+<circle cx="220" cy="245" r="17" fill="#c0392b" stroke="white" stroke-width="1.5"/>
+<text x="220" y="250.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">A</text>
+<text x="330" y="195" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">또는</text>
+<circle cx="400" cy="185" r="17" fill="#222831" stroke="white" stroke-width="1.5"/>
+<text x="400" y="190.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">A</text>
+<line x1="409.4299033358289" y1="199.14485500374334" x2="430.5700966641711" y2="230.85514499625666" stroke="#c0392b" stroke-width="3"/>
+<circle cx="440" cy="245" r="17" fill="#c0392b" stroke="white" stroke-width="1.5"/>
+<text x="440" y="250.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="620" cy="185" r="17" fill="#222831" stroke="white" stroke-width="1.5"/>
+<text x="620" y="190.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">B</text>
+<line x1="609.1168652057038" y1="198.05976175315539" x2="580.8831347942962" y2="231.94023824684461" stroke="#c0392b" stroke-width="3"/>
+<circle cx="570" cy="245" r="17" fill="#c0392b" stroke="white" stroke-width="1.5"/>
+<text x="570" y="250.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">A</text>
+<line x1="630.8831347942962" y1="198.05976175315539" x2="659.1168652057038" y2="231.94023824684461" stroke="#c0392b" stroke-width="3"/>
+<circle cx="670" cy="245" r="17" fill="#c0392b" stroke="white" stroke-width="1.5"/>
+<text x="670" y="250.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">C</text>
+<text x="330" y="295" font-size="13" fill="#d9611c" text-anchor="middle" font-weight="normal">좌편향 RB(LLRB)는 왼쪽 모양만 허용한다</text>
+<text x="620" y="295" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">검은 노드 하나 + 빨간 자식 둘</text></svg>

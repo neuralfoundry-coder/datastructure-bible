@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 330" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker></defs>
+<rect width="820" height="330" fill="white"/>
+<line x1="40" y1="200" x2="790" y2="200" stroke="#5b6b7b" stroke-width="2"  marker-end="url(#ar)"/>
+<text x="780" y="225" text-anchor="middle" font-size="12" fill="#5b6b7b" font-weight="normal">실제 시각</text>
+<rect x="90" y="106" width="120" height="28" rx="4" fill="#eef2f9" stroke="#2e86c1" stroke-width="2"/>
+<line x1="150" y1="102" x2="150" y2="138" stroke="#2e86c1" stroke-dasharray="3,3"/><text x="150" y="98" text-anchor="middle" font-size="12" fill="#2e86c1" font-weight="bold">now() @ 시작: [e, l]</text>
+<text x="210" y="100" text-anchor="middle" font-size="12" fill="#1b3a6b" font-weight="normal"></text>
+<line x1="210" y1="60" x2="210" y2="200" stroke="#d9611c" stroke-width="2.5"/><text x="210" y="52" text-anchor="middle" font-size="13" fill="#d9611c" font-weight="bold">s = now().latest</text>
+<rect x="270" y="146" width="120" height="28" rx="4" fill="#eef2f9" stroke="#14a38b" stroke-width="2"/>
+<line x1="330" y1="142" x2="330" y2="178" stroke="#14a38b" stroke-dasharray="3,3"/><text x="330" y="138" text-anchor="middle" font-size="12" fill="#14a38b" font-weight="bold"></text>
+<text x="330" y="140" text-anchor="middle" font-size="12" fill="#14a38b" font-weight="bold">아직 earliest 이하 s : 대기</text>
+<rect x="420" y="106" width="120" height="28" rx="4" fill="#eef2f9" stroke="#14a38b" stroke-width="2"/>
+<line x1="480" y1="102" x2="480" y2="138" stroke="#14a38b" stroke-dasharray="3,3"/><text x="480" y="98" text-anchor="middle" font-size="12" fill="#14a38b" font-weight="bold">now().earliest &gt; s</text>
+<line x1="420" y1="100" x2="420" y2="215" stroke="#14a38b" stroke-width="2.5"/><line x1="150" y1="245" x2="420" y2="245" stroke="#6c3483" stroke-width="2" marker-start="url(#ar)" marker-end="url(#ar)"/><text x="285" y="268" text-anchor="middle" font-size="13" fill="#6c3483" font-weight="bold">커밋 대기 약  2ε (실제로는 잠금 유지·복제와 겹친다)</text>
+<rect x="560" y="240" width="220" height="60" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="2"/>
+<text x="670" y="265" text-anchor="middle" font-size="13" fill="#1b3a6b" font-weight="bold">응답·잠금 해제</text>
+<text x="670" y="287" text-anchor="middle" font-size="12" fill="#5b6b7b" font-weight="normal">이 시점엔 모두에게 s가 과거</text>
+<line x1="420" y1="230" x2="558" y2="262" stroke="#5b6b7b" stroke-width="2"  marker-end="url(#ar)"/>
+<text x="410" y="30" text-anchor="middle" font-size="15" fill="#1b3a6b" font-weight="bold">스패너 커밋 대기: 타임스탬프 s 가 확실히 과거가 될 때까지 기다린다</text>
+</svg>

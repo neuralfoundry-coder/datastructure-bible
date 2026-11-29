@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" font-family="Pretendard, sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="380" fill="#ffffff"/>
+  <text x="400" y="28" font-size="18" text-anchor="middle" fill="#1b3a6b" font-weight="bold">경로 복사: a[2] += 3 을 적용해 버전 1을 만든다</text>
+  <!-- version 0 tree -->
+  <text x="60" y="70" font-size="15" fill="#1b3a6b" font-weight="bold">버전 0 루트</text>
+  <g stroke="#5b6b7b" stroke-width="1.6" fill="none">
+    <line x1="250" y1="95" x2="150" y2="165"/>
+    <line x1="250" y1="95" x2="350" y2="165"/>
+    <line x1="150" y1="185" x2="100" y2="255"/>
+    <line x1="150" y1="185" x2="200" y2="255"/>
+    <line x1="350" y1="185" x2="300" y2="255"/>
+    <line x1="350" y1="185" x2="400" y2="255"/>
+  </g>
+  <g font-size="14" text-anchor="middle">
+    <rect x="215" y="75" width="70" height="36" rx="6" fill="#eef2f9" stroke="#1b3a6b"/><text x="250" y="90" fill="#1b3a6b">[0,4)</text><text x="250" y="106" fill="#1b3a6b">합 10</text>
+    <rect x="115" y="160" width="70" height="36" rx="6" fill="#eef2f9" stroke="#1b3a6b"/><text x="150" y="175" fill="#1b3a6b">[0,2)</text><text x="150" y="191" fill="#1b3a6b">합 3</text>
+    <rect x="315" y="160" width="70" height="36" rx="6" fill="#eef2f9" stroke="#1b3a6b"/><text x="350" y="175" fill="#1b3a6b">[2,4)</text><text x="350" y="191" fill="#1b3a6b">합 7</text>
+    <rect x="70" y="250" width="60" height="36" rx="6" fill="#eef2f9" stroke="#1b3a6b"/><text x="100" y="265">a0</text><text x="100" y="281">1</text>
+    <rect x="170" y="250" width="60" height="36" rx="6" fill="#eef2f9" stroke="#1b3a6b"/><text x="200" y="265">a1</text><text x="200" y="281">2</text>
+    <rect x="270" y="250" width="60" height="36" rx="6" fill="#eef2f9" stroke="#1b3a6b"/><text x="300" y="265">a2</text><text x="300" y="281">3</text>
+    <rect x="370" y="250" width="60" height="36" rx="6" fill="#eef2f9" stroke="#1b3a6b"/><text x="400" y="265">a3</text><text x="400" y="281">4</text>
+  </g>
+  <!-- version 1 new nodes -->
+  <text x="610" y="70" font-size="15" fill="#d9611c" font-weight="bold">버전 1 루트</text>
+  <g stroke="#d9611c" stroke-width="2" fill="none">
+    <line x1="560" y1="95" x2="480" y2="165"/>
+    <path d="M530,100 C400,120 230,130 185,165" stroke-dasharray="6 4" marker-end="url(#ag)"/>
+    <line x1="480" y1="185" x2="480" y2="255"/>
+    <path d="M460,190 C440,220 425,240 425,252" stroke-dasharray="6 4" marker-end="url(#ag)"/>
+  </g>
+  <g font-size="14" text-anchor="middle">
+    <rect x="525" y="75" width="70" height="36" rx="6" fill="#fdebd9" stroke="#d9611c" stroke-width="2"/><text x="560" y="90" fill="#d9611c">[0,4)</text><text x="560" y="106" fill="#d9611c">합 13</text>
+    <rect x="445" y="160" width="70" height="36" rx="6" fill="#fdebd9" stroke="#d9611c" stroke-width="2"/><text x="480" y="175" fill="#d9611c">[2,4)</text><text x="480" y="191" fill="#d9611c">합 10</text>
+    <rect x="450" y="250" width="60" height="36" rx="6" fill="#fdebd9" stroke="#d9611c" stroke-width="2"/><text x="480" y="265" fill="#d9611c">a2</text><text x="480" y="281" fill="#d9611c">6</text>
+  </g>
+  <g font-size="14" fill="#5b6b7b">
+    <text x="560" y="230">점선: 바뀌지 않은</text>
+    <text x="560" y="250">자식을 그대로 공유</text>
+    <text x="560" y="290">새 노드 = 높이 + 1 = 3개</text>
+  </g>
+  <rect x="60" y="320" width="680" height="40" rx="6" fill="#eef2f9"/>
+  <text x="400" y="345" font-size="15" text-anchor="middle" fill="#1b3a6b">버전 0의 노드는 하나도 바뀌지 않는다. 두 루트 모두 언제든 질의할 수 있다.</text>
+</svg>

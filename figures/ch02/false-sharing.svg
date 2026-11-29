@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" font-family="Pretendard, sans-serif">
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker></defs>
+<rect width="800" height="380" fill="#ffffff"/>
+<text x="400" y="26" text-anchor="middle" font-size="17" font-weight="bold" fill="#1b3a6b">거짓 공유: 다른 변수, 같은 캐시 라인</text>
+<g font-size="14" text-anchor="middle">
+<rect x="60" y="50" width="160" height="50" rx="6" fill="#2e86c1"/><text x="140" y="80" fill="#fff">코어 0: x += 1</text>
+<rect x="580" y="50" width="160" height="50" rx="6" fill="#6c3483"/><text x="660" y="80" fill="#fff">코어 1: y += 1</text>
+</g>
+<text x="400" y="205" text-anchor="middle" font-size="13" fill="#5b6b7b">(가) 나란히 선언: 64바이트 라인 하나</text>
+<rect x="160" y="145" width="480" height="40" fill="#eef2f9" stroke="#1b3a6b"/>
+<rect x="160" y="145" width="60" height="40" fill="#2e86c1" fill-opacity="0.6"/><text x="190" y="170" text-anchor="middle" font-size="13">x</text>
+<rect x="220" y="145" width="60" height="40" fill="#6c3483" fill-opacity="0.6"/><text x="250" y="170" text-anchor="middle" font-size="13">y</text>
+<path d="M140,100 C140,130 170,135 185,143" fill="none" stroke="#d9611c" stroke-width="2" marker-end="url(#a)"/>
+<path d="M660,100 C660,130 280,130 255,143" fill="none" stroke="#d9611c" stroke-width="2" marker-end="url(#a)"/>
+<text x="460" y="172" font-size="13" fill="#d9611c">쓸 때마다 라인 소유권이 왔다 갔다</text>
+<text x="400" y="238" text-anchor="middle" font-size="13" fill="#5b6b7b">(나) CachePadded: 서로 다른 라인</text>
+<rect x="60" y="245" width="320" height="40" fill="#eef2f9" stroke="#1b3a6b"/><rect x="60" y="245" width="60" height="40" fill="#2e86c1" fill-opacity="0.6"/><text x="90" y="270" text-anchor="middle" font-size="13">x</text><text x="250" y="270" text-anchor="middle" font-size="12" fill="#5b6b7b">패딩</text>
+<rect x="420" y="245" width="320" height="40" fill="#eef2f9" stroke="#1b3a6b"/><rect x="420" y="245" width="60" height="40" fill="#6c3483" fill-opacity="0.6"/><text x="450" y="270" text-anchor="middle" font-size="13">y</text><text x="610" y="270" text-anchor="middle" font-size="12" fill="#5b6b7b">패딩</text>
+<rect x="40" y="310" width="720" height="50" rx="6" fill="#eef2f9"/>
+<text x="400" y="332" text-anchor="middle" font-size="13" fill="#1b3a6b">캐시 일관성 프로토콜은 라인 단위로 동작한다. 논리적으로 독립인 두 변수도</text>
+<text x="400" y="350" text-anchor="middle" font-size="13" fill="#1b3a6b">같은 라인에 있으면 서로의 쓰기가 상대 캐시를 무효화한다.</text>
+</svg>

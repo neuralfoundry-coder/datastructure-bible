@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs>
+<rect width="880" height="420" fill="#ffffff"/>
+<text x="440" y="24" font-size="15" fill="#1b3a6b" text-anchor="middle" font-weight="bold">이항 트리 B0 … B3: Bk = 뿌리가 같은 B(k-1) 두 개를 이은 것, 노드 2^k개</text>
+<circle cx="60" cy="70" r="9" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="60" y="75.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold"></text>
+<text x="60" y="115" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">B0</text>
+<circle cx="120" cy="70" r="9" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="120" y="75.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold"></text>
+<line x1="120" y1="79" x2="120" y2="106" stroke="#5b6b7b" stroke-width="1.6"/>
+<circle cx="120" cy="115" r="9" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="120" y="120.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold"></text>
+<text x="130" y="160" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">B1</text>
+<circle cx="200" cy="70" r="9" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="200" y="75.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold"></text>
+<line x1="200" y1="79" x2="200" y2="106" stroke="#5b6b7b" stroke-width="1.6"/>
+<circle cx="200" cy="115" r="9" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="200" y="120.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold"></text>
+<line x1="200" y1="124" x2="200" y2="151" stroke="#5b6b7b" stroke-width="1.6"/>
+<circle cx="200" cy="160" r="9" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="200" y="165.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold"></text>
+<line x1="200" y1="79" x2="244" y2="106" stroke="#5b6b7b" stroke-width="1.6"/>
+<circle cx="244" cy="115" r="9" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="244" y="120.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold"></text>
+<text x="230" y="205" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">B2</text>
+<circle cx="330" cy="70" r="9" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="330" y="75.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold"></text>
+<line x1="330" y1="79" x2="330" y2="106" stroke="#5b6b7b" stroke-width="1.6"/>
+<circle cx="330" cy="115" r="9" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="330" y="120.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold"></text>
+<line x1="330" y1="124" x2="330" y2="151" stroke="#5b6b7b" stroke-width="1.6"/>
+<circle cx="330" cy="160" r="9" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="330" y="165.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold"></text>
+<line x1="330" y1="169" x2="330" y2="196" stroke="#5b6b7b" stroke-width="1.6"/>
+<circle cx="330" cy="205" r="9" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="330" y="210.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold"></text>
+<line x1="330" y1="124" x2="374" y2="151" stroke="#5b6b7b" stroke-width="1.6"/>
+<circle cx="374" cy="160" r="9" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="374" y="165.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold"></text>
+<line x1="330" y1="79" x2="418" y2="106" stroke="#5b6b7b" stroke-width="1.6"/>
+<circle cx="418" cy="115" r="9" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="418" y="120.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold"></text>
+<line x1="418" y1="124" x2="418" y2="151" stroke="#5b6b7b" stroke-width="1.6"/>
+<circle cx="418" cy="160" r="9" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="418" y="165.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold"></text>
+<line x1="330" y1="79" x2="462" y2="106" stroke="#5b6b7b" stroke-width="1.6"/>
+<circle cx="462" cy="115" r="9" fill="#1b3a6b" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="462" y="120.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold"></text>
+<text x="400" y="250" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">B3</text>
+<text x="660" y="70" font-size="14" fill="#1b3a6b" text-anchor="start" font-weight="bold">Bk의 성질</text>
+<text x="660" y="95" font-size="13" fill="#5b6b7b" text-anchor="start" font-weight="normal">• 노드 수 2^k, 높이 k</text>
+<text x="660" y="117" font-size="13" fill="#5b6b7b" text-anchor="start" font-weight="normal">• 뿌리의 차수(자식 수) k</text>
+<text x="660" y="139" font-size="13" fill="#5b6b7b" text-anchor="start" font-weight="normal">• 깊이 d에 있는 노드 수 C(k, d)</text>
+<text x="660" y="161" font-size="13" fill="#5b6b7b" text-anchor="start" font-weight="normal">• 뿌리의 자식은 B(k-1), …, B1, B0</text>
+<line x1="20" y1="285" x2="860" y2="285" stroke="#eef2f9" stroke-width="2"/>
+<text x="440" y="310" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">n = 13 = 1101(2) 인 이항 힙: B3 + B2 + B0, 뿌리 리스트를 차수순으로</text>
+<rect x="200" y="330" width="110" height="36" rx="4" fill="#14a38b" stroke="#14a38b" stroke-width="1.4"/>
+<text x="255" y="354" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">B0: 비트 1</text>
+<rect x="330" y="330" width="110" height="36" rx="4" fill="#ffffff" stroke="#5b6b7b" stroke-width="1.4"/>
+<text x="385" y="354" font-size="14" fill="#5b6b7b" text-anchor="middle" font-weight="bold">B1: 비트 0</text>
+<rect x="460" y="330" width="110" height="36" rx="4" fill="#14a38b" stroke="#14a38b" stroke-width="1.4"/>
+<text x="515" y="354" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">B2: 비트 1</text>
+<rect x="590" y="330" width="110" height="36" rx="4" fill="#14a38b" stroke="#14a38b" stroke-width="1.4"/>
+<text x="645" y="354" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">B3: 비트 1</text>
+<text x="440" y="400" font-size="13" fill="#d9611c" text-anchor="middle" font-weight="normal">push = 이진 카운터 +1(올림 = 같은 차수 트리 잇기),  meld = 두 이진수의 덧셈</text>
+</svg>

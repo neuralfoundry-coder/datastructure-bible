@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs>
+<rect width="900" height="470" fill="white"/>
+<text x="450" y="28" font-size="17" fill="#1b3a6b" text-anchor="middle" font-weight="bold">해시 후 변위(CHD 계열): 버킷마다 충돌 없는 변위 d를 찾는다</text>
+<rect x="40" y="80" width="110" height="46" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="95" y="109" font-size="14" fill="#1c2733" text-anchor="middle" font-weight="bold">버킷 0</text>
+<circle cx="180" cy="103" r="17" fill="white" stroke="#2e86c1" stroke-width="1.5" fill-opacity="1"/>
+<text x="180" y="108" font-size="14" fill="#2e86c1" text-anchor="middle" font-weight="bold">a</text>
+<circle cx="222" cy="103" r="17" fill="white" stroke="#2e86c1" stroke-width="1.5" fill-opacity="1"/>
+<text x="222" y="108" font-size="14" fill="#2e86c1" text-anchor="middle" font-weight="bold">b</text>
+<circle cx="264" cy="103" r="17" fill="white" stroke="#2e86c1" stroke-width="1.5" fill-opacity="1"/>
+<text x="264" y="108" font-size="14" fill="#2e86c1" text-anchor="middle" font-weight="bold">c</text>
+<text x="320" y="109" font-size="14" fill="#d9611c" text-anchor="start" font-weight="bold">d = 2</text>
+<rect x="40" y="160" width="110" height="46" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="95" y="189" font-size="14" fill="#1c2733" text-anchor="middle" font-weight="bold">버킷 1</text>
+<circle cx="180" cy="183" r="17" fill="white" stroke="#2e86c1" stroke-width="1.5" fill-opacity="1"/>
+<text x="180" y="188" font-size="14" fill="#2e86c1" text-anchor="middle" font-weight="bold">e</text>
+<text x="320" y="189" font-size="14" fill="#d9611c" text-anchor="start" font-weight="bold">d = 0</text>
+<rect x="40" y="240" width="110" height="46" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="95" y="269" font-size="14" fill="#1c2733" text-anchor="middle" font-weight="bold">버킷 2</text>
+<circle cx="180" cy="263" r="17" fill="white" stroke="#2e86c1" stroke-width="1.5" fill-opacity="1"/>
+<text x="180" y="268" font-size="14" fill="#2e86c1" text-anchor="middle" font-weight="bold">f</text>
+<circle cx="222" cy="263" r="17" fill="white" stroke="#2e86c1" stroke-width="1.5" fill-opacity="1"/>
+<text x="222" y="268" font-size="14" fill="#2e86c1" text-anchor="middle" font-weight="bold">g</text>
+<text x="320" y="269" font-size="14" fill="#d9611c" text-anchor="start" font-weight="bold">d = 5</text>
+<rect x="40" y="320" width="110" height="46" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="95" y="349" font-size="14" fill="#1c2733" text-anchor="middle" font-weight="bold">버킷 3</text>
+<text x="320" y="349" font-size="14" fill="#d9611c" text-anchor="start" font-weight="bold">—</text>
+<text x="200" y="65" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">1) 키를 r개 버킷으로 나눈다</text>
+<text x="660" y="65" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">2) 큰 버킷부터, 키 전부가 빈 칸에 들어가는 d를 찾는다</text>
+<rect x="570" y="80" width="80" height="36" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="610" y="104" font-size="14" fill="#1c2733" text-anchor="middle" font-weight="bold">e</text>
+<text x="560" y="104" font-size="11" fill="#5b6b7b" text-anchor="end" font-weight="normal">0</text>
+<rect x="570" y="122" width="80" height="36" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="610" y="146" font-size="14" fill="#1c2733" text-anchor="middle" font-weight="bold">c</text>
+<text x="560" y="146" font-size="11" fill="#5b6b7b" text-anchor="end" font-weight="normal">1</text>
+<rect x="570" y="164" width="80" height="36" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="610" y="188" font-size="14" fill="#1c2733" text-anchor="middle" font-weight="bold">f</text>
+<text x="560" y="188" font-size="11" fill="#5b6b7b" text-anchor="end" font-weight="normal">2</text>
+<rect x="570" y="206" width="80" height="36" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="610" y="230" font-size="14" fill="#1c2733" text-anchor="middle" font-weight="bold">a</text>
+<text x="560" y="230" font-size="11" fill="#5b6b7b" text-anchor="end" font-weight="normal">3</text>
+<rect x="570" y="248" width="80" height="36" rx="3" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="610" y="272" font-size="14" fill="#1c2733" text-anchor="middle" font-weight="bold"></text>
+<text x="560" y="272" font-size="11" fill="#5b6b7b" text-anchor="end" font-weight="normal">4</text>
+<rect x="570" y="290" width="80" height="36" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="610" y="314" font-size="14" fill="#1c2733" text-anchor="middle" font-weight="bold">g</text>
+<text x="560" y="314" font-size="11" fill="#5b6b7b" text-anchor="end" font-weight="normal">5</text>
+<rect x="570" y="332" width="80" height="36" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="610" y="356" font-size="14" fill="#1c2733" text-anchor="middle" font-weight="bold">b</text>
+<text x="560" y="356" font-size="11" fill="#5b6b7b" text-anchor="end" font-weight="normal">6</text>
+<rect x="570" y="374" width="80" height="36" rx="3" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="610" y="398" font-size="14" fill="#1c2733" text-anchor="middle" font-weight="bold"></text>
+<text x="560" y="398" font-size="11" fill="#5b6b7b" text-anchor="end" font-weight="normal">7</text>
+<text x="670" y="120" font-size="13" fill="#d9611c" text-anchor="start" font-weight="normal">슬롯 = hash(d, 키) mod m</text>
+<text x="670" y="150" font-size="13" fill="#1c2733" text-anchor="start" font-weight="normal">d = 0, 1, 2, ... 차례로 시도</text>
+<text x="670" y="180" font-size="13" fill="#1c2733" text-anchor="start" font-weight="normal">버킷 0은 d = 2에서 성공</text>
+<text x="450" y="440" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="normal">조회: 버킷 = g(키) → d = 변위[버킷] → 슬롯 = hash(d, 키) mod m. 해시 두 번, 비교 한 번. 충돌 없음.</text>
+</svg>

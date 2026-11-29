@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs>
+<rect width="900" height="330" fill="white"/>
+<text x="450" y="28" font-size="17" fill="#1b3a6b" text-anchor="middle" font-weight="bold">해시 집합의 네 가지 연산과 비용(|A| = a, |B| = b)</text>
+<clipPath id="ca0"><circle cx="88" cy="160" r="55"/></clipPath><clipPath id="cb0"><circle cx="152" cy="160" r="55"/></clipPath>
+<circle cx="88" cy="160" r="55" fill="#14a38b" fill-opacity="0.45"/>
+<circle cx="152" cy="160" r="55" fill="#14a38b" fill-opacity="0.45"/>
+<circle cx="152" cy="160" r="55" fill="#14a38b" fill-opacity="0" clip-path="url(#ca0)"/>
+<circle cx="88" cy="160" r="55" fill="none" stroke="#1b3a6b" stroke-width="1.5" fill-opacity="1"/>
+<circle cx="152" cy="160" r="55" fill="none" stroke="#1b3a6b" stroke-width="1.5" fill-opacity="1"/>
+<text x="63" y="165" font-size="15" fill="#1c2733" text-anchor="middle" font-weight="bold">A</text>
+<text x="177" y="165" font-size="15" fill="#1c2733" text-anchor="middle" font-weight="bold">B</text>
+<text x="120" y="265" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">합집합 A ∪ B</text>
+<text x="120" y="290" font-size="14" fill="#d9611c" text-anchor="middle" font-weight="normal">O(a + b)</text>
+<clipPath id="ca1"><circle cx="308" cy="160" r="55"/></clipPath><clipPath id="cb1"><circle cx="372" cy="160" r="55"/></clipPath>
+<circle cx="372" cy="160" r="55" fill="#14a38b" fill-opacity="0.6" clip-path="url(#ca1)"/>
+<circle cx="308" cy="160" r="55" fill="none" stroke="#1b3a6b" stroke-width="1.5" fill-opacity="1"/>
+<circle cx="372" cy="160" r="55" fill="none" stroke="#1b3a6b" stroke-width="1.5" fill-opacity="1"/>
+<text x="283" y="165" font-size="15" fill="#1c2733" text-anchor="middle" font-weight="bold">A</text>
+<text x="397" y="165" font-size="15" fill="#1c2733" text-anchor="middle" font-weight="bold">B</text>
+<text x="340" y="265" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">교집합 A ∩ B</text>
+<text x="340" y="290" font-size="14" fill="#d9611c" text-anchor="middle" font-weight="normal">O(min(a, b))</text>
+<clipPath id="ca2"><circle cx="528" cy="160" r="55"/></clipPath><clipPath id="cb2"><circle cx="592" cy="160" r="55"/></clipPath>
+<circle cx="528" cy="160" r="55" fill="#14a38b" fill-opacity="0.45"/>
+<circle cx="592" cy="160" r="55" fill="white" clip-path="url(#ca2)"/>
+<circle cx="528" cy="160" r="55" fill="none" stroke="#1b3a6b" stroke-width="1.5" fill-opacity="1"/>
+<circle cx="592" cy="160" r="55" fill="none" stroke="#1b3a6b" stroke-width="1.5" fill-opacity="1"/>
+<text x="503" y="165" font-size="15" fill="#1c2733" text-anchor="middle" font-weight="bold">A</text>
+<text x="617" y="165" font-size="15" fill="#1c2733" text-anchor="middle" font-weight="bold">B</text>
+<text x="560" y="265" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">차집합 A − B</text>
+<text x="560" y="290" font-size="14" fill="#d9611c" text-anchor="middle" font-weight="normal">O(a)</text>
+<clipPath id="ca3"><circle cx="748" cy="160" r="55"/></clipPath><clipPath id="cb3"><circle cx="812" cy="160" r="55"/></clipPath>
+<circle cx="748" cy="160" r="55" fill="#14a38b" fill-opacity="0.45"/>
+<circle cx="812" cy="160" r="55" fill="#14a38b" fill-opacity="0.45"/>
+<circle cx="812" cy="160" r="55" fill="white" clip-path="url(#ca3)"/>
+<circle cx="748" cy="160" r="55" fill="none" stroke="#1b3a6b" stroke-width="1.5" fill-opacity="1"/>
+<circle cx="812" cy="160" r="55" fill="none" stroke="#1b3a6b" stroke-width="1.5" fill-opacity="1"/>
+<text x="723" y="165" font-size="15" fill="#1c2733" text-anchor="middle" font-weight="bold">A</text>
+<text x="837" y="165" font-size="15" fill="#1c2733" text-anchor="middle" font-weight="bold">B</text>
+<text x="780" y="265" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">대칭차 A △ B</text>
+<text x="780" y="290" font-size="14" fill="#d9611c" text-anchor="middle" font-weight="normal">O(a + b)</text>
+</svg>

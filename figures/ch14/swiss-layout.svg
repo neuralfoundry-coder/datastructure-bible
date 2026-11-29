@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs>
+<rect width="900" height="500" fill="white"/>
+<text x="450" y="28" font-size="17" fill="#1b3a6b" text-anchor="middle" font-weight="bold">SwissTable: 해시를 h1(위치)과 h2(7비트 꼬리표)로 나눈다</text>
+<rect x="150" y="50" width="600" height="40" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<rect x="150" y="50" width="84" height="40" rx="3" fill="#fdebd0" stroke="#d9611c" stroke-width="1.5"/>
+<text x="192" y="76" font-size="13" fill="#d9611c" text-anchor="middle" font-weight="bold">h2: 7비트</text>
+<text x="492" y="76" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="normal">h1: 나머지 57비트 → 그룹 시작 위치</text>
+<text x="100" y="76" font-size="13" fill="#1c2733" text-anchor="end" font-weight="normal">해시 64비트</text>
+<text x="80" y="177" font-size="13" fill="#1c2733" text-anchor="end" font-weight="bold">제어</text>
+<text x="80" y="193" font-size="13" fill="#1c2733" text-anchor="end" font-weight="bold">바이트</text>
+<rect x="90" y="150" width="42" height="40" rx="3" fill="#d5f5ee" stroke="#14a38b" stroke-width="1.6"/>
+<text x="111" y="176" font-size="13" fill="#14a38b" text-anchor="middle" font-weight="bold">17</text>
+<text x="111" y="206" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">0</text>
+<rect x="135" y="150" width="42" height="40" rx="3" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.6"/>
+<text x="156" y="176" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="bold">FF</text>
+<text x="156" y="206" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">1</text>
+<rect x="180" y="150" width="42" height="40" rx="3" fill="white" stroke="#5b6b7b" stroke-width="1.6"/>
+<text x="201" y="176" font-size="13" fill="#1c2733" text-anchor="middle" font-weight="bold">42</text>
+<text x="201" y="206" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">2</text>
+<rect x="225" y="150" width="42" height="40" rx="3" fill="#fdebd0" stroke="#5b6b7b" stroke-width="1.6"/>
+<text x="246" y="176" font-size="13" fill="#d9611c" text-anchor="middle" font-weight="bold">80</text>
+<text x="246" y="206" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">3</text>
+<rect x="270" y="150" width="42" height="40" rx="3" fill="#d5f5ee" stroke="#14a38b" stroke-width="1.6"/>
+<text x="291" y="176" font-size="13" fill="#14a38b" text-anchor="middle" font-weight="bold">17</text>
+<text x="291" y="206" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">4</text>
+<rect x="315" y="150" width="42" height="40" rx="3" fill="white" stroke="#5b6b7b" stroke-width="1.6"/>
+<text x="336" y="176" font-size="13" fill="#1c2733" text-anchor="middle" font-weight="bold">03</text>
+<text x="336" y="206" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">5</text>
+<rect x="360" y="150" width="42" height="40" rx="3" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.6"/>
+<text x="381" y="176" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="bold">FF</text>
+<text x="381" y="206" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">6</text>
+<rect x="405" y="150" width="42" height="40" rx="3" fill="white" stroke="#5b6b7b" stroke-width="1.6"/>
+<text x="426" y="176" font-size="13" fill="#1c2733" text-anchor="middle" font-weight="bold">5A</text>
+<text x="426" y="206" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">7</text>
+<rect x="450" y="150" width="42" height="40" rx="3" fill="white" stroke="#5b6b7b" stroke-width="1.6"/>
+<text x="471" y="176" font-size="13" fill="#1c2733" text-anchor="middle" font-weight="bold">11</text>
+<text x="471" y="206" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">8</text>
+<rect x="495" y="150" width="42" height="40" rx="3" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.6"/>
+<text x="516" y="176" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="bold">FF</text>
+<text x="516" y="206" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">9</text>
+<rect x="540" y="150" width="42" height="40" rx="3" fill="#d5f5ee" stroke="#14a38b" stroke-width="1.6"/>
+<text x="561" y="176" font-size="13" fill="#14a38b" text-anchor="middle" font-weight="bold">17</text>
+<text x="561" y="206" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">10</text>
+<rect x="585" y="150" width="42" height="40" rx="3" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.6"/>
+<text x="606" y="176" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="bold">FF</text>
+<text x="606" y="206" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">11</text>
+<rect x="630" y="150" width="42" height="40" rx="3" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.6"/>
+<text x="651" y="176" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="bold">FF</text>
+<text x="651" y="206" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">12</text>
+<rect x="675" y="150" width="42" height="40" rx="3" fill="white" stroke="#5b6b7b" stroke-width="1.6"/>
+<text x="696" y="176" font-size="13" fill="#1c2733" text-anchor="middle" font-weight="bold">6C</text>
+<text x="696" y="206" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">13</text>
+<rect x="720" y="150" width="42" height="40" rx="3" fill="#fdebd0" stroke="#5b6b7b" stroke-width="1.6"/>
+<text x="741" y="176" font-size="13" fill="#d9611c" text-anchor="middle" font-weight="bold">80</text>
+<text x="741" y="206" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">14</text>
+<rect x="765" y="150" width="42" height="40" rx="3" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.6"/>
+<text x="786" y="176" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="bold">FF</text>
+<text x="786" y="206" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">15</text>
+<rect x="86" y="142" width="725" height="56" rx="6" fill="none" stroke="#2e86c1" stroke-width="2"/>
+<text x="450" y="134" font-size="13" fill="#2e86c1" text-anchor="middle" font-weight="normal">그룹 16칸을 SSE2 명령 하나로 비교(이 장의 구현은 u64로 8칸씩)</text>
+<text x="80" y="277" font-size="13" fill="#1c2733" text-anchor="end" font-weight="bold">슬롯</text>
+<rect x="90" y="250" width="42" height="40" rx="3" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1"/>
+<text x="111" y="276" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">k,v</text>
+<rect x="135" y="250" width="42" height="40" rx="3" fill="white" stroke="#5b6b7b" stroke-width="1"/>
+<text x="156" y="276" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal"></text>
+<rect x="180" y="250" width="42" height="40" rx="3" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1"/>
+<text x="201" y="276" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">k,v</text>
+<rect x="225" y="250" width="42" height="40" rx="3" fill="white" stroke="#5b6b7b" stroke-width="1"/>
+<text x="246" y="276" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal"></text>
+<rect x="270" y="250" width="42" height="40" rx="3" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1"/>
+<text x="291" y="276" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">k,v</text>
+<rect x="315" y="250" width="42" height="40" rx="3" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1"/>
+<text x="336" y="276" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">k,v</text>
+<rect x="360" y="250" width="42" height="40" rx="3" fill="white" stroke="#5b6b7b" stroke-width="1"/>
+<text x="381" y="276" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal"></text>
+<rect x="405" y="250" width="42" height="40" rx="3" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1"/>
+<text x="426" y="276" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">k,v</text>
+<rect x="450" y="250" width="42" height="40" rx="3" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1"/>
+<text x="471" y="276" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">k,v</text>
+<rect x="495" y="250" width="42" height="40" rx="3" fill="white" stroke="#5b6b7b" stroke-width="1"/>
+<text x="516" y="276" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal"></text>
+<rect x="540" y="250" width="42" height="40" rx="3" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1"/>
+<text x="561" y="276" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">k,v</text>
+<rect x="585" y="250" width="42" height="40" rx="3" fill="white" stroke="#5b6b7b" stroke-width="1"/>
+<text x="606" y="276" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal"></text>
+<rect x="630" y="250" width="42" height="40" rx="3" fill="white" stroke="#5b6b7b" stroke-width="1"/>
+<text x="651" y="276" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal"></text>
+<rect x="675" y="250" width="42" height="40" rx="3" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1"/>
+<text x="696" y="276" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal">k,v</text>
+<rect x="720" y="250" width="42" height="40" rx="3" fill="white" stroke="#5b6b7b" stroke-width="1"/>
+<text x="741" y="276" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal"></text>
+<rect x="765" y="250" width="42" height="40" rx="3" fill="white" stroke="#5b6b7b" stroke-width="1"/>
+<text x="786" y="276" font-size="11" fill="#5b6b7b" text-anchor="middle" font-weight="normal"></text>
+<line x1="111" y1="192" x2="111" y2="248" stroke="#14a38b" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="291" y1="192" x2="291" y2="248" stroke="#14a38b" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="561" y1="192" x2="561" y2="248" stroke="#14a38b" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="90" y="340" width="42" height="28" rx="3" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="111" y="359" font-size="12" fill="#5b6b7b" text-anchor="middle" font-weight="bold">FF</text>
+<text x="145" y="359" font-size="13" fill="#1c2733" text-anchor="start" font-weight="normal">EMPTY = 1111 1111: 빈 칸. 탐색은 그룹에 이것이 있으면 멈춘다.</text>
+<rect x="90" y="378" width="42" height="28" rx="3" fill="#fdebd0" stroke="#d9611c" stroke-width="1.5"/>
+<text x="111" y="397" font-size="12" fill="#d9611c" text-anchor="middle" font-weight="bold">80</text>
+<text x="145" y="397" font-size="13" fill="#1c2733" text-anchor="start" font-weight="normal">DELETED = 1000 0000: 묘비.</text>
+<rect x="90" y="416" width="42" height="28" rx="3" fill="#d5f5ee" stroke="#14a38b" stroke-width="1.5"/>
+<text x="111" y="435" font-size="12" fill="#14a38b" text-anchor="middle" font-weight="bold">17</text>
+<text x="145" y="435" font-size="13" fill="#1c2733" text-anchor="start" font-weight="normal">0xxx xxxx: 찬 칸. 값은 그 키의 h2. 찾는 키의 h2 = 0x17이면 후보는 칸 0, 4, 10.</text>
+<text x="450" y="478" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">후보 칸만 실제 키와 비교한다. h2가 우연히 같을 확률은 약 1/128이라 키 비교는 거의 한 번으로 끝난다.</text>
+</svg>

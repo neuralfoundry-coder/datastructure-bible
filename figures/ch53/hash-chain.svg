@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" font-family="Pretendard, sans-serif"><defs><marker id="aP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1b3a6b"/></marker><marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14a38b"/></marker><marker id="aO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker><marker id="aB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e86c1"/></marker><marker id="aY" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b7950b"/></marker><marker id="aV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6c3483"/></marker><marker id="aL" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#eef2f9"/></marker><marker id="aK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs><rect width="880" height="300" fill="white"/><text x="440" y="30" font-size="17" fill="#1b3a6b" text-anchor="middle" font-weight="bold">해시 체인: 각 고리가 직전 고리의 해시를 품는다</text>
+<rect x="40" y="70" width="170" height="120" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="125" y="95" font-size="15" fill="#1b3a6b" text-anchor="middle" font-weight="bold">기록 0</text>
+<rect x="52" y="110" width="146" height="30" rx="6" fill="#fff" stroke="#d9611c" stroke-width="1.5"/>
+<text x="125.0" y="129.55" font-size="13" fill="#d9611c" text-anchor="middle">0000...</text>
+<rect x="52" y="148" width="146" height="30" rx="6" fill="#fff" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="125.0" y="167.55" font-size="13" fill="#2e86c1" text-anchor="middle">데이터</text>
+<line x1="210" y1="125" x2="248" y2="125" stroke="#d9611c" stroke-width="1.6" marker-end="url(#aO)"/>
+<rect x="250" y="70" width="170" height="120" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="335" y="95" font-size="15" fill="#1b3a6b" text-anchor="middle" font-weight="bold">기록 1</text>
+<rect x="262" y="110" width="146" height="30" rx="6" fill="#fff" stroke="#d9611c" stroke-width="1.5"/>
+<text x="335.0" y="129.55" font-size="13" fill="#d9611c" text-anchor="middle">이전 해시</text>
+<rect x="262" y="148" width="146" height="30" rx="6" fill="#fff" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="335.0" y="167.55" font-size="13" fill="#2e86c1" text-anchor="middle">데이터</text>
+<line x1="420" y1="125" x2="458" y2="125" stroke="#d9611c" stroke-width="1.6" marker-end="url(#aO)"/>
+<rect x="460" y="70" width="170" height="120" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="545" y="95" font-size="15" fill="#1b3a6b" text-anchor="middle" font-weight="bold">기록 2</text>
+<rect x="472" y="110" width="146" height="30" rx="6" fill="#fff" stroke="#d9611c" stroke-width="1.5"/>
+<text x="545.0" y="129.55" font-size="13" fill="#d9611c" text-anchor="middle">이전 해시</text>
+<rect x="472" y="148" width="146" height="30" rx="6" fill="#fff" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="545.0" y="167.55" font-size="13" fill="#2e86c1" text-anchor="middle">데이터</text>
+<line x1="630" y1="125" x2="668" y2="125" stroke="#d9611c" stroke-width="1.6" marker-end="url(#aO)"/>
+<rect x="670" y="70" width="170" height="120" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="755" y="95" font-size="15" fill="#1b3a6b" text-anchor="middle" font-weight="bold">기록 3</text>
+<rect x="682" y="110" width="146" height="30" rx="6" fill="#fff" stroke="#d9611c" stroke-width="1.5"/>
+<text x="755.0" y="129.55" font-size="13" fill="#d9611c" text-anchor="middle">이전 해시</text>
+<rect x="682" y="148" width="146" height="30" rx="6" fill="#fff" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="755.0" y="167.55" font-size="13" fill="#2e86c1" text-anchor="middle">데이터</text>
+<text x="440" y="230" font-size="14" fill="#5b6b7b" text-anchor="middle">기록 1을 한 글자 고치면 그 해시가 바뀌고, 기록 2의 "이전 해시"와 어긋난다</text>
+<text x="440" y="258" font-size="14" fill="#14a38b" text-anchor="middle" font-weight="bold">따라서 최신 머리 해시 하나만 믿을 곳에 두면 전체 역사의 변조를 탐지한다</text></svg>

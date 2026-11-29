@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" font-family="Pretendard, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs>
+<rect width="800" height="330" fill="white"/>
+<text x="400" y="28" font-size="17" fill="#1b3a6b" text-anchor="middle" font-weight="bold">팻 노드: 칸마다 (버전, 값) 기록을 쌓는다</text>
+<text x="130" y="62" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">칸 0</text>
+<rect x="70" y="75" width="120" height="36" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="130" y="99" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">v0: a</text>
+<rect x="70" y="119" width="120" height="36" rx="4" fill="#14a38b" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="130" y="143" font-size="14" fill="white" text-anchor="middle" font-weight="normal">v2: x</text>
+<rect x="70" y="163" width="120" height="36" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="130" y="187" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">v5: p</text>
+<text x="305" y="62" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">칸 1</text>
+<rect x="245" y="75" width="120" height="36" rx="4" fill="#14a38b" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="305" y="99" font-size="14" fill="white" text-anchor="middle" font-weight="normal">v0: b</text>
+<text x="480" y="62" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">칸 2</text>
+<rect x="420" y="75" width="120" height="36" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="480" y="99" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">v0: c</text>
+<rect x="420" y="119" width="120" height="36" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="480" y="143" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">v1: y</text>
+<rect x="420" y="163" width="120" height="36" rx="4" fill="#14a38b" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="480" y="187" font-size="14" fill="white" text-anchor="middle" font-weight="normal">v3: z</text>
+<text x="655" y="62" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">칸 3</text>
+<rect x="595" y="75" width="120" height="36" rx="4" fill="#14a38b" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="655" y="99" font-size="14" fill="white" text-anchor="middle" font-weight="normal">v0: d</text>
+<rect x="595" y="119" width="120" height="36" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="655" y="143" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">v4: q</text>
+<text x="400" y="240" font-size="14" fill="#14a38b" text-anchor="middle" font-weight="normal">버전 3 읽기 = 칸마다 버전 번호 ≤ 3 인 마지막 기록 (초록)  →  [x, b, z, d]</text>
+<text x="400" y="270" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">쓰기: 최신 버전에서만, 기록 끝에 추가 O(1)    읽기: 기록에서 이분 탐색 O(log 기록 수)</text>
+<text x="400" y="300" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">드리스콜 등(1989)은 노드 크기를 상수로 묶고 넘치면 복사해 읽기도 O(1)로 만들었다</text>
+</svg>

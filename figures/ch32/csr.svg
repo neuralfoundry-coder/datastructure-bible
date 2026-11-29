@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" font-family="Pretendard, sans-serif">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs>
+  <rect width="800" height="300" fill="#ffffff"/>
+  <text x="400" y="28" font-size="18" text-anchor="middle" fill="#1b3a6b" font-weight="bold">CSR: 두 배열로 그래프 전체를 연속 메모리에</text>
+  <text x="30" y="88" font-size="15" fill="#1b3a6b" font-weight="bold">offsets</text>
+  <g font-size="15" text-anchor="middle" font-family="Menlo, monospace">
+    <rect x="130" y="65" width="60" height="36" fill="#eef2f9" stroke="#1b3a6b"/><text x="160" y="89">0</text>
+    <rect x="190" y="65" width="60" height="36" fill="#eef2f9" stroke="#1b3a6b"/><text x="220" y="89">3</text>
+    <rect x="250" y="65" width="60" height="36" fill="#eef2f9" stroke="#1b3a6b"/><text x="280" y="89">4</text>
+    <rect x="310" y="65" width="60" height="36" fill="#eef2f9" stroke="#1b3a6b"/><text x="340" y="89">4</text>
+    <rect x="370" y="65" width="60" height="36" fill="#eef2f9" stroke="#1b3a6b"/><text x="400" y="89">5</text>
+  </g>
+  <g font-size="12" fill="#5b6b7b" text-anchor="middle"><text x="160" y="58">u=0</text><text x="220" y="58">u=1</text><text x="280" y="58">u=2</text><text x="340" y="58">u=3</text><text x="400" y="58">끝</text></g>
+  <text x="30" y="218" font-size="15" fill="#1b3a6b" font-weight="bold">targets</text>
+  <g font-size="15" text-anchor="middle" font-family="Menlo, monospace">
+    <rect x="130" y="195" width="60" height="36" fill="#d4efe9" stroke="#14a38b"/><text x="160" y="219">1</text>
+    <rect x="190" y="195" width="60" height="36" fill="#d4efe9" stroke="#14a38b"/><text x="220" y="219">2</text>
+    <rect x="250" y="195" width="60" height="36" fill="#d4efe9" stroke="#14a38b"/><text x="280" y="219">3</text>
+    <rect x="310" y="195" width="60" height="36" fill="#fdebd9" stroke="#d9611c"/><text x="340" y="219">3</text>
+    <rect x="370" y="195" width="60" height="36" fill="#e8daef" stroke="#6c3483"/><text x="400" y="219">2</text>
+  </g>
+  <g stroke="#5b6b7b" stroke-width="1.4" fill="none" marker-end="url(#a)">
+    <line x1="160" y1="101" x2="160" y2="192"/>
+    <line x1="220" y1="101" x2="335" y2="192"/>
+    <line x1="280" y1="101" x2="395" y2="192"/>
+    <line x1="340" y1="101" x2="398" y2="192"/>
+  </g>
+  <g font-size="13" text-anchor="middle">
+    <text x="220" y="255" fill="#14a38b">0의 이웃</text><text x="340" y="255" fill="#d9611c">1의 이웃</text><text x="400" y="255" fill="#6c3483">3의 이웃</text>
+  </g>
+  <g font-size="14" fill="#1b3a6b">
+    <text x="470" y="90">u의 이웃 = targets[offsets[u] .. offsets[u+1]]</text>
+    <text x="470" y="125">차수 = offsets[u+1] - offsets[u]</text>
+    <text x="470" y="160">정점 2는 구간 [4, 4) 이 비어 있다</text>
+    <text x="470" y="210" fill="#5b6b7b">메모리: 8(n+1) + 4m 바이트</text>
+    <text x="470" y="235" fill="#5b6b7b">포인터 0개, 할당 2번</text>
+  </g>
+</svg>

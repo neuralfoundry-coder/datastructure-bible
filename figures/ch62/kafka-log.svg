@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" font-family="Pretendard, sans-serif"><defs><marker id="amain" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b3a6b"/></marker><marker id="aacc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14a38b"/></marker><marker id="aorg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker><marker id="ablue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e86c1"/></marker><marker id="ayel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b7950b"/></marker><marker id="apur" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6c3483"/></marker><marker id="abg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#eef2f9"/></marker><marker id="agray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs><rect width="900" height="420" fill="white"/>
+<text x="450.0" y="26" font-size="15" fill="#1b3a6b" text-anchor="middle" font-weight="bold">카프카 파티션: 세그먼트 파일과 희소 오프셋 색인</text>
+<rect x="40" y="60" width="250" height="110" rx="6" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="165" y="82" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="bold">00000000.log</text>
+<text x="165" y="104" font-size="12" fill="#1b3a6b" text-anchor="middle">오프셋 0–999</text>
+<rect x="52" y="118" width="36" height="36" rx="2" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="70.0" y="139.5" font-size="10" fill="#5b6b7b" text-anchor="middle"></text>
+<rect x="90" y="118" width="36" height="36" rx="2" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="108.0" y="139.5" font-size="10" fill="#5b6b7b" text-anchor="middle"></text>
+<rect x="128" y="118" width="36" height="36" rx="2" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="146.0" y="139.5" font-size="10" fill="#5b6b7b" text-anchor="middle"></text>
+<rect x="166" y="118" width="36" height="36" rx="2" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="184.0" y="139.5" font-size="10" fill="#5b6b7b" text-anchor="middle"></text>
+<rect x="204" y="118" width="36" height="36" rx="2" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="222.0" y="139.5" font-size="10" fill="#5b6b7b" text-anchor="middle"></text>
+<rect x="242" y="118" width="36" height="36" rx="2" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="260.0" y="139.5" font-size="10" fill="#5b6b7b" text-anchor="middle"></text>
+<rect x="310" y="60" width="250" height="110" rx="6" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="435" y="82" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="bold">00001000.log</text>
+<text x="435" y="104" font-size="12" fill="#1b3a6b" text-anchor="middle">오프셋 1000–1999</text>
+<rect x="322" y="118" width="36" height="36" rx="2" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="340.0" y="139.5" font-size="10" fill="#5b6b7b" text-anchor="middle"></text>
+<rect x="360" y="118" width="36" height="36" rx="2" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="378.0" y="139.5" font-size="10" fill="#5b6b7b" text-anchor="middle"></text>
+<rect x="398" y="118" width="36" height="36" rx="2" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="416.0" y="139.5" font-size="10" fill="#5b6b7b" text-anchor="middle"></text>
+<rect x="436" y="118" width="36" height="36" rx="2" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="454.0" y="139.5" font-size="10" fill="#5b6b7b" text-anchor="middle"></text>
+<rect x="474" y="118" width="36" height="36" rx="2" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="492.0" y="139.5" font-size="10" fill="#5b6b7b" text-anchor="middle"></text>
+<rect x="512" y="118" width="36" height="36" rx="2" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="530.0" y="139.5" font-size="10" fill="#5b6b7b" text-anchor="middle"></text>
+<rect x="580" y="60" width="250" height="110" rx="6" fill="#e6f6f2" stroke="#14a38b" stroke-width="1.5"/>
+<text x="705" y="82" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="bold">00002000.log</text>
+<text x="705" y="104" font-size="12" fill="#1b3a6b" text-anchor="middle">오프셋 2000–2417 (활성)</text>
+<rect x="592" y="118" width="36" height="36" rx="2" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<text x="610.0" y="139.5" font-size="10" fill="#14a38b" text-anchor="middle"></text>
+<rect x="630" y="118" width="36" height="36" rx="2" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<text x="648.0" y="139.5" font-size="10" fill="#14a38b" text-anchor="middle"></text>
+<rect x="668" y="118" width="36" height="36" rx="2" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<text x="686.0" y="139.5" font-size="10" fill="#14a38b" text-anchor="middle"></text>
+<rect x="706" y="118" width="36" height="36" rx="2" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<text x="724.0" y="139.5" font-size="10" fill="#14a38b" text-anchor="middle"></text>
+<rect x="744" y="118" width="36" height="36" rx="2" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<text x="762.0" y="139.5" font-size="10" fill="#14a38b" text-anchor="middle"></text>
+<rect x="782" y="118" width="36" height="36" rx="2" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<text x="800.0" y="139.5" font-size="10" fill="#14a38b" text-anchor="middle"></text>
+<line x1="830" y1="136" x2="880" y2="136" stroke="#d9611c" stroke-width="1.6" marker-end="url(#aorg)"/>
+<text x="870" y="160" font-size="11" fill="#d9611c" text-anchor="end">덧붙이기</text>
+<text x="450" y="195" font-size="12" fill="#5b6b7b" text-anchor="middle">세그먼트가 차면(크기·시간) 닫고 새 파일을 연다. 닫힌 세그먼트는 불변이며 통째로 지운다.</text>
+<rect x="40" y="220" width="330" height="170" rx="6" fill="#e5f0f9" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="205" y="244" font-size="13" fill="#2e86c1" text-anchor="middle" font-weight="bold">00001000.index (희소 색인)</text>
+<rect x="70" y="256" width="120" height="26" rx="2" fill="white" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="130.0" y="272.85" font-size="11" fill="#2e86c1" text-anchor="middle">오프셋 1000</text>
+<rect x="200" y="256" width="140" height="26" rx="2" fill="white" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="270.0" y="272.85" font-size="11" fill="#2e86c1" text-anchor="middle">바이트 위치 0</text>
+<rect x="70" y="286" width="120" height="26" rx="2" fill="white" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="130.0" y="302.85" font-size="11" fill="#2e86c1" text-anchor="middle">오프셋 1031</text>
+<rect x="200" y="286" width="140" height="26" rx="2" fill="white" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="270.0" y="302.85" font-size="11" fill="#2e86c1" text-anchor="middle">바이트 위치 4096</text>
+<rect x="70" y="316" width="120" height="26" rx="2" fill="white" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="130.0" y="332.85" font-size="11" fill="#2e86c1" text-anchor="middle">오프셋 1065</text>
+<rect x="200" y="316" width="140" height="26" rx="2" fill="white" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="270.0" y="332.85" font-size="11" fill="#2e86c1" text-anchor="middle">바이트 위치 8192</text>
+<rect x="70" y="346" width="120" height="26" rx="2" fill="white" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="130.0" y="362.85" font-size="11" fill="#2e86c1" text-anchor="middle">오프셋 1102</text>
+<rect x="200" y="346" width="140" height="26" rx="2" fill="white" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="270.0" y="362.85" font-size="11" fill="#2e86c1" text-anchor="middle">바이트 위치 12288</text>
+<rect x="420" y="220" width="440" height="170" rx="6" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="640" y="244" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="bold">read(1050)</text>
+<text x="440" y="274" font-size="12" fill="#1b3a6b" text-anchor="start">① 세그먼트 기준 오프셋을 이진 탐색: 00001000</text>
+<text x="440" y="298" font-size="12" fill="#1b3a6b" text-anchor="start">② 색인에서 1050 이하 최대 항목: (1031, 4096)</text>
+<text x="440" y="322" font-size="12" fill="#1b3a6b" text-anchor="start">③ 바이트 4096부터 순차로 읽어 1050을 찾는다</text>
+<text x="440" y="346" font-size="12" fill="#1b3a6b" text-anchor="start">④ 색인 간격(약 4KB)만 훑으면 된다</text>
+<text x="440" y="370" font-size="12" fill="#1b3a6b" text-anchor="start">   색인은 작아서 mmap으로 메모리에 올린다</text></svg>

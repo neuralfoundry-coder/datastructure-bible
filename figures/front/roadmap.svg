@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" font-family="Pretendard, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs>
+<rect width="800" height="470" fill="#ffffff"/>
+<text x="400" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#1b3a6b">목적에 따른 다섯 가지 읽기 경로 (숫자는 장 번호)</text>
+<rect x="10" y="60" width="780" height="66" rx="10" fill="#eef2f9"/>
+<rect x="20" y="68" width="110" height="50" rx="8" fill="#2e86c1"/>
+<text x="75" y="90" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">입문 경로</text>
+<text x="75" y="109" text-anchor="middle" font-size="10.5" fill="#fff">처음 배우는 독자</text>
+<circle cx="178" cy="93" r="18" fill="#fff" stroke="#2e86c1" stroke-width="2.5"/>
+<text x="178" y="98" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">1</text>
+<line x1="197" y1="93" x2="214" y2="93" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="235" cy="93" r="18" fill="#fff" stroke="#2e86c1" stroke-width="2.5"/>
+<text x="235" y="98" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">3</text>
+<line x1="254" y1="93" x2="271" y2="93" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="292" cy="93" r="18" fill="#fff" stroke="#2e86c1" stroke-width="2.5"/>
+<text x="292" y="98" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">5</text>
+<line x1="311" y1="93" x2="328" y2="93" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="349" cy="93" r="18" fill="#fff" stroke="#2e86c1" stroke-width="2.5"/>
+<text x="349" y="98" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">6</text>
+<line x1="368" y1="93" x2="385" y2="93" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="406" cy="93" r="18" fill="#fff" stroke="#2e86c1" stroke-width="2.5"/>
+<text x="406" y="98" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">7</text>
+<line x1="425" y1="93" x2="442" y2="93" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="463" cy="93" r="18" fill="#fff" stroke="#2e86c1" stroke-width="2.5"/>
+<text x="463" y="98" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">8</text>
+<line x1="482" y1="93" x2="499" y2="93" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="520" cy="93" r="18" fill="#fff" stroke="#2e86c1" stroke-width="2.5"/>
+<text x="520" y="98" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">12</text>
+<line x1="539" y1="93" x2="556" y2="93" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="577" cy="93" r="18" fill="#fff" stroke="#2e86c1" stroke-width="2.5"/>
+<text x="577" y="98" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">17</text>
+<line x1="596" y1="93" x2="613" y2="93" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="634" cy="93" r="18" fill="#fff" stroke="#2e86c1" stroke-width="2.5"/>
+<text x="634" y="98" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">24</text>
+<line x1="653" y1="93" x2="670" y2="93" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="691" cy="93" r="18" fill="#fff" stroke="#2e86c1" stroke-width="2.5"/>
+<text x="691" y="98" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">33</text>
+<line x1="710" y1="93" x2="727" y2="93" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="748" cy="93" r="18" fill="#fff" stroke="#2e86c1" stroke-width="2.5"/>
+<text x="748" y="98" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">46</text>
+<rect x="10" y="140" width="780" height="66" rx="10" fill="#eef2f9"/>
+<rect x="20" y="148" width="110" height="50" rx="8" fill="#14a38b"/>
+<text x="75" y="170" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">개발자 경로</text>
+<text x="75" y="189" text-anchor="middle" font-size="10.5" fill="#fff">현업 개발자</text>
+<circle cx="178" cy="173" r="18" fill="#fff" stroke="#14a38b" stroke-width="2.5"/>
+<text x="178" y="178" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">2</text>
+<line x1="197" y1="173" x2="214" y2="173" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="235" cy="173" r="18" fill="#fff" stroke="#14a38b" stroke-width="2.5"/>
+<text x="235" y="178" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">4</text>
+<line x1="254" y1="173" x2="271" y2="173" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="292" cy="173" r="18" fill="#fff" stroke="#14a38b" stroke-width="2.5"/>
+<text x="292" y="178" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">5</text>
+<line x1="311" y1="173" x2="328" y2="173" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="349" cy="173" r="18" fill="#fff" stroke="#14a38b" stroke-width="2.5"/>
+<text x="349" y="178" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">12</text>
+<line x1="368" y1="173" x2="385" y2="173" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="406" cy="173" r="18" fill="#fff" stroke="#14a38b" stroke-width="2.5"/>
+<text x="406" y="178" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">14</text>
+<line x1="425" y1="173" x2="442" y2="173" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="463" cy="173" r="18" fill="#fff" stroke="#14a38b" stroke-width="2.5"/>
+<text x="463" y="178" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">21</text>
+<line x1="482" y1="173" x2="499" y2="173" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="520" cy="173" r="18" fill="#fff" stroke="#14a38b" stroke-width="2.5"/>
+<text x="520" y="178" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">24</text>
+<line x1="539" y1="173" x2="556" y2="173" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="577" cy="173" r="18" fill="#fff" stroke="#14a38b" stroke-width="2.5"/>
+<text x="577" y="178" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">54</text>
+<line x1="596" y1="173" x2="613" y2="173" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="634" cy="173" r="18" fill="#fff" stroke="#14a38b" stroke-width="2.5"/>
+<text x="634" y="178" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">60</text>
+<line x1="653" y1="173" x2="670" y2="173" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="691" cy="173" r="18" fill="#fff" stroke="#14a38b" stroke-width="2.5"/>
+<text x="691" y="178" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">76</text>
+<line x1="710" y1="173" x2="727" y2="173" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="748" cy="173" r="18" fill="#fff" stroke="#14a38b" stroke-width="2.5"/>
+<text x="748" y="178" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">77</text>
+<rect x="10" y="220" width="780" height="66" rx="10" fill="#eef2f9"/>
+<rect x="20" y="228" width="110" height="50" rx="8" fill="#d9611c"/>
+<text x="75" y="250" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">시스템 경로</text>
+<text x="75" y="269" text-anchor="middle" font-size="10.5" fill="#fff">DB·분산·인프라</text>
+<circle cx="178" cy="253" r="18" fill="#fff" stroke="#d9611c" stroke-width="2.5"/>
+<text x="178" y="258" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">2</text>
+<line x1="197" y1="253" x2="214" y2="253" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="235" cy="253" r="18" fill="#fff" stroke="#d9611c" stroke-width="2.5"/>
+<text x="235" y="258" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">21</text>
+<line x1="254" y1="253" x2="271" y2="253" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="292" cy="253" r="18" fill="#fff" stroke="#d9611c" stroke-width="2.5"/>
+<text x="292" y="258" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">46</text>
+<line x1="311" y1="253" x2="328" y2="253" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="349" cy="253" r="18" fill="#fff" stroke="#d9611c" stroke-width="2.5"/>
+<text x="349" y="258" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">56</text>
+<line x1="368" y1="253" x2="385" y2="253" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="406" cy="253" r="18" fill="#fff" stroke="#d9611c" stroke-width="2.5"/>
+<text x="406" y="258" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">58</text>
+<line x1="425" y1="253" x2="442" y2="253" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="463" cy="253" r="18" fill="#fff" stroke="#d9611c" stroke-width="2.5"/>
+<text x="463" y="258" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">59</text>
+<line x1="482" y1="253" x2="499" y2="253" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="520" cy="253" r="18" fill="#fff" stroke="#d9611c" stroke-width="2.5"/>
+<text x="520" y="258" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">60</text>
+<line x1="539" y1="253" x2="556" y2="253" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="577" cy="253" r="18" fill="#fff" stroke="#d9611c" stroke-width="2.5"/>
+<text x="577" y="258" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">61</text>
+<line x1="596" y1="253" x2="613" y2="253" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="634" cy="253" r="18" fill="#fff" stroke="#d9611c" stroke-width="2.5"/>
+<text x="634" y="258" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">64</text>
+<line x1="653" y1="253" x2="670" y2="253" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="691" cy="253" r="18" fill="#fff" stroke="#d9611c" stroke-width="2.5"/>
+<text x="691" y="258" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">66</text>
+<line x1="710" y1="253" x2="727" y2="253" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="748" cy="253" r="18" fill="#fff" stroke="#d9611c" stroke-width="2.5"/>
+<text x="748" y="258" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">74</text>
+<rect x="10" y="300" width="780" height="66" rx="10" fill="#eef2f9"/>
+<rect x="20" y="308" width="110" height="50" rx="8" fill="#b7950b"/>
+<text x="75" y="330" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">대회 경로</text>
+<text x="75" y="349" text-anchor="middle" font-size="10.5" fill="#fff">코딩 테스트·대회</text>
+<circle cx="178" cy="333" r="18" fill="#fff" stroke="#b7950b" stroke-width="2.5"/>
+<text x="178" y="338" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">7</text>
+<line x1="197" y1="333" x2="214" y2="333" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="235" cy="333" r="18" fill="#fff" stroke="#b7950b" stroke-width="2.5"/>
+<text x="235" y="338" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">8</text>
+<line x1="254" y1="333" x2="271" y2="333" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="292" cy="333" r="18" fill="#fff" stroke="#b7950b" stroke-width="2.5"/>
+<text x="292" y="338" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">23</text>
+<line x1="311" y1="333" x2="328" y2="333" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="349" cy="333" r="18" fill="#fff" stroke="#b7950b" stroke-width="2.5"/>
+<text x="349" y="338" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">28</text>
+<line x1="368" y1="333" x2="385" y2="333" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="406" cy="333" r="18" fill="#fff" stroke="#b7950b" stroke-width="2.5"/>
+<text x="406" y="338" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">29</text>
+<line x1="425" y1="333" x2="442" y2="333" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="463" cy="333" r="18" fill="#fff" stroke="#b7950b" stroke-width="2.5"/>
+<text x="463" y="338" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">30</text>
+<line x1="482" y1="333" x2="499" y2="333" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="520" cy="333" r="18" fill="#fff" stroke="#b7950b" stroke-width="2.5"/>
+<text x="520" y="338" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">31</text>
+<line x1="539" y1="333" x2="556" y2="333" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="577" cy="333" r="18" fill="#fff" stroke="#b7950b" stroke-width="2.5"/>
+<text x="577" y="338" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">33</text>
+<line x1="596" y1="333" x2="613" y2="333" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="634" cy="333" r="18" fill="#fff" stroke="#b7950b" stroke-width="2.5"/>
+<text x="634" y="338" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">34</text>
+<line x1="653" y1="333" x2="670" y2="333" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="691" cy="333" r="18" fill="#fff" stroke="#b7950b" stroke-width="2.5"/>
+<text x="691" y="338" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">36</text>
+<line x1="710" y1="333" x2="727" y2="333" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="748" cy="333" r="18" fill="#fff" stroke="#b7950b" stroke-width="2.5"/>
+<text x="748" y="338" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">37</text>
+<rect x="10" y="380" width="780" height="66" rx="10" fill="#eef2f9"/>
+<rect x="20" y="388" width="110" height="50" rx="8" fill="#6c3483"/>
+<text x="75" y="410" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">연구 경로</text>
+<text x="75" y="429" text-anchor="middle" font-size="10.5" fill="#fff">대학원생·연구자</text>
+<circle cx="178" cy="413" r="18" fill="#fff" stroke="#6c3483" stroke-width="2.5"/>
+<text x="178" y="418" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">3</text>
+<line x1="197" y1="413" x2="214" y2="413" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="235" cy="413" r="18" fill="#fff" stroke="#6c3483" stroke-width="2.5"/>
+<text x="235" y="418" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">20</text>
+<line x1="254" y1="413" x2="271" y2="413" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="292" cy="413" r="18" fill="#fff" stroke="#6c3483" stroke-width="2.5"/>
+<text x="292" y="418" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">26</text>
+<line x1="311" y1="413" x2="328" y2="413" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="349" cy="413" r="18" fill="#fff" stroke="#6c3483" stroke-width="2.5"/>
+<text x="349" y="418" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">27</text>
+<line x1="368" y1="413" x2="385" y2="413" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="406" cy="413" r="18" fill="#fff" stroke="#6c3483" stroke-width="2.5"/>
+<text x="406" y="418" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">34</text>
+<line x1="425" y1="413" x2="442" y2="413" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="463" cy="413" r="18" fill="#fff" stroke="#6c3483" stroke-width="2.5"/>
+<text x="463" y="418" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">38</text>
+<line x1="482" y1="413" x2="499" y2="413" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="520" cy="413" r="18" fill="#fff" stroke="#6c3483" stroke-width="2.5"/>
+<text x="520" y="418" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">50</text>
+<line x1="539" y1="413" x2="556" y2="413" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="577" cy="413" r="18" fill="#fff" stroke="#6c3483" stroke-width="2.5"/>
+<text x="577" y="418" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">51</text>
+<line x1="596" y1="413" x2="613" y2="413" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="634" cy="413" r="18" fill="#fff" stroke="#6c3483" stroke-width="2.5"/>
+<text x="634" y="418" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">67</text>
+<line x1="653" y1="413" x2="670" y2="413" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="691" cy="413" r="18" fill="#fff" stroke="#6c3483" stroke-width="2.5"/>
+<text x="691" y="418" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">68</text>
+<line x1="710" y1="413" x2="727" y2="413" stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="748" cy="413" r="18" fill="#fff" stroke="#6c3483" stroke-width="2.5"/>
+<text x="748" y="418" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3a6b">70</text>
+<text x="400" y="460" text-anchor="middle" font-size="12" fill="#5b6b7b">모든 경로는 부록 A(치트시트)와 부록 E(선택 가이드)로 마무리한다</text>
+</svg>

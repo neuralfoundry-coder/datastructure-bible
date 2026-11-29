@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" font-family="Pretendard, sans-serif">
+<rect width="800" height="380" fill="#ffffff"/>
+<text x="400" y="30" text-anchor="middle" font-size="17" font-weight="bold" fill="#1b3a6b">최근접 이웃 1개를 찾을 때 거리를 계산한 점의 수 (n = 100,000, 로그 눈금)</text>
+<line x1="110" y1="320.0" x2="760" y2="320.0" stroke="#d5dde6"/><text x="102" y="325.0" text-anchor="end" font-size="13" fill="#5b6b7b">1</text>
+<line x1="110" y1="270.0" x2="760" y2="270.0" stroke="#d5dde6"/><text x="102" y="275.0" text-anchor="end" font-size="13" fill="#5b6b7b">10</text>
+<line x1="110" y1="220.0" x2="760" y2="220.0" stroke="#d5dde6"/><text x="102" y="225.0" text-anchor="end" font-size="13" fill="#5b6b7b">100</text>
+<line x1="110" y1="170.0" x2="760" y2="170.0" stroke="#d5dde6"/><text x="102" y="175.0" text-anchor="end" font-size="13" fill="#5b6b7b">1,000</text>
+<line x1="110" y1="120.0" x2="760" y2="120.0" stroke="#d5dde6"/><text x="102" y="125.0" text-anchor="end" font-size="13" fill="#5b6b7b">10,000</text>
+<line x1="110" y1="70.0" x2="760" y2="70.0" stroke="#d5dde6"/><text x="102" y="75.0" text-anchor="end" font-size="13" fill="#5b6b7b">100,000</text>
+<rect x="140" y="249.2513326014591" width="80" height="70.7486673985409" fill="#14a38b"/><text x="180" y="241.2513326014591" text-anchor="middle" font-size="14" font-weight="bold" fill="#1c2733">26</text><text x="180" y="342" text-anchor="middle" font-size="14" fill="#1c2733">2차원</text>
+<rect x="265" y="222.53049966775436" width="80" height="97.46950033224564" fill="#14a38b"/><text x="305" y="214.53049966775436" text-anchor="middle" font-size="14" font-weight="bold" fill="#1c2733">89</text><text x="305" y="342" text-anchor="middle" font-size="14" fill="#1c2733">4차원</text>
+<rect x="390" y="158.60566476931632" width="80" height="161.39433523068368" fill="#14a38b"/><text x="430" y="150.60566476931632" text-anchor="middle" font-size="14" font-weight="bold" fill="#1c2733">1,690</text><text x="430" y="342" text-anchor="middle" font-size="14" fill="#1c2733">8차원</text>
+<rect x="515" y="70.98142150295521" width="80" height="249.01857849704479" fill="#d9611c"/><text x="555" y="62.981421502955214" text-anchor="middle" font-size="14" font-weight="bold" fill="#1c2733">95,581</text><text x="555" y="342" text-anchor="middle" font-size="14" fill="#1c2733">16차원</text>
+<rect x="640" y="70.0" width="80" height="250.0" fill="#d9611c"/><text x="680" y="62.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#1c2733">100,000</text><text x="680" y="342" text-anchor="middle" font-size="14" fill="#1c2733">32차원</text>
+<line x1="110" y1="320" x2="760" y2="320" stroke="#1c2733"/>
+<text x="400" y="368" text-anchor="middle" font-size="13" fill="#5b6b7b">이 장의 KdTree(잎 8), 균등 분포 점, 질의 200개 평균. 32차원에서는 전수 탐색과 같아진다</text></svg>

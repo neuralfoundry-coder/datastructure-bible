@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Pretendard, sans-serif">
+<defs><marker id="a" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs>
+<rect width="800" height="420" fill="#ffffff"/>
+<text x="400" y="30" text-anchor="middle" font-size="20" fill="#1b3a6b" font-weight="bold">라인 메시징 저장소: 주 저장소를 바꾸다(LINE DevDay 2020)</text>
+<g font-size="14">
+<text x="190" y="65" text-anchor="middle" fill="#1b3a6b" font-weight="bold" font-size="16">이전</text>
+<rect x="40" y="80" width="300" height="60" rx="8" fill="#d9611c"/>
+<text x="190" y="107" text-anchor="middle" fill="#fff" font-weight="bold">Redis(주 저장소, 대부분 메모리)</text>
+<text x="190" y="128" text-anchor="middle" fill="#fff">자체 샤딩 클러스터</text>
+<rect x="40" y="175" width="300" height="45" rx="8" fill="#eef2f9" stroke="#b7950b"/>
+<text x="190" y="203" text-anchor="middle" fill="#b7950b">Kafka 작업 처리기(재시도)</text>
+<rect x="40" y="255" width="300" height="50" rx="8" fill="#1b3a6b"/>
+<text x="190" y="285" text-anchor="middle" fill="#fff">HBase(비동기 동기화)</text>
+<text x="190" y="335" text-anchor="middle" fill="#d9611c">트랜잭션 없음 -&gt; 경쟁 조건, 불일치</text>
+<text x="190" y="358" text-anchor="middle" fill="#d9611c">메모리 비용이 큰 기술 부채</text>
+<text x="600" y="65" text-anchor="middle" fill="#1b3a6b" font-weight="bold" font-size="16">이후</text>
+<rect x="450" y="80" width="300" height="50" rx="8" fill="#eef2f9" stroke="#d9611c" stroke-width="2"/>
+<text x="600" y="110" text-anchor="middle" fill="#d9611c">Redis(캐시, 읽기 대부분 처리)</text>
+<rect x="450" y="165" width="300" height="70" rx="8" fill="#1b3a6b"/>
+<text x="600" y="195" text-anchor="middle" fill="#fff" font-weight="bold">HBase(주 저장소, 단일 진실 원천)</text>
+<text x="600" y="218" text-anchor="middle" fill="#fff">HDFS 복제, 수평 확장, 롤링 업그레이드</text>
+<rect x="450" y="265" width="140" height="40" rx="6" fill="#14a38b"/><text x="520" y="290" text-anchor="middle" fill="#fff">HBase 클러스터 1</text>
+<rect x="610" y="265" width="140" height="40" rx="6" fill="#14a38b"/><text x="680" y="290" text-anchor="middle" fill="#fff">HBase 클러스터 2</text>
+<text x="600" y="335" text-anchor="middle" fill="#14a38b">핵심 영역은 이중 클러스터에 같은 자료,</text>
+<text x="600" y="358" text-anchor="middle" fill="#14a38b">가장 빠른 응답을 쓴다</text>
+</g>
+<g stroke="#5b6b7b" stroke-width="2" marker-end="url(#a)">
+<line x1="190" y1="140" x2="190" y2="172"/><line x1="190" y1="220" x2="190" y2="252"/>
+<line x1="600" y1="130" x2="600" y2="162"/><line x1="560" y1="235" x2="520" y2="262"/><line x1="640" y1="235" x2="680" y2="262"/>
+<line x1="350" y1="200" x2="440" y2="200"/>
+</g>
+<text x="400" y="400" text-anchor="middle" font-size="13" fill="#5b6b7b">발표 수치(2020): 활성 사용자 약 2억, 하루 메시지 약 40억 건, 하루 요청 약 2.7조 건</text>
+</svg>

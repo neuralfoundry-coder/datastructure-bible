@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" font-family="Pretendard, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker></defs>
+<rect width="800" height="330" fill="#fff"/>
+<text x="20" y="28" font-size="18" font-weight="bold" fill="#1b3a6b">GPU 해시 표: 수천 스레드가 CAS로 빈 칸을 차지한다</text>
+<g font-size="13" text-anchor="middle" fill="#fff">
+<rect x="60" y="55" width="110" height="34" rx="5" fill="#2e86c1"/><text x="115" y="77">스레드 0: 키 17</text>
+<rect x="230" y="55" width="110" height="34" rx="5" fill="#14a38b"/><text x="285" y="77">스레드 1: 키 42</text>
+<rect x="400" y="55" width="110" height="34" rx="5" fill="#6c3483"/><text x="455" y="77">스레드 2: 키 17</text>
+<rect x="570" y="55" width="110" height="34" rx="5" fill="#b7950b"/><text x="625" y="77">스레드 3: 키 99</text>
+</g>
+<g font-size="13" text-anchor="middle">
+<rect x="60" y="180" width="80" height="40" fill="#eef2f9" stroke="#5b6b7b"/><text x="100" y="205" fill="#5b6b7b">5</text>
+<rect x="140" y="180" width="80" height="40" fill="#2e86c1" stroke="#5b6b7b"/><text x="180" y="205" fill="#fff">17</text>
+<rect x="220" y="180" width="80" height="40" fill="#14a38b" stroke="#5b6b7b"/><text x="260" y="205" fill="#fff">42</text>
+<rect x="300" y="180" width="80" height="40" fill="#b7950b" stroke="#5b6b7b"/><text x="340" y="205" fill="#fff">99</text>
+<rect x="380" y="180" width="80" height="40" fill="#fff" stroke="#5b6b7b"/><text x="420" y="205" fill="#5b6b7b">빈 칸</text>
+<rect x="460" y="180" width="80" height="40" fill="#fff" stroke="#5b6b7b"/><text x="500" y="205" fill="#5b6b7b">빈 칸</text>
+<rect x="540" y="180" width="80" height="40" fill="#eef2f9" stroke="#5b6b7b"/><text x="580" y="205" fill="#5b6b7b">8</text>
+<rect x="620" y="180" width="80" height="40" fill="#fff" stroke="#5b6b7b"/><text x="660" y="205" fill="#5b6b7b">빈 칸</text>
+</g>
+<g stroke-width="2" fill="none">
+<line x1="115" y1="89" x2="175" y2="176" stroke="#2e86c1" marker-end="url(#a)"/>
+<line x1="285" y1="89" x2="185" y2="176" stroke="#d9611c" stroke-dasharray="5 3" marker-end="url(#r)"/>
+<path d="M 200 172 Q 230 150 255 176" stroke="#14a38b" marker-end="url(#a)"/>
+<line x1="455" y1="89" x2="190" y2="176" stroke="#6c3483" marker-end="url(#a)"/>
+<line x1="625" y1="89" x2="345" y2="176" stroke="#b7950b" marker-end="url(#a)"/>
+</g>
+<text x="60" y="255" font-size="13" fill="#1b3a6b">스레드 0과 1이 같은 칸을 노렸다. 0의 CAS(빈 칸→17)가 이기고, 1은 실패한 CAS가 돌려준 값 17을 보고 다음 칸으로 간다.</text>
+<text x="60" y="277" font-size="13" fill="#1b3a6b">스레드 2는 CAS가 실패했지만 돌려받은 값이 자기 키 17이므로 같은 칸에 값을 쓴다: 키마다 칸은 정확히 하나.</text>
+<text x="60" y="299" font-size="13" fill="#5b6b7b">선형 탐사는 이웃 칸이 같은 캐시 줄·같은 메모리 트랜잭션에 있어 GPU의 병합 접근(coalescing)과 잘 맞는다.</text>
+</svg>

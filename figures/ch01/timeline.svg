@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" font-family="Pretendard, sans-serif">
+<rect width="800" height="300" fill="#ffffff"/>
+<text x="400" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#1b3a6b">데이터를 담는 그릇의 130여 년</text>
+<line x1="40" y1="150" x2="770" y2="150" stroke="#1b3a6b" stroke-width="3"/>
+<polygon points="770,143 785,150 770,157" fill="#1b3a6b"/>
+<g font-size="13" text-anchor="middle">
+<circle cx="70" cy="150" r="7" fill="#d9611c"/><text x="70" y="125" font-weight="bold" fill="#d9611c">1890</text><text x="70" y="180" fill="#333">홀러리스</text><text x="70" y="197" fill="#333">천공카드</text>
+<circle cx="165" cy="150" r="7" fill="#2e86c1"/><text x="165" y="125" font-weight="bold" fill="#2e86c1">1945</text><text x="165" y="180" fill="#333">폰 노이만</text><text x="165" y="197" fill="#333">EDVAC 보고서</text>
+<circle cx="260" cy="150" r="7" fill="#14a38b"/><text x="260" y="125" font-weight="bold" fill="#14a38b">1956</text><text x="260" y="180" fill="#333">IPL 리스트</text><text x="260" y="197" fill="#333">(뉴얼·쇼·사이먼)</text>
+<circle cx="355" cy="150" r="7" fill="#6c3483"/><text x="355" y="125" font-weight="bold" fill="#6c3483">1968</text><text x="355" y="180" fill="#333">커누스</text><text x="355" y="197" fill="#333">TAOCP 1권</text>
+<circle cx="450" cy="150" r="7" fill="#b7950b"/><text x="450" y="125" font-weight="bold" fill="#b7950b">1972–74</text><text x="450" y="180" fill="#333">파나스·리스코프</text><text x="450" y="197" fill="#333">은닉·ADT</text>
+<circle cx="545" cy="150" r="7" fill="#1b3a6b"/><text x="545" y="125" font-weight="bold" fill="#1b3a6b">1976</text><text x="545" y="180" fill="#333">워스의 책</text><text x="545" y="197" fill="#333">알고리즘+자료구조</text>
+<circle cx="640" cy="150" r="7" fill="#d9611c"/><text x="640" y="125" font-weight="bold" fill="#d9611c">1994–98</text><text x="640" y="180" fill="#333">STL, 자바</text><text x="640" y="197" fill="#333">컬렉션</text>
+<circle cx="735" cy="150" r="7" fill="#14a38b"/><text x="735" y="125" font-weight="bold" fill="#14a38b">2006–07</text><text x="735" y="180" fill="#333">빅테이블</text><text x="735" y="197" fill="#333">다이너모</text>
+</g>
+<rect x="40" y="235" width="730" height="45" rx="6" fill="#eef2f9"/>
+<text x="405" y="263" text-anchor="middle" font-size="14" fill="#5b6b7b">종이 카드의 구멍 · 메모리 주소 · 추상 자료형 · 표준 컬렉션 · 행성 규모의 키-값 저장소</text>
+</svg>

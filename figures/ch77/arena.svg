@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" font-family="Pretendard, sans-serif">
+<defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1b3a6b"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14a38b"/></marker>
+<marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker></defs>
+<rect width="900" height="400" fill="#fff"/>
+<text x="450" y="28" font-size="19" font-weight="bold" text-anchor="middle" fill="#1b3a6b">세대 아레나: 같은 칸, 다른 세대</text>
+<g font-size="14">
+<text x="20" y="80" font-weight="bold" fill="#1b3a6b">전</text>
+<text x="20" y="250" font-weight="bold" fill="#1b3a6b">후</text>
+<!-- before row -->
+<g>
+<rect x="60" y="55" width="150" height="55" fill="#eef2f9" stroke="#1b3a6b"/><text x="135" y="78" text-anchor="middle" fill="#1b3a6b">칸 0 · 세대 0</text><text x="135" y="99" text-anchor="middle" fill="#14a38b">"세션-A"</text>
+<rect x="210" y="55" width="150" height="55" fill="#eef2f9" stroke="#1b3a6b"/><text x="285" y="78" text-anchor="middle" fill="#1b3a6b">칸 1 · 세대 3</text><text x="285" y="99" text-anchor="middle" fill="#14a38b">"세션-K"</text>
+<rect x="360" y="55" width="150" height="55" fill="#fff" stroke="#5b6b7b" stroke-dasharray="5 4"/><text x="435" y="78" text-anchor="middle" fill="#5b6b7b">칸 2 · 빈칸</text><text x="435" y="99" text-anchor="middle" fill="#5b6b7b">다음 세대 5</text>
+</g>
+<rect x="580" y="55" width="140" height="40" rx="6" fill="#fff" stroke="#2e86c1" stroke-width="2"/><text x="650" y="80" text-anchor="middle" fill="#2e86c1">h = (0, 0)</text>
+<path d="M580,70 L560,44 L135,44 L135,53" fill="none" stroke="#14a38b" stroke-width="2" marker-end="url(#g)"/>
+<text x="400" y="150" text-anchor="middle" fill="#5b6b7b" font-size="13">remove(h) 뒤 insert("세션-B")</text>
+<line x1="400" y1="158" x2="400" y2="196" stroke="#1b3a6b" stroke-width="2" marker-end="url(#m)"/>
+<!-- after row -->
+<rect x="60" y="225" width="150" height="55" fill="#eef2f9" stroke="#1b3a6b"/><text x="135" y="248" text-anchor="middle" fill="#1b3a6b">칸 0 · 세대 1</text><text x="135" y="269" text-anchor="middle" fill="#6c3483">"세션-B"</text>
+<rect x="210" y="225" width="150" height="55" fill="#eef2f9" stroke="#1b3a6b"/><text x="285" y="248" text-anchor="middle" fill="#1b3a6b">칸 1 · 세대 3</text><text x="285" y="269" text-anchor="middle" fill="#14a38b">"세션-K"</text>
+<rect x="360" y="225" width="150" height="55" fill="#fff" stroke="#5b6b7b" stroke-dasharray="5 4"/><text x="435" y="248" text-anchor="middle" fill="#5b6b7b">칸 2 · 빈칸</text><text x="435" y="269" text-anchor="middle" fill="#5b6b7b">다음 세대 5</text>
+<rect x="580" y="215" width="140" height="40" rx="6" fill="#fff" stroke="#d9611c" stroke-width="2"/><text x="650" y="240" text-anchor="middle" fill="#d9611c">옛 h = (0, 0)</text>
+<rect x="580" y="275" width="140" height="40" rx="6" fill="#fff" stroke="#6c3483" stroke-width="2"/><text x="650" y="300" text-anchor="middle" fill="#6c3483">새 h2 = (0, 1)</text>
+<path d="M580,232 L560,212 L110,212 L110,223" fill="none" stroke="#d9611c" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#o)"/>
+<path d="M580,300 L160,300 L160,284" fill="none" stroke="#6c3483" stroke-width="2" marker-end="url(#m)"/>
+<text x="740" y="240" fill="#d9611c" font-size="13">세대 0과 1 불일치</text><text x="740" y="258" fill="#d9611c" font-size="13">get은 None</text>
+<text x="740" y="300" fill="#6c3483" font-size="13">세대 일치</text>
+<rect x="60" y="330" width="780" height="50" rx="8" fill="#eef2f9"/>
+<text x="450" y="361" text-anchor="middle" fill="#1b3a6b">포인터는 주소만 기억하지만, 핸들은 "언제의 그 칸인가"까지 기억한다</text>
+</g>
+</svg>

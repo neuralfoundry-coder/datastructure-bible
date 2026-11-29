@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker></defs>
+<rect width="900" height="400" fill="white"/>
+<text x="180" y="40" font-size="14" fill="#5b6b7b" text-anchor="middle" font-weight="normal">구간 0 (h₀)</text>
+<rect x="60" y="55" width="60" height="40" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.2" rx="0"/>
+<text x="90" y="81" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="normal">B0</text>
+<rect x="120" y="55" width="60" height="40" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.2" rx="0"/>
+<text x="150" y="81" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="normal">B1</text>
+<rect x="180" y="55" width="60" height="40" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.2" rx="0"/>
+<text x="210" y="81" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="normal">B2</text>
+<rect x="240" y="55" width="60" height="40" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.2" rx="0"/>
+<text x="270" y="81" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="normal">B3</text>
+<text x="450" y="40" font-size="14" fill="#5b6b7b" text-anchor="middle" font-weight="normal">구간 1 (h₁)</text>
+<rect x="330" y="55" width="60" height="40" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.2" rx="0"/>
+<text x="360" y="81" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="normal">B4</text>
+<rect x="390" y="55" width="60" height="40" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.2" rx="0"/>
+<text x="420" y="81" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="normal">B5</text>
+<rect x="450" y="55" width="60" height="40" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.2" rx="0"/>
+<text x="480" y="81" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="normal">B6</text>
+<rect x="510" y="55" width="60" height="40" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.2" rx="0"/>
+<text x="540" y="81" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="normal">B7</text>
+<text x="720" y="40" font-size="14" fill="#5b6b7b" text-anchor="middle" font-weight="normal">구간 2 (h₂)</text>
+<rect x="600" y="55" width="60" height="40" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.2" rx="0"/>
+<text x="630" y="81" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="normal">B8</text>
+<rect x="660" y="55" width="60" height="40" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.2" rx="0"/>
+<text x="690" y="81" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="normal">B9</text>
+<rect x="720" y="55" width="60" height="40" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.2" rx="0"/>
+<text x="750" y="81" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="normal">B10</text>
+<rect x="780" y="55" width="60" height="40" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.2" rx="0"/>
+<text x="810" y="81" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="normal">B11</text>
+<circle cx="200" cy="230" r="18" fill="#d9611c"/><text x="200" y="235" font-size="15" fill="white" text-anchor="middle" font-weight="bold">a</text>
+<line x1="200" y1="212" x2="90" y2="97" stroke="#d9611c" stroke-width="1.6" opacity="0.8"/><line x1="200" y1="212" x2="360" y2="97" stroke="#d9611c" stroke-width="1.6" opacity="0.8"/><line x1="200" y1="212" x2="630" y2="97" stroke="#d9611c" stroke-width="1.6" opacity="0.8"/><circle cx="370" cy="230" r="18" fill="#2e86c1"/><text x="370" y="235" font-size="15" fill="white" text-anchor="middle" font-weight="bold">b</text>
+<line x1="370" y1="212" x2="150" y2="97" stroke="#2e86c1" stroke-width="1.6" opacity="0.8"/><line x1="370" y1="212" x2="360" y2="97" stroke="#2e86c1" stroke-width="1.6" opacity="0.8"/><line x1="370" y1="212" x2="690" y2="97" stroke="#2e86c1" stroke-width="1.6" opacity="0.8"/><circle cx="540" cy="230" r="18" fill="#14a38b"/><text x="540" y="235" font-size="15" fill="white" text-anchor="middle" font-weight="bold">c</text>
+<line x1="540" y1="212" x2="150" y2="97" stroke="#14a38b" stroke-width="1.6" opacity="0.8"/><line x1="540" y1="212" x2="420" y2="97" stroke="#14a38b" stroke-width="1.6" opacity="0.8"/><line x1="540" y1="212" x2="690" y2="97" stroke="#14a38b" stroke-width="1.6" opacity="0.8"/><circle cx="710" cy="230" r="18" fill="#6c3483"/><text x="710" y="235" font-size="15" fill="white" text-anchor="middle" font-weight="bold">d</text>
+<line x1="710" y1="212" x2="270" y2="97" stroke="#6c3483" stroke-width="1.6" opacity="0.8"/><line x1="710" y1="212" x2="420" y2="97" stroke="#6c3483" stroke-width="1.6" opacity="0.8"/><line x1="710" y1="212" x2="630" y2="97" stroke="#6c3483" stroke-width="1.6" opacity="0.8"/><text x="450" y="290" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="normal">키 = 세 칸을 잇는 하이퍼에지. 걸친 키가 하나뿐인 칸을 찾아 그 키를 떼어 낸다(벗겨내기)</text>
+<text x="450" y="315" font-size="13" fill="#14a38b" text-anchor="middle" font-weight="normal">떼어 낸 역순으로 지문을 채우면 B[h₀] ⊕ B[h₁] ⊕ B[h₂] = fp(x) 가 모든 키에서 성립한다</text>
+<rect x="40" y="340" width="200" height="36" fill="white" stroke="#5b6b7b" stroke-width="1.2" rx="3"/>
+<text x="140" y="363" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="normal">B0: a 만 걸침 → a 제거</text>
+<rect x="255" y="340" width="200" height="36" fill="white" stroke="#5b6b7b" stroke-width="1.2" rx="3"/>
+<text x="355" y="363" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="normal">B3: d 만 → d 제거</text>
+<line x1="240" y1="358" x2="253" y2="358" stroke="#5b6b7b" stroke-width="1.4" marker-end="url(#ar)"/>
+<rect x="470" y="340" width="200" height="36" fill="white" stroke="#5b6b7b" stroke-width="1.2" rx="3"/>
+<text x="570" y="363" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="normal">B4: b 만 → b 제거</text>
+<line x1="455" y1="358" x2="468" y2="358" stroke="#5b6b7b" stroke-width="1.4" marker-end="url(#ar)"/>
+<rect x="685" y="340" width="200" height="36" fill="white" stroke="#5b6b7b" stroke-width="1.2" rx="3"/>
+<text x="785" y="363" font-size="12" fill="#1b3a6b" text-anchor="middle" font-weight="normal">B5: c 만 → c 제거</text>
+<line x1="670" y1="358" x2="683" y2="358" stroke="#5b6b7b" stroke-width="1.4" marker-end="url(#ar)"/>
+</svg>

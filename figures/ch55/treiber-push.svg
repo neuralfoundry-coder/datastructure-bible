@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" font-family="Pretendard, sans-serif"><defs><marker id="a1b3a6b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b3a6b"/></marker><marker id="a14a38b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14a38b"/></marker><marker id="ad9611c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker><marker id="a2e86c1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e86c1"/></marker><marker id="ab7950b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b7950b"/></marker><marker id="a6c3483" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6c3483"/></marker><marker id="aeef2f9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#eef2f9"/></marker><marker id="a5b6b7b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs><rect width="900" height="330" fill="white"/><rect x="10" y="10" width="280" height="310" rx="6" fill="white" stroke="#5b6b7b" stroke-width="1"/>
+<text x="150" y="36" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="bold">(1) 새 노드 준비: C.next = head</text>
+<rect x="30" y="70" width="70" height="34" rx="6" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="65.0" y="91.55" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">head</text>
+<rect x="310" y="10" width="280" height="310" rx="6" fill="white" stroke="#5b6b7b" stroke-width="1"/>
+<text x="450" y="36" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="bold">(2) CAS(head, B, C) 성공</text>
+<rect x="330" y="70" width="70" height="34" rx="6" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="365.0" y="91.55" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">head</text>
+<rect x="610" y="10" width="280" height="310" rx="6" fill="white" stroke="#5b6b7b" stroke-width="1"/>
+<text x="750" y="36" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="bold">(3) 경합: 그사이 head가 D로 바뀜</text>
+<rect x="630" y="70" width="70" height="34" rx="6" fill="white" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="665.0" y="91.55" font-size="13" fill="#5b6b7b" text-anchor="middle" font-weight="normal">head</text>
+<rect x="180" y="150" width="60" height="34" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="210.0" y="171.9" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">B</text>
+<rect x="180" y="230" width="60" height="34" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="210.0" y="251.9" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">A</text>
+<line x1="210" y1="184" x2="210" y2="228" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<rect x="480" y="150" width="60" height="34" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="510.0" y="171.9" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">B</text>
+<rect x="480" y="230" width="60" height="34" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="510.0" y="251.9" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">A</text>
+<line x1="510" y1="184" x2="510" y2="228" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<rect x="780" y="150" width="60" height="34" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="810.0" y="171.9" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">B</text>
+<rect x="780" y="230" width="60" height="34" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="810.0" y="251.9" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">A</text>
+<line x1="810" y1="184" x2="810" y2="228" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<rect x="50" y="150" width="60" height="34" rx="6" fill="#e6f6f2" stroke="#14a38b" stroke-width="1.5"/>
+<text x="80.0" y="171.9" font-size="14" fill="#14a38b" text-anchor="middle" font-weight="normal">C</text>
+<line x1="110" y1="167" x2="178" y2="167" stroke="#14a38b" stroke-width="1.8" marker-end="url(#a14a38b)"/>
+<line x1="100" y1="87" x2="180" y2="150" stroke="#1b3a6b" stroke-width="1.8" marker-end="url(#a1b3a6b)"/>
+<text x="80" y="215" font-size="12" fill="#14a38b" text-anchor="middle" font-weight="normal">아직 나만 앎</text>
+<rect x="350" y="150" width="60" height="34" rx="6" fill="#e6f6f2" stroke="#14a38b" stroke-width="1.5"/>
+<text x="380.0" y="171.9" font-size="14" fill="#14a38b" text-anchor="middle" font-weight="normal">C</text>
+<line x1="410" y1="167" x2="478" y2="167" stroke="#14a38b" stroke-width="1.8" marker-end="url(#a14a38b)"/>
+<line x1="400" y1="87" x2="370" y2="148" stroke="#14a38b" stroke-width="1.8" marker-end="url(#a14a38b)"/>
+<text x="450" y="290" font-size="12" fill="#14a38b" text-anchor="middle" font-weight="normal">head가 B 그대로였다: 교체 완료</text>
+<rect x="650" y="150" width="60" height="34" rx="6" fill="#e6f6f2" stroke="#14a38b" stroke-width="1.5"/>
+<text x="680.0" y="171.9" font-size="14" fill="#14a38b" text-anchor="middle" font-weight="normal">C</text>
+<line x1="710" y1="167" x2="778" y2="167" stroke="#14a38b" stroke-width="1.8" marker-end="url(#a14a38b)" stroke-dasharray="4 3"/>
+<rect x="720" y="70" width="60" height="34" rx="6" fill="#fbe9df" stroke="#d9611c" stroke-width="1.5"/>
+<text x="750.0" y="91.9" font-size="14" fill="#d9611c" text-anchor="middle" font-weight="normal">D</text>
+<line x1="700" y1="87" x2="718" y2="87" stroke="#d9611c" stroke-width="1.8" marker-end="url(#ad9611c)"/>
+<path d="M750,104 L800,148" fill="none" stroke="#d9611c" stroke-width="1.8" marker-end="url(#ad9611c)"/>
+<text x="750" y="290" font-size="12" fill="#d9611c" text-anchor="middle" font-weight="normal">기대값 B와 달라 CAS 실패</text>
+<text x="750" y="308" font-size="12" fill="#d9611c" text-anchor="middle" font-weight="normal">C.next = D로 고쳐 다시 시도</text></svg>

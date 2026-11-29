@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Pretendard, sans-serif">
+<defs><marker id="a" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#5b6b7b"/></marker></defs>
+<rect width="800" height="420" fill="#ffffff"/>
+<text x="400" y="30" text-anchor="middle" font-size="20" fill="#1b3a6b" font-weight="bold">TAO의 2계층 캐시와 MySQL 샤드</text>
+<g font-size="15">
+<rect x="40" y="60" width="720" height="70" rx="8" fill="#eef2f9" stroke="#2e86c1"/>
+<text x="60" y="85" fill="#1b3a6b" font-weight="bold">웹 서버(PHP)</text>
+<text x="60" y="112" fill="#5b6b7b">obj_get, assoc_range, assoc_count, assoc_add ...</text>
+<rect x="40" y="165" width="340" height="80" rx="8" fill="#ffffff" stroke="#14a38b" stroke-width="2"/>
+<text x="210" y="195" text-anchor="middle" fill="#14a38b" font-weight="bold">팔로워 계층(지역 A)</text>
+<text x="210" y="222" text-anchor="middle" fill="#5b6b7b">읽기 대부분을 처리</text>
+<rect x="420" y="165" width="340" height="80" rx="8" fill="#ffffff" stroke="#14a38b" stroke-width="2"/>
+<text x="590" y="195" text-anchor="middle" fill="#14a38b" font-weight="bold">팔로워 계층(지역 B)</text>
+<text x="590" y="222" text-anchor="middle" fill="#5b6b7b">읽기 대부분을 처리</text>
+<rect x="200" y="280" width="400" height="55" rx="8" fill="#ffffff" stroke="#d9611c" stroke-width="2"/>
+<text x="400" y="303" text-anchor="middle" fill="#d9611c" font-weight="bold">리더 계층</text>
+<text x="400" y="325" text-anchor="middle" fill="#5b6b7b">미스와 모든 쓰기를 샤드 DB로 전달</text>
+<rect x="200" y="360" width="400" height="45" rx="8" fill="#1b3a6b"/>
+<text x="400" y="389" text-anchor="middle" fill="#ffffff" font-weight="bold">MySQL 샤드(객체·연관 표)</text>
+</g>
+<g stroke="#5b6b7b" stroke-width="2" marker-end="url(#a)">
+<line x1="210" y1="130" x2="210" y2="162"/><line x1="590" y1="130" x2="590" y2="162"/>
+<line x1="210" y1="245" x2="300" y2="277"/><line x1="590" y1="245" x2="500" y2="277"/>
+<line x1="400" y1="335" x2="400" y2="357"/>
+</g>
+<path d="M 600 300 C 700 300, 720 260, 700 248" stroke="#6c3483" stroke-width="2" fill="none" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<text x="640" y="350" font-size="13" fill="#6c3483">무효화 메시지</text>
+</svg>

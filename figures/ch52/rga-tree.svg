@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" font-family="Pretendard, sans-serif"><defs><marker id="aP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1b3a6b"/></marker><marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14a38b"/></marker><marker id="aO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker><marker id="aB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e86c1"/></marker><marker id="aY" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b7950b"/></marker><marker id="aV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6c3483"/></marker><marker id="aL" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#eef2f9"/></marker><marker id="aK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs><rect width="860" height="400" fill="white"/><text x="430" y="30" font-size="17" fill="#1b3a6b" text-anchor="middle" font-weight="bold">RGA: "누구 뒤에 넣었나" 트리를 형제 Id 내림차순으로 깊이 우선 순회</text>
+<rect x="145" y="60" width="110" height="40" rx="6" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="200.0" y="84.9" font-size="14" fill="#1b3a6b" text-anchor="middle">시작</text>
+<rect x="145" y="140" width="110" height="40" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="200.0" y="164.9" font-size="14" fill="#1b3a6b" text-anchor="middle">H (1,A)</text>
+<rect x="55" y="230" width="110" height="40" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="110.0" y="254.9" font-size="14" fill="#1b3a6b" text-anchor="middle">A (2,A)</text>
+<rect x="235" y="230" width="110" height="40" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="290.0" y="254.9" font-size="14" fill="#1b3a6b" text-anchor="middle">B (2,B)</text>
+<rect x="235" y="310" width="110" height="40" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="290.0" y="334.9" font-size="14" fill="#1b3a6b" text-anchor="middle">! (3,B)</text>
+<line x1="200" y1="100" x2="200" y2="138" stroke="#1b3a6b" stroke-width="1.6" marker-end="url(#aP)"/>
+<line x1="200" y1="180" x2="110" y2="228" stroke="#1b3a6b" stroke-width="1.6" marker-end="url(#aP)"/>
+<line x1="200" y1="180" x2="290" y2="228" stroke="#1b3a6b" stroke-width="1.6" marker-end="url(#aP)"/>
+<line x1="290" y1="270" x2="290" y2="308" stroke="#1b3a6b" stroke-width="1.6" marker-end="url(#aP)"/>
+<text x="200" y="300" font-size="12" fill="#d9611c" text-anchor="middle">같은 부모: 큰 Id가 먼저</text>
+<text x="640" y="90" font-size="16" fill="#14a38b" text-anchor="middle" font-weight="bold">순회 결과(문서)</text>
+<rect x="540" y="110" width="50" height="46" rx="6" fill="#d5f2ec" stroke="#14a38b" stroke-width="1.5"/>
+<text x="565.0" y="140.0" font-size="20" fill="#1b3a6b" text-anchor="middle">H</text>
+<rect x="595" y="110" width="50" height="46" rx="6" fill="#d5f2ec" stroke="#14a38b" stroke-width="1.5"/>
+<text x="620.0" y="140.0" font-size="20" fill="#1b3a6b" text-anchor="middle">B</text>
+<rect x="650" y="110" width="50" height="46" rx="6" fill="#d5f2ec" stroke="#14a38b" stroke-width="1.5"/>
+<text x="675.0" y="140.0" font-size="20" fill="#1b3a6b" text-anchor="middle">!</text>
+<rect x="705" y="110" width="50" height="46" rx="6" fill="#d5f2ec" stroke="#14a38b" stroke-width="1.5"/>
+<text x="730.0" y="140.0" font-size="20" fill="#1b3a6b" text-anchor="middle">A</text>
+<text x="640" y="200" font-size="14" fill="#5b6b7b" text-anchor="middle">(2,B) &gt; (2,A) 이므로 B 가지가 먼저</text>
+<text x="640" y="230" font-size="14" fill="#5b6b7b" text-anchor="middle">자손의 Id는 조상보다 항상 크다</text>
+<text x="640" y="260" font-size="14" fill="#5b6b7b" text-anchor="middle">그래서 평평한 배열에서는 "뒤에 오는 더 큰</text>
+<text x="640" y="284" font-size="14" fill="#5b6b7b" text-anchor="middle">Id들을 건너뛴 뒤" 끼워 넣으면 된다</text>
+<text x="640" y="330" font-size="15" fill="#1b3a6b" text-anchor="middle" font-weight="bold">Id = (람포트 시각, 복제본)</text></svg>

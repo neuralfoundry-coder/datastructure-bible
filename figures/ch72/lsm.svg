@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="Pretendard, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs>
+<rect width="800" height="400" fill="#fff"/>
+<text x="400" y="24" font-size="17" text-anchor="middle" fill="#1b3a6b">빅테이블 태블릿 서버의 쓰기와 읽기 경로</text>
+<g font-size="14" text-anchor="middle">
+<rect x="30" y="50" width="110" height="40" rx="6" fill="#eef2f9" stroke="#5b6b7b"/><text x="85" y="75">쓰기 요청</text>
+<rect x="200" y="50" width="170" height="40" rx="6" fill="#b7950b"/><text x="285" y="75" fill="#fff">커밋 로그 (GFS)</text>
+<rect x="430" y="50" width="170" height="40" rx="6" fill="#d9611c"/><text x="515" y="75" fill="#fff">멤테이블 (정렬, RAM)</text>
+<g stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"><line x1="140" y1="70" x2="198" y2="70"/><line x1="370" y1="70" x2="428" y2="70"/><line x1="515" y1="90" x2="515" y2="138"/></g>
+<text x="285" y="108" font-size="12" fill="#5b6b7b">1. 먼저 로그에 덧붙인다</text><text x="640" y="108" font-size="12" fill="#5b6b7b">2. 메모리 정렬 구조에 넣는다</text>
+<text x="455" y="128" font-size="12" fill="#5b6b7b">차면: 마이너 압축</text>
+<g fill="#1b3a6b"><rect x="380" y="140" width="80" height="34" rx="4"/><rect x="470" y="140" width="80" height="34" rx="4"/><rect x="560" y="140" width="80" height="34" rx="4" fill="#2e86c1"/></g>
+<text x="420" y="162" fill="#fff">SST 1</text><text x="510" y="162" fill="#fff">SST 2</text><text x="600" y="162" fill="#fff">SST 3 (새)</text>
+<text x="230" y="162" fill="#1c2733">GFS 위의 불변 SSTable 들</text>
+<g stroke="#5b6b7b" stroke-width="1.5" marker-end="url(#a)"><line x1="510" y1="176" x2="510" y2="218"/></g>
+<text x="620" y="205" font-size="12" fill="#5b6b7b">병합·메이저 압축</text>
+<rect x="420" y="220" width="180" height="34" rx="4" fill="#14a38b"/><text x="510" y="242" fill="#fff">SST (묘비 제거)</text>
+</g>
+<g font-size="14" fill="#1c2733">
+<text x="30" y="295" fill="#1b3a6b">SSTable 내부</text>
+<g stroke="#5b6b7b" fill="#eef2f9"><rect x="30" y="305" width="70" height="40"/><rect x="100" y="305" width="70" height="40"/><rect x="170" y="305" width="70" height="40"/><rect x="240" y="305" width="70" height="40"/><rect x="310" y="305" width="90" height="40" fill="#fdf2e9"/><rect x="400" y="305" width="90" height="40" fill="#e8f6f3"/></g>
+<g font-size="12" text-anchor="middle"><text x="65" y="330">블록 64KB</text><text x="135" y="330">블록</text><text x="205" y="330">블록</text><text x="275" y="330">...</text><text x="355" y="330">블록 색인</text><text x="445" y="330">블룸 필터</text></g>
+<text x="30" y="372" font-size="13">읽기 = 멤테이블 + 모든 SSTable 의 병합 뷰. 블룸 필터가 "이 파일엔 없다"를 디스크 접근 없이 답한다.</text>
+<text x="30" y="392" font-size="13">색인은 열 때 메모리에 올리므로 블록 하나를 찾는 데 디스크 탐색은 한 번이면 된다.</text>
+</g>
+</svg>

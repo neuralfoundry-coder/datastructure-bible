@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="Pretendard, sans-serif">
+<rect width="800" height="400" fill="#fff"/>
+<text x="400" y="26" text-anchor="middle" font-size="18" font-weight="bold" fill="#1b3a6b">용량 4 링 버퍼의 상태 변화 (녹색 = 초기화된 칸, 회색 = 미초기화)</text>
+<g font-size="14">
+<!-- row template: label at x=20, cells at x=300.. -->
+<text x="20" y="80" fill="#1b3a6b">① 새 버퍼</text><text x="20" y="98" fill="#5b6b7b" font-size="12">head=0, len=0</text>
+<g><rect x="300" y="60" width="80" height="44" fill="#eef2f9" stroke="#5b6b7b"/><rect x="380" y="60" width="80" height="44" fill="#eef2f9" stroke="#5b6b7b"/><rect x="460" y="60" width="80" height="44" fill="#eef2f9" stroke="#5b6b7b"/><rect x="540" y="60" width="80" height="44" fill="#eef2f9" stroke="#5b6b7b"/></g>
+<text x="340" y="122" text-anchor="middle" fill="#d9611c" font-size="12">head</text>
+
+<text x="20" y="160" fill="#1b3a6b">② push_back(a), push_back(b)</text><text x="20" y="178" fill="#5b6b7b" font-size="12">head=0, len=2</text>
+<rect x="300" y="140" width="80" height="44" fill="#14a38b" stroke="#5b6b7b"/><text x="340" y="168" text-anchor="middle" fill="#fff">a</text>
+<rect x="380" y="140" width="80" height="44" fill="#14a38b" stroke="#5b6b7b"/><text x="420" y="168" text-anchor="middle" fill="#fff">b</text>
+<rect x="460" y="140" width="80" height="44" fill="#eef2f9" stroke="#5b6b7b"/><rect x="540" y="140" width="80" height="44" fill="#eef2f9" stroke="#5b6b7b"/>
+<text x="340" y="202" text-anchor="middle" fill="#d9611c" font-size="12">head</text>
+
+<text x="20" y="240" fill="#1b3a6b">③ push_front(c): 칸 3으로 감김</text><text x="20" y="258" fill="#5b6b7b" font-size="12">head=3, len=3: 논리 순서 c, a, b</text>
+<rect x="300" y="220" width="80" height="44" fill="#14a38b" stroke="#5b6b7b"/><text x="340" y="248" text-anchor="middle" fill="#fff">a</text>
+<rect x="380" y="220" width="80" height="44" fill="#14a38b" stroke="#5b6b7b"/><text x="420" y="248" text-anchor="middle" fill="#fff">b</text>
+<rect x="460" y="220" width="80" height="44" fill="#eef2f9" stroke="#5b6b7b"/>
+<rect x="540" y="220" width="80" height="44" fill="#14a38b" stroke="#5b6b7b"/><text x="580" y="248" text-anchor="middle" fill="#fff">c</text>
+<text x="580" y="282" text-anchor="middle" fill="#d9611c" font-size="12">head</text>
+
+<text x="20" y="320" fill="#d9611c">④ 버그판: head를 0에 묶어 둠</text><text x="20" y="338" fill="#5b6b7b" font-size="12">c가 a를 덮어써 a가 사라진다</text>
+<rect x="300" y="300" width="80" height="44" fill="#d9611c" stroke="#5b6b7b"/><text x="340" y="328" text-anchor="middle" fill="#fff">c (a 덮임)</text>
+<rect x="380" y="300" width="80" height="44" fill="#14a38b" stroke="#5b6b7b"/><text x="420" y="328" text-anchor="middle" fill="#fff">b</text>
+<rect x="460" y="300" width="80" height="44" fill="#d9611c" fill-opacity="0.25" stroke="#d9611c" stroke-dasharray="4 3"/><text x="500" y="328" text-anchor="middle" fill="#d9611c" font-size="12">빈칸!</text>
+<rect x="540" y="300" width="80" height="44" fill="#eef2f9" stroke="#5b6b7b"/>
+<text x="340" y="362" text-anchor="middle" fill="#d9611c" font-size="12">head</text>
+</g>
+<g font-size="12" fill="#5b6b7b"><text x="340" y="52" text-anchor="middle">칸 0</text><text x="420" y="52" text-anchor="middle">칸 1</text><text x="500" y="52" text-anchor="middle">칸 2</text><text x="580" y="52" text-anchor="middle">칸 3</text></g>
+<text x="400" y="390" text-anchor="middle" font-size="13" fill="#1b3a6b">unsafe 판에서 ④의 빈칸을 assume_init_read 하면 정의되지 않은 동작(UB)이 된다</text>
+</svg>

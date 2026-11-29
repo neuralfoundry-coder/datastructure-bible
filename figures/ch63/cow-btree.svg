@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" font-family="Pretendard, sans-serif"><defs><marker id="amain" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b3a6b"/></marker><marker id="aacc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14a38b"/></marker><marker id="aorg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker><marker id="ablue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e86c1"/></marker><marker id="ayel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b7950b"/></marker><marker id="apur" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6c3483"/></marker><marker id="abg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#eef2f9"/></marker><marker id="agray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs><rect width="900" height="420" fill="white"/>
+<text x="450.0" y="26" font-size="15" fill="#1b3a6b" text-anchor="middle" font-weight="bold">카피 온 라이트 B-트리: 잎 하나를 고치면 경로만 새로 쓴다</text>
+<text x="220" y="60" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="bold">판 1 (스냅숏)</text>
+<line x1="220" y1="110" x2="110" y2="170" stroke="#1b3a6b" stroke-width="1.6" marker-end="url(#amain)"/>
+<line x1="220" y1="110" x2="330" y2="170" stroke="#1b3a6b" stroke-width="1.6" marker-end="url(#amain)"/>
+<line x1="110" y1="200" x2="70" y2="270" stroke="#1b3a6b" stroke-width="1.6" marker-end="url(#amain)"/>
+<line x1="110" y1="200" x2="160" y2="270" stroke="#1b3a6b" stroke-width="1.6" marker-end="url(#amain)"/>
+<line x1="330" y1="200" x2="290" y2="270" stroke="#1b3a6b" stroke-width="1.6" marker-end="url(#amain)"/>
+<line x1="330" y1="200" x2="380" y2="270" stroke="#1b3a6b" stroke-width="1.6" marker-end="url(#amain)"/>
+<rect x="180" y="80" width="80" height="30" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="220.0" y="99.2" font-size="12" fill="#1b3a6b" text-anchor="middle">R</text>
+<rect x="70" y="170" width="80" height="30" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="110.0" y="189.2" font-size="12" fill="#1b3a6b" text-anchor="middle">A</text>
+<rect x="290" y="170" width="80" height="30" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="330.0" y="189.2" font-size="12" fill="#1b3a6b" text-anchor="middle">B</text>
+<rect x="30" y="270" width="80" height="30" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="70.0" y="289.2" font-size="12" fill="#1b3a6b" text-anchor="middle">a1</text>
+<rect x="120" y="270" width="80" height="30" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="160.0" y="289.2" font-size="12" fill="#1b3a6b" text-anchor="middle">a2</text>
+<rect x="250" y="270" width="80" height="30" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="290.0" y="289.2" font-size="12" fill="#1b3a6b" text-anchor="middle">b1</text>
+<rect x="340" y="270" width="80" height="30" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="380.0" y="289.2" font-size="12" fill="#1b3a6b" text-anchor="middle">b2</text>
+<text x="670" y="60" font-size="13" fill="#14a38b" text-anchor="middle" font-weight="bold">판 2 (b2를 고친 뒤)</text>
+<rect x="630" y="80" width="80" height="30" rx="6" fill="#e6f6f2" stroke="#14a38b" stroke-width="1.5"/>
+<text x="670.0" y="99.2" font-size="12" fill="#14a38b" text-anchor="middle">R'</text>
+<rect x="740" y="170" width="80" height="30" rx="6" fill="#e6f6f2" stroke="#14a38b" stroke-width="1.5"/>
+<text x="780.0" y="189.2" font-size="12" fill="#14a38b" text-anchor="middle">B'</text>
+<rect x="790" y="270" width="80" height="30" rx="6" fill="#e6f6f2" stroke="#14a38b" stroke-width="1.5"/>
+<text x="830.0" y="289.2" font-size="12" fill="#14a38b" text-anchor="middle">b2'</text>
+<line x1="670" y1="110" x2="780" y2="170" stroke="#14a38b" stroke-width="1.6" marker-end="url(#aacc)"/>
+<line x1="780" y1="200" x2="830" y2="270" stroke="#14a38b" stroke-width="1.6" marker-end="url(#aacc)"/>
+<path d="M 630 100 C 420 120 210 150 152 180" fill="none" stroke="#14a38b" stroke-width="1.6" marker-end="url(#aacc)" stroke-dasharray="5 3"/>
+<path d="M 742 195 C 580 260 400 250 332 280" fill="none" stroke="#14a38b" stroke-width="1.6" marker-end="url(#aacc)" stroke-dasharray="5 3"/>
+<rect x="30" y="330" width="840" height="70" rx="6" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="450" y="355" font-size="12" fill="#1b3a6b" text-anchor="middle">새로 쓴 노드는 R', B', b2' 셋(트리 높이만큼). A, a1, a2, b1은 두 판이 공유한다(점선).</text>
+<text x="450" y="380" font-size="12" fill="#1b3a6b" text-anchor="middle">판 1의 뿌리 R을 보관하면 그것이 스냅숏이다. 뿌리 포인터 교체 한 번이 커밋 지점이다.</text></svg>

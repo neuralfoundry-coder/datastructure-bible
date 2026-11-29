@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="Pretendard, sans-serif">
+<rect width="800" height="400" fill="#fff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#5b6b7b"/></marker></defs>
+<text x="400" y="26" text-anchor="middle" font-size="17" font-weight="bold" fill="#1b3a6b">래치 크래빙: 게처럼 한 발씩, 안전하면 뒤 발을 뗀다</text>
+<g font-size="13">
+<g id="col">
+</g>
+<text x="130" y="60" text-anchor="middle" font-weight="bold" fill="#1b3a6b">(1) 뿌리 A 래치</text>
+<text x="400" y="60" text-anchor="middle" font-weight="bold" fill="#1b3a6b">(2) 자식 B 잡음, B 안전</text>
+<text x="670" y="60" text-anchor="middle" font-weight="bold" fill="#1b3a6b">(3) 잎 D 꽉 참: B 유지</text>
+<!-- column 1 -->
+<rect x="90" y="80" width="80" height="40" rx="4" fill="#d9611c"/><text x="130" y="105" text-anchor="middle" fill="#fff">A 뿌리</text>
+<rect x="90" y="170" width="80" height="40" rx="4" fill="#eef2f9" stroke="#5b6b7b"/><text x="130" y="195" text-anchor="middle" fill="#1b3a6b">B</text>
+<rect x="90" y="260" width="80" height="40" rx="4" fill="#eef2f9" stroke="#5b6b7b"/><text x="130" y="285" text-anchor="middle" fill="#1b3a6b">D 잎</text>
+<line x1="130" y1="120" x2="130" y2="168" stroke="#5b6b7b" marker-end="url(#a)"/><line x1="130" y1="210" x2="130" y2="258" stroke="#5b6b7b" marker-end="url(#a)"/>
+<!-- column 2 -->
+<rect x="360" y="80" width="80" height="40" rx="4" fill="#eef2f9" stroke="#5b6b7b" stroke-dasharray="4 3"/><text x="400" y="105" text-anchor="middle" fill="#5b6b7b">A 해제</text>
+<rect x="360" y="170" width="80" height="40" rx="4" fill="#d9611c"/><text x="400" y="195" text-anchor="middle" fill="#fff">B (2/3)</text>
+<rect x="360" y="260" width="80" height="40" rx="4" fill="#eef2f9" stroke="#5b6b7b"/><text x="400" y="285" text-anchor="middle" fill="#1b3a6b">D 잎</text>
+<line x1="400" y1="120" x2="400" y2="168" stroke="#5b6b7b" marker-end="url(#a)"/><line x1="400" y1="210" x2="400" y2="258" stroke="#5b6b7b" marker-end="url(#a)"/>
+<!-- column 3 -->
+<rect x="630" y="80" width="80" height="40" rx="4" fill="#eef2f9" stroke="#5b6b7b" stroke-dasharray="4 3"/><text x="670" y="105" text-anchor="middle" fill="#5b6b7b">A</text>
+<rect x="630" y="170" width="80" height="40" rx="4" fill="#d9611c"/><text x="670" y="195" text-anchor="middle" fill="#fff">B 유지</text>
+<rect x="630" y="260" width="80" height="40" rx="4" fill="#d9611c"/><text x="670" y="285" text-anchor="middle" fill="#fff">D (3/3)</text>
+<line x1="670" y1="120" x2="670" y2="168" stroke="#5b6b7b" marker-end="url(#a)"/><line x1="670" y1="210" x2="670" y2="258" stroke="#5b6b7b" marker-end="url(#a)"/>
+<text x="400" y="340" text-anchor="middle" fill="#5b6b7b">주황 = 쓰기 래치를 쥔 노드. "안전" = 이번 삽입으로 쪼개지지 않음(키 수 &lt; 최대)</text>
+<text x="400" y="362" text-anchor="middle" fill="#5b6b7b">D가 쪼개지면 B에 구분 키가 들어가지만 B는 안전하므로 분할이 B에서 멈춘다. A는 일찍 풀어 동시성을 얻는다</text>
+<text x="400" y="384" text-anchor="middle" fill="#5b6b7b">낙관적 크래빙: 내부 노드는 읽기 래치로 내려가고, 잎이 안전하지 않을 때만 쓰기 래치로 다시 내려간다</text>
+</g>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Pretendard, sans-serif">
+<rect width="760" height="300" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs>
+<text x="20" y="54" font-size="14" fill="#5b6b7b">짧은 A</text><text x="20" y="144" font-size="14" fill="#5b6b7b">긴 B</text>
+<rect x="100" y="32" width="50" height="32" rx="4" fill="#d9611c"/><text x="125" y="54" font-size="14" fill="#fff" text-anchor="middle">5</text>
+<rect x="160" y="32" width="50" height="32" rx="4" fill="#d9611c"/><text x="185" y="54" font-size="14" fill="#fff" text-anchor="middle">40</text>
+<rect x="220" y="32" width="50" height="32" rx="4" fill="#d9611c"/><text x="245" y="54" font-size="14" fill="#fff" text-anchor="middle">90</text>
+<rect x="100" y="122" width="23" height="32" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="0.5"/><text x="111.5" y="143" font-size="10" fill="#1b3a6b" text-anchor="middle">2</text>
+<rect x="126" y="122" width="23" height="32" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="0.5"/><text x="137.5" y="143" font-size="10" fill="#1b3a6b" text-anchor="middle">6</text>
+<rect x="152" y="122" width="23" height="32" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="0.5"/><text x="163.5" y="143" font-size="10" fill="#1b3a6b" text-anchor="middle">10</text>
+<rect x="178" y="122" width="23" height="32" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="0.5"/><text x="189.5" y="143" font-size="10" fill="#1b3a6b" text-anchor="middle">14</text>
+<rect x="204" y="122" width="23" height="32" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="0.5"/><text x="215.5" y="143" font-size="10" fill="#1b3a6b" text-anchor="middle">18</text>
+<rect x="230" y="122" width="23" height="32" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="0.5"/><text x="241.5" y="143" font-size="10" fill="#1b3a6b" text-anchor="middle">22</text>
+<rect x="256" y="122" width="23" height="32" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="0.5"/><text x="267.5" y="143" font-size="10" fill="#1b3a6b" text-anchor="middle">26</text>
+<rect x="282" y="122" width="23" height="32" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="0.5"/><text x="293.5" y="143" font-size="10" fill="#1b3a6b" text-anchor="middle">30</text>
+<rect x="308" y="122" width="23" height="32" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="0.5"/><text x="319.5" y="143" font-size="10" fill="#1b3a6b" text-anchor="middle">34</text>
+<rect x="334" y="122" width="23" height="32" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="0.5"/><text x="345.5" y="143" font-size="10" fill="#1b3a6b" text-anchor="middle">38</text>
+<rect x="360" y="122" width="23" height="32" rx="3" fill="#14a38b" stroke="#1b3a6b" stroke-width="0.5"/><text x="371.5" y="143" font-size="10" fill="#fff" text-anchor="middle">42</text>
+<rect x="386" y="122" width="23" height="32" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="0.5"/><text x="397.5" y="143" font-size="10" fill="#1b3a6b" text-anchor="middle">46</text>
+<rect x="412" y="122" width="23" height="32" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="0.5"/><text x="423.5" y="143" font-size="10" fill="#1b3a6b" text-anchor="middle">50</text>
+<rect x="438" y="122" width="23" height="32" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="0.5"/><text x="449.5" y="143" font-size="10" fill="#1b3a6b" text-anchor="middle">54</text>
+<rect x="464" y="122" width="23" height="32" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="0.5"/><text x="475.5" y="143" font-size="10" fill="#1b3a6b" text-anchor="middle">58</text>
+<rect x="490" y="122" width="23" height="32" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="0.5"/><text x="501.5" y="143" font-size="10" fill="#1b3a6b" text-anchor="middle">62</text>
+<rect x="516" y="122" width="23" height="32" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="0.5"/><text x="527.5" y="143" font-size="10" fill="#1b3a6b" text-anchor="middle">66</text>
+<rect x="542" y="122" width="23" height="32" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="0.5"/><text x="553.5" y="143" font-size="10" fill="#1b3a6b" text-anchor="middle">70</text>
+<rect x="568" y="122" width="23" height="32" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="0.5"/><text x="579.5" y="143" font-size="10" fill="#1b3a6b" text-anchor="middle">74</text>
+<rect x="594" y="122" width="23" height="32" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="0.5"/><text x="605.5" y="143" font-size="10" fill="#1b3a6b" text-anchor="middle">78</text>
+<rect x="620" y="122" width="23" height="32" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="0.5"/><text x="631.5" y="143" font-size="10" fill="#1b3a6b" text-anchor="middle">82</text>
+<rect x="646" y="122" width="23" height="32" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="0.5"/><text x="657.5" y="143" font-size="10" fill="#1b3a6b" text-anchor="middle">86</text>
+<rect x="672" y="122" width="23" height="32" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="0.5"/><text x="683.5" y="143" font-size="10" fill="#1b3a6b" text-anchor="middle">90</text>
+<rect x="698" y="122" width="23" height="32" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="0.5"/><text x="709.5" y="143" font-size="10" fill="#1b3a6b" text-anchor="middle">94</text>
+<rect x="724" y="122" width="23" height="32" rx="3" fill="#eef2f9" stroke="#1b3a6b" stroke-width="0.5"/><text x="735.5" y="143" font-size="10" fill="#1b3a6b" text-anchor="middle">98</text>
+<path d="M137.5,180 l0,-20" stroke="#6c3483" stroke-width="2" marker-end="url(#ar)"/>
+<text x="137.5" y="196" font-size="11" fill="#6c3483" text-anchor="middle">1</text>
+<path d="M163.5,180 l0,-20" stroke="#6c3483" stroke-width="2" marker-end="url(#ar)"/>
+<text x="163.5" y="196" font-size="11" fill="#6c3483" text-anchor="middle">2</text>
+<path d="M189.5,180 l0,-20" stroke="#6c3483" stroke-width="2" marker-end="url(#ar)"/>
+<text x="189.5" y="196" font-size="11" fill="#6c3483" text-anchor="middle">3</text>
+<path d="M241.5,180 l0,-20" stroke="#6c3483" stroke-width="2" marker-end="url(#ar)"/>
+<text x="241.5" y="196" font-size="11" fill="#6c3483" text-anchor="middle">4</text>
+<path d="M345.5,180 l0,-20" stroke="#6c3483" stroke-width="2" marker-end="url(#ar)"/>
+<text x="345.5" y="196" font-size="11" fill="#6c3483" text-anchor="middle">5</text>
+<path d="M553.5,180 l0,-20" stroke="#6c3483" stroke-width="2" marker-end="url(#ar)"/>
+<text x="553.5" y="196" font-size="11" fill="#6c3483" text-anchor="middle">6</text>
+<path d="M345,214 L554,214" stroke="#14a38b" stroke-width="3"/><text x="450" y="234" font-size="13" fill="#14a38b" text-anchor="middle">이 범위만 이분 탐색</text>
+<text x="380" y="272" font-size="13" fill="#1b3a6b" text-anchor="middle">A의 40을 찾을 때: 직전 위치에서 1, 2, 4, 8칸씩 건너뛰며 40 이상을 처음 만나면 멈추고, 마지막 구간만 이분 탐색해 42(초록)를 얻는다.</text>
+<text x="380" y="292" font-size="13" fill="#5b6b7b" text-anchor="middle">거리 d 만큼 떨어진 답을 O(log d) 번의 비교로 찾는다.</text>
+</svg>

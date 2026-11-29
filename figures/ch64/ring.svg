@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 420" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker></defs>
+<rect width="820" height="420" fill="white"/>
+<text x="200" y="60" text-anchor="middle" font-size="17" font-weight="bold" fill="#1b3a6b">① 노드 A, B, C</text>
+<circle cx="200" cy="220" r="120" fill="none" stroke="#1b3a6b" stroke-width="3"/>
+<text x="200.0" y="90.0" text-anchor="middle" font-size="12" fill="#5b6b7b">0</text>
+<rect x="214.19349550499538" y="126.30702656602648" width="26" height="20" rx="4" fill="#2e86c1" opacity="0.18" stroke="#2e86c1" stroke-width="1"/>
+<text x="227.19349550499538" y="141.30702656602648" text-anchor="middle" font-size="13" fill="#2e86c1" font-weight="bold">k1</text>
+<circle cx="237.0820393249937" cy="105.87321804458158" r="4" fill="#2e86c1"/>
+<rect x="275.0" y="210.0" width="26" height="20" rx="4" fill="#14a38b" opacity="0.18" stroke="#14a38b" stroke-width="1"/>
+<text x="288.0" y="225.0" text-anchor="middle" font-size="13" fill="#14a38b" font-weight="bold">k2</text>
+<circle cx="320.0" cy="220.0" r="4" fill="#14a38b"/>
+<rect x="264.11498784386" y="252.39432332095095" width="26" height="20" rx="4" fill="#14a38b" opacity="0.18" stroke="#14a38b" stroke-width="1"/>
+<text x="277.11498784386" y="267.39432332095095" text-anchor="middle" font-size="13" fill="#14a38b" font-weight="bold">k3</text>
+<circle cx="305.1568016052636" cy="277.81044089220586" r="4" fill="#14a38b"/>
+<rect x="238.72510220173763" y="281.1934955049954" width="26" height="20" rx="4" fill="#14a38b" opacity="0.18" stroke="#14a38b" stroke-width="1"/>
+<text x="251.72510220173763" y="296.1934955049954" text-anchor="middle" font-size="13" fill="#14a38b" font-weight="bold">k4</text>
+<circle cx="270.5342302750968" cy="317.08203932499373" r="4" fill="#14a38b"/>
+<rect x="135.27489779826237" y="281.1934955049954" width="26" height="20" rx="4" fill="#6c3483" opacity="0.18" stroke="#6c3483" stroke-width="1"/>
+<text x="148.27489779826237" y="296.1934955049954" text-anchor="middle" font-size="13" fill="#6c3483" font-weight="bold">k5</text>
+<circle cx="129.46576972490323" cy="317.08203932499373" r="4" fill="#6c3483"/>
+<rect x="103.3070265660265" y="237.19349550499538" width="26" height="20" rx="4" fill="#6c3483" opacity="0.18" stroke="#6c3483" stroke-width="1"/>
+<text x="116.3070265660265" y="252.19349550499538" text-anchor="middle" font-size="13" fill="#6c3483" font-weight="bold">k6</text>
+<circle cx="85.87321804458158" cy="257.08203932499373" r="4" fill="#6c3483"/>
+<rect x="135.27489779826234" y="138.80650449500462" width="26" height="20" rx="4" fill="#2e86c1" opacity="0.18" stroke="#2e86c1" stroke-width="1"/>
+<text x="148.27489779826234" y="153.80650449500462" text-anchor="middle" font-size="13" fill="#2e86c1" font-weight="bold">k7</text>
+<circle cx="129.46576972490323" cy="122.91796067500631" r="4" fill="#2e86c1"/>
+<circle cx="282.1456527114426" cy="132.52376470943062" r="13" fill="#2e86c1" stroke="white" stroke-width="2"/>
+<text x="282.1456527114426" y="137.52376470943062" text-anchor="middle" font-size="13" fill="white" font-weight="bold">A</text>
+<circle cx="237.0820393249937" cy="334.12678195541844" r="13" fill="#14a38b" stroke="white" stroke-width="2"/>
+<text x="237.0820393249937" y="339.12678195541844" text-anchor="middle" font-size="13" fill="white" font-weight="bold">B</text>
+<circle cx="82.12552991255735" cy="197.51424224971308" r="13" fill="#6c3483" stroke="white" stroke-width="2"/>
+<text x="82.12552991255735" y="202.51424224971308" text-anchor="middle" font-size="13" fill="white" font-weight="bold">C</text>
+<text x="600" y="60" text-anchor="middle" font-size="17" font-weight="bold" fill="#1b3a6b">② 노드 D 추가 (위치 0.30)</text>
+<circle cx="600" cy="220" r="120" fill="none" stroke="#1b3a6b" stroke-width="3"/>
+<text x="600.0" y="90.0" text-anchor="middle" font-size="12" fill="#5b6b7b">0</text>
+<rect x="614.1934955049953" y="126.30702656602648" width="26" height="20" rx="4" fill="#2e86c1" opacity="0.18" stroke="#2e86c1" stroke-width="1"/>
+<text x="627.1934955049953" y="141.30702656602648" text-anchor="middle" font-size="13" fill="#2e86c1" font-weight="bold">k1</text>
+<circle cx="637.0820393249937" cy="105.87321804458158" r="4" fill="#2e86c1"/>
+<rect x="675.0" y="210.0" width="26" height="20" rx="4" fill="#d9611c" opacity="0.18" stroke="#d9611c" stroke-width="2.5"/>
+<text x="688.0" y="225.0" text-anchor="middle" font-size="13" fill="#d9611c" font-weight="bold">k2</text>
+<circle cx="720.0" cy="220.0" r="4" fill="#d9611c"/>
+<rect x="664.11498784386" y="252.39432332095095" width="26" height="20" rx="4" fill="#14a38b" opacity="0.18" stroke="#14a38b" stroke-width="1"/>
+<text x="677.11498784386" y="267.39432332095095" text-anchor="middle" font-size="13" fill="#14a38b" font-weight="bold">k3</text>
+<circle cx="705.1568016052636" cy="277.81044089220586" r="4" fill="#14a38b"/>
+<rect x="638.7251022017376" y="281.1934955049954" width="26" height="20" rx="4" fill="#14a38b" opacity="0.18" stroke="#14a38b" stroke-width="1"/>
+<text x="651.7251022017376" y="296.1934955049954" text-anchor="middle" font-size="13" fill="#14a38b" font-weight="bold">k4</text>
+<circle cx="670.5342302750968" cy="317.08203932499373" r="4" fill="#14a38b"/>
+<rect x="535.2748977982624" y="281.1934955049954" width="26" height="20" rx="4" fill="#6c3483" opacity="0.18" stroke="#6c3483" stroke-width="1"/>
+<text x="548.2748977982624" y="296.1934955049954" text-anchor="middle" font-size="13" fill="#6c3483" font-weight="bold">k5</text>
+<circle cx="529.4657697249032" cy="317.08203932499373" r="4" fill="#6c3483"/>
+<rect x="503.3070265660265" y="237.19349550499538" width="26" height="20" rx="4" fill="#6c3483" opacity="0.18" stroke="#6c3483" stroke-width="1"/>
+<text x="516.3070265660265" y="252.19349550499538" text-anchor="middle" font-size="13" fill="#6c3483" font-weight="bold">k6</text>
+<circle cx="485.87321804458156" cy="257.08203932499373" r="4" fill="#6c3483"/>
+<rect x="535.2748977982624" y="138.80650449500462" width="26" height="20" rx="4" fill="#2e86c1" opacity="0.18" stroke="#2e86c1" stroke-width="1"/>
+<text x="548.2748977982624" y="153.80650449500462" text-anchor="middle" font-size="13" fill="#2e86c1" font-weight="bold">k7</text>
+<circle cx="529.4657697249032" cy="122.91796067500631" r="4" fill="#2e86c1"/>
+<circle cx="682.1456527114426" cy="132.52376470943062" r="13" fill="#2e86c1" stroke="white" stroke-width="2"/>
+<text x="682.1456527114426" y="137.52376470943062" text-anchor="middle" font-size="13" fill="white" font-weight="bold">A</text>
+<circle cx="714.1267819554184" cy="257.0820393249937" r="13" fill="#d9611c" stroke="white" stroke-width="2"/>
+<text x="714.1267819554184" y="262.0820393249937" text-anchor="middle" font-size="13" fill="white" font-weight="bold">D</text>
+<circle cx="637.0820393249937" cy="334.12678195541844" r="13" fill="#14a38b" stroke="white" stroke-width="2"/>
+<text x="637.0820393249937" y="339.12678195541844" text-anchor="middle" font-size="13" fill="white" font-weight="bold">B</text>
+<circle cx="482.12552991255734" cy="197.51424224971308" r="13" fill="#6c3483" stroke="white" stroke-width="2"/>
+<text x="482.12552991255734" y="202.51424224971308" text-anchor="middle" font-size="13" fill="white" font-weight="bold">C</text>
+<path d="M370,220 L420,220" stroke="#d9611c" stroke-width="3" marker-end="url(#ao)"/>
+<text x="410" y="400" text-anchor="middle" font-size="14" fill="#5b6b7b">키는 시계 방향으로 처음 만나는 노드가 맡는다. D가 들어오면 B의 키 k2만 D로 옮겨 간다(굵은 테두리).</text>
+</svg>

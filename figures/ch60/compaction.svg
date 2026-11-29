@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="Pretendard, sans-serif">
+<rect width="800" height="400" fill="#fff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#d9611c"/></marker></defs>
+<text x="400" y="26" text-anchor="middle" font-size="17" font-weight="bold" fill="#1b3a6b">레벨형 대 계층형 컴팩션 (크기 비 T = 3)</text>
+<g font-size="13">
+<text x="200" y="60" text-anchor="middle" font-weight="bold" fill="#1b3a6b">레벨형 (Leveled)</text>
+<text x="600" y="60" text-anchor="middle" font-weight="bold" fill="#1b3a6b">계층형 (Tiered)</text>
+<line x1="400" y1="45" x2="400" y2="330" stroke="#eef2f9" stroke-width="3"/>
+<text x="20" y="100" fill="#5b6b7b">L1</text><text x="20" y="160" fill="#5b6b7b">L2</text><text x="20" y="220" fill="#5b6b7b">L3</text>
+<rect x="60" y="84" width="60" height="26" fill="#2e86c1"/>
+<rect x="60" y="144" width="180" height="26" fill="#14a38b"/>
+<rect x="60" y="204" width="320" height="26" fill="#1b3a6b"/>
+<text x="250" y="102" fill="#5b6b7b">레벨당 런 1개</text>
+<path d="M120 110 C 150 125, 150 130, 160 142" fill="none" stroke="#d9611c" stroke-width="2" marker-end="url(#a)"/>
+<text x="160" y="128" fill="#d9611c">겹치는 부분과 다시 병합</text>
+<rect x="430" y="84" width="50" height="26" fill="#2e86c1"/><rect x="485" y="84" width="50" height="26" fill="#2e86c1"/>
+<rect x="430" y="144" width="110" height="26" fill="#14a38b"/><rect x="545" y="144" width="110" height="26" fill="#14a38b"/>
+<rect x="430" y="204" width="330" height="26" fill="#1b3a6b"/>
+<text x="560" y="102" fill="#5b6b7b">레벨당 런 최대 T개</text>
+<text x="660" y="162" fill="#d9611c">T개 모이면</text>
+<text x="660" y="178" fill="#d9611c">합쳐 아래로</text>
+<rect x="40" y="260" width="340" height="120" rx="6" fill="#eef2f9"/>
+<text x="56" y="284" fill="#1b3a6b">쓰기 증폭: 약 T와 레벨 수의 곱 (크다)</text>
+<text x="56" y="306" fill="#1b3a6b">읽기: 레벨당 런 1개 확인 (작다)</text>
+<text x="56" y="328" fill="#1b3a6b">공간 증폭: 약 1.1배 (작다)</text>
+<text x="56" y="358" fill="#14a38b">읽기·공간 중시: RocksDB 기본, LevelDB</text>
+<rect x="420" y="260" width="340" height="120" rx="6" fill="#eef2f9"/>
+<text x="436" y="284" fill="#1b3a6b">쓰기 증폭: 약 레벨 수 (작다)</text>
+<text x="436" y="306" fill="#1b3a6b">읽기: 레벨당 런 최대 T개 확인 (크다)</text>
+<text x="436" y="328" fill="#1b3a6b">공간 증폭: 최악 수 배 (크다)</text>
+<text x="436" y="358" fill="#14a38b">쓰기 중시: Cassandra STCS, RocksDB Universal</text>
+</g>
+</svg>

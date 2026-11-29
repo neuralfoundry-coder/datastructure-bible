@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif">
+<rect width="760" height="330" fill="#fff"/>
+<text x="20" y="62" font-size="14" fill="#5b6b7b">위치</text><text x="20" y="100" font-size="14" fill="#5b6b7b">문자</text><text x="20" y="146" font-size="14" fill="#5b6b7b">유형</text><text x="20" y="188" font-size="14" fill="#5b6b7b">LMS</text>
+<text x="106.0" y="62" font-size="13" fill="#5b6b7b" text-anchor="middle">0</text>
+<rect x="82" y="75" width="48" height="36" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="0.8"/><text x="106.0" y="100" font-size="18" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">m</text>
+<rect x="88" y="125" width="36" height="30" rx="15" fill="#d9611c"/><text x="106.0" y="146" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">L</text>
+<text x="158.0" y="62" font-size="13" fill="#5b6b7b" text-anchor="middle">1</text>
+<rect x="134" y="75" width="48" height="36" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="0.8"/><text x="158.0" y="100" font-size="18" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">i</text>
+<rect x="140" y="125" width="36" height="30" rx="15" fill="#2e86c1"/><text x="158.0" y="146" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">S</text>
+<path d="M158.0,168 l-9,16 h18 z" fill="#14a38b"/>
+<text x="210.0" y="62" font-size="13" fill="#5b6b7b" text-anchor="middle">2</text>
+<rect x="186" y="75" width="48" height="36" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="0.8"/><text x="210.0" y="100" font-size="18" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">s</text>
+<rect x="192" y="125" width="36" height="30" rx="15" fill="#d9611c"/><text x="210.0" y="146" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">L</text>
+<text x="262.0" y="62" font-size="13" fill="#5b6b7b" text-anchor="middle">3</text>
+<rect x="238" y="75" width="48" height="36" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="0.8"/><text x="262.0" y="100" font-size="18" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">s</text>
+<rect x="244" y="125" width="36" height="30" rx="15" fill="#d9611c"/><text x="262.0" y="146" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">L</text>
+<text x="314.0" y="62" font-size="13" fill="#5b6b7b" text-anchor="middle">4</text>
+<rect x="290" y="75" width="48" height="36" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="0.8"/><text x="314.0" y="100" font-size="18" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">i</text>
+<rect x="296" y="125" width="36" height="30" rx="15" fill="#2e86c1"/><text x="314.0" y="146" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">S</text>
+<path d="M314.0,168 l-9,16 h18 z" fill="#14a38b"/>
+<text x="366.0" y="62" font-size="13" fill="#5b6b7b" text-anchor="middle">5</text>
+<rect x="342" y="75" width="48" height="36" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="0.8"/><text x="366.0" y="100" font-size="18" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">s</text>
+<rect x="348" y="125" width="36" height="30" rx="15" fill="#d9611c"/><text x="366.0" y="146" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">L</text>
+<text x="418.0" y="62" font-size="13" fill="#5b6b7b" text-anchor="middle">6</text>
+<rect x="394" y="75" width="48" height="36" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="0.8"/><text x="418.0" y="100" font-size="18" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">s</text>
+<rect x="400" y="125" width="36" height="30" rx="15" fill="#d9611c"/><text x="418.0" y="146" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">L</text>
+<text x="470.0" y="62" font-size="13" fill="#5b6b7b" text-anchor="middle">7</text>
+<rect x="446" y="75" width="48" height="36" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="0.8"/><text x="470.0" y="100" font-size="18" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">i</text>
+<rect x="452" y="125" width="36" height="30" rx="15" fill="#2e86c1"/><text x="470.0" y="146" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">S</text>
+<path d="M470.0,168 l-9,16 h18 z" fill="#14a38b"/>
+<text x="522.0" y="62" font-size="13" fill="#5b6b7b" text-anchor="middle">8</text>
+<rect x="498" y="75" width="48" height="36" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="0.8"/><text x="522.0" y="100" font-size="18" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">p</text>
+<rect x="504" y="125" width="36" height="30" rx="15" fill="#d9611c"/><text x="522.0" y="146" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">L</text>
+<text x="574.0" y="62" font-size="13" fill="#5b6b7b" text-anchor="middle">9</text>
+<rect x="550" y="75" width="48" height="36" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="0.8"/><text x="574.0" y="100" font-size="18" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">p</text>
+<rect x="556" y="125" width="36" height="30" rx="15" fill="#d9611c"/><text x="574.0" y="146" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">L</text>
+<text x="626.0" y="62" font-size="13" fill="#5b6b7b" text-anchor="middle">10</text>
+<rect x="602" y="75" width="48" height="36" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="0.8"/><text x="626.0" y="100" font-size="18" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">i</text>
+<rect x="608" y="125" width="36" height="30" rx="15" fill="#d9611c"/><text x="626.0" y="146" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">L</text>
+<text x="678.0" y="62" font-size="13" fill="#5b6b7b" text-anchor="middle">11</text>
+<rect x="654" y="75" width="48" height="36" rx="4" fill="#eef2f9" stroke="#1b3a6b" stroke-width="0.8"/><text x="678.0" y="100" font-size="18" fill="#1b3a6b" text-anchor="middle" font-family="Menlo, monospace">$</text>
+<rect x="660" y="125" width="36" height="30" rx="15" fill="#2e86c1"/><text x="678.0" y="146" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">S</text>
+<path d="M678.0,168 l-9,16 h18 z" fill="#14a38b"/>
+<path d="M158.0,200 Q236.0,240 314.0,200" fill="none" stroke="#14a38b" stroke-width="2"/>
+<text x="236.0" y="250" font-size="14" fill="#14a38b" text-anchor="middle" font-family="Menlo, monospace">issi</text>
+<path d="M314.0,200 Q392.0,240 470.0,200" fill="none" stroke="#14a38b" stroke-width="2"/>
+<text x="392.0" y="250" font-size="14" fill="#14a38b" text-anchor="middle" font-family="Menlo, monospace">issi</text>
+<path d="M470.0,200 Q574.0,240 678.0,200" fill="none" stroke="#14a38b" stroke-width="2"/>
+<text x="574.0" y="250" font-size="14" fill="#14a38b" text-anchor="middle" font-family="Menlo, monospace">ippi$</text>
+<text x="380" y="290" font-size="14" fill="#1b3a6b" text-anchor="middle">L형: 뒤 접미사보다 크다 / S형: 뒤 접미사보다 작다 / LMS: 바로 왼쪽이 L형인 S형</text>
+<text x="380" y="314" font-size="13" fill="#5b6b7b" text-anchor="middle">초록 곡선은 LMS 부분 문자열. 이것만 먼저 정렬하면 나머지 순서는 유도(induce)된다.</text>
+</svg>

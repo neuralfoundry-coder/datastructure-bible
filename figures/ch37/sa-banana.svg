@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif">
+<rect width="760" height="330" fill="#ffffff"/>
+<text x="190" y="28" font-size="16" fill="#1b3a6b" text-anchor="middle" font-weight="bold">모든 접미사 (시작 위치 순)</text>
+<text x="560" y="28" font-size="16" fill="#1b3a6b" text-anchor="middle" font-weight="bold">사전순 정렬 = 접미사 배열</text>
+<rect x="40" y="60" width="300" height="32" rx="4" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/>
+<text x="60" y="82" font-size="15" fill="#5b6b7b">0</text><text x="100" y="82" font-size="16" fill="#1b3a6b" font-family="Menlo, monospace">banana</text>
+<rect x="40" y="100" width="300" height="32" rx="4" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/>
+<text x="60" y="122" font-size="15" fill="#5b6b7b">1</text><text x="100" y="122" font-size="16" fill="#1b3a6b" font-family="Menlo, monospace">anana</text>
+<rect x="40" y="140" width="300" height="32" rx="4" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/>
+<text x="60" y="162" font-size="15" fill="#5b6b7b">2</text><text x="100" y="162" font-size="16" fill="#1b3a6b" font-family="Menlo, monospace">nana</text>
+<rect x="40" y="180" width="300" height="32" rx="4" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/>
+<text x="60" y="202" font-size="15" fill="#5b6b7b">3</text><text x="100" y="202" font-size="16" fill="#1b3a6b" font-family="Menlo, monospace">ana</text>
+<rect x="40" y="220" width="300" height="32" rx="4" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/>
+<text x="60" y="242" font-size="15" fill="#5b6b7b">4</text><text x="100" y="242" font-size="16" fill="#1b3a6b" font-family="Menlo, monospace">na</text>
+<rect x="40" y="260" width="300" height="32" rx="4" fill="#eef2f9" stroke="#5b6b7b" stroke-width="0.8"/>
+<text x="60" y="282" font-size="15" fill="#5b6b7b">5</text><text x="100" y="282" font-size="16" fill="#1b3a6b" font-family="Menlo, monospace">a</text>
+<text x="440" y="52" font-size="13" fill="#5b6b7b" text-anchor="middle">SA[i]</text><text x="690" y="52" font-size="13" fill="#5b6b7b" text-anchor="middle">LCP[i]</text>
+<rect x="410" y="60" width="60" height="32" rx="4" fill="#1b3a6b"/><text x="440" y="82" font-size="16" fill="#fff" text-anchor="middle">5</text>
+<rect x="480" y="60" width="180" height="32" rx="4" fill="#ffffff" stroke="#1b3a6b" stroke-width="0.8"/>
+<text x="495" y="82" font-size="16" fill="#1b3a6b" font-family="Menlo, monospace" textLength="12.1">a</text>
+<rect x="670" y="60" width="40" height="32" rx="4" fill="#eef2f9"/><text x="690" y="82" font-size="16" fill="#5b6b7b" text-anchor="middle">0</text>
+<rect x="410" y="100" width="60" height="32" rx="4" fill="#1b3a6b"/><text x="440" y="122" font-size="16" fill="#fff" text-anchor="middle">3</text>
+<rect x="480" y="100" width="180" height="32" rx="4" fill="#ffffff" stroke="#1b3a6b" stroke-width="0.8"/>
+<rect x="494" y="105" width="12.1" height="22" fill="#14a38b" opacity="0.3"/>
+<text x="495" y="122" font-size="16" fill="#1b3a6b" font-family="Menlo, monospace" textLength="36.3">ana</text>
+<rect x="670" y="100" width="40" height="32" rx="4" fill="#14a38b"/><text x="690" y="122" font-size="16" fill="#fff" text-anchor="middle">1</text>
+<rect x="410" y="140" width="60" height="32" rx="4" fill="#1b3a6b"/><text x="440" y="162" font-size="16" fill="#fff" text-anchor="middle">1</text>
+<rect x="480" y="140" width="180" height="32" rx="4" fill="#ffffff" stroke="#1b3a6b" stroke-width="0.8"/>
+<rect x="494" y="145" width="36.3" height="22" fill="#14a38b" opacity="0.3"/>
+<text x="495" y="162" font-size="16" fill="#1b3a6b" font-family="Menlo, monospace" textLength="60.5">anana</text>
+<rect x="670" y="140" width="40" height="32" rx="4" fill="#14a38b"/><text x="690" y="162" font-size="16" fill="#fff" text-anchor="middle">3</text>
+<rect x="410" y="180" width="60" height="32" rx="4" fill="#1b3a6b"/><text x="440" y="202" font-size="16" fill="#fff" text-anchor="middle">0</text>
+<rect x="480" y="180" width="180" height="32" rx="4" fill="#ffffff" stroke="#1b3a6b" stroke-width="0.8"/>
+<text x="495" y="202" font-size="16" fill="#1b3a6b" font-family="Menlo, monospace" textLength="72.6">banana</text>
+<rect x="670" y="180" width="40" height="32" rx="4" fill="#eef2f9"/><text x="690" y="202" font-size="16" fill="#5b6b7b" text-anchor="middle">0</text>
+<rect x="410" y="220" width="60" height="32" rx="4" fill="#1b3a6b"/><text x="440" y="242" font-size="16" fill="#fff" text-anchor="middle">4</text>
+<rect x="480" y="220" width="180" height="32" rx="4" fill="#ffffff" stroke="#1b3a6b" stroke-width="0.8"/>
+<text x="495" y="242" font-size="16" fill="#1b3a6b" font-family="Menlo, monospace" textLength="24.2">na</text>
+<rect x="670" y="220" width="40" height="32" rx="4" fill="#eef2f9"/><text x="690" y="242" font-size="16" fill="#5b6b7b" text-anchor="middle">0</text>
+<rect x="410" y="260" width="60" height="32" rx="4" fill="#1b3a6b"/><text x="440" y="282" font-size="16" fill="#fff" text-anchor="middle">2</text>
+<rect x="480" y="260" width="180" height="32" rx="4" fill="#ffffff" stroke="#1b3a6b" stroke-width="0.8"/>
+<rect x="494" y="265" width="24.2" height="22" fill="#14a38b" opacity="0.3"/>
+<text x="495" y="282" font-size="16" fill="#1b3a6b" font-family="Menlo, monospace" textLength="48.4">nana</text>
+<rect x="670" y="260" width="40" height="32" rx="4" fill="#14a38b"/><text x="690" y="282" font-size="16" fill="#fff" text-anchor="middle">2</text>
+<text x="380" y="315" font-size="13" fill="#5b6b7b" text-anchor="middle">초록 칸: 바로 위 접미사와 겹치는 최장 공통 접두사(LCP). 서로 다른 부분 문자열 수 = 21 − 6 = 15</text>
+</svg>

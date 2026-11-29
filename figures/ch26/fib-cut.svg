@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 380" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs>
+<rect width="880" height="380" fill="#ffffff"/>
+<text x="200" y="24" font-size="15" fill="#1b3a6b" text-anchor="middle" font-weight="bold">(가) 30의 키를 1로 줄이기 전</text>
+<circle cx="80" cy="70" r="17" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="80" y="75.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">7</text>
+<line x1="97" y1="70" x2="123" y2="70" stroke="#5b6b7b" stroke-width="1.6"/>
+<line x1="123" y1="70" x2="97" y2="70" stroke="#5b6b7b" stroke-width="1.6"/>
+<circle cx="200" cy="70" r="17" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="200" y="75.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">3</text>
+<line x1="97" y1="70" x2="183" y2="70" stroke="#1b3a6b" stroke-width="1.4"/>
+<circle cx="300" cy="70" r="17" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="300" y="75.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">18</text>
+<line x1="217" y1="70" x2="283" y2="70" stroke="#1b3a6b" stroke-width="1.4"/>
+<circle cx="200" cy="145" r="17" fill="#d9611c" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="200" y="150.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">10</text>
+<line x1="200.0" y1="87.0" x2="200.0" y2="128.0" stroke="#5b6b7b" stroke-width="1.6"/>
+<circle cx="200" cy="220" r="17" fill="#d9611c" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="200" y="225.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">20</text>
+<line x1="200.0" y1="162.0" x2="200.0" y2="203.0" stroke="#5b6b7b" stroke-width="1.6"/>
+<circle cx="160" cy="295" r="17" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="160" y="300.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">30</text>
+<line x1="192.0" y1="235.0" x2="168.0" y2="280.0" stroke="#5b6b7b" stroke-width="1.6"/>
+<circle cx="240" cy="295" r="17" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="240" y="300.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">35</text>
+<line x1="208.0" y1="235.0" x2="232.0" y2="280.0" stroke="#5b6b7b" stroke-width="1.6"/>
+<text x="80" y="40" font-size="12" fill="#14a38b" text-anchor="middle" font-weight="bold">min</text>
+<text x="330" y="150" font-size="12" fill="#d9611c" text-anchor="start" font-weight="normal">주황 = 표시(mark):</text>
+<text x="330" y="168" font-size="12" fill="#d9611c" text-anchor="start" font-weight="normal">부모가 된 뒤 자식을</text>
+<text x="330" y="186" font-size="12" fill="#d9611c" text-anchor="start" font-weight="normal">이미 하나 잃은 노드</text>
+<text x="200" y="345" font-size="12" fill="#5b6b7b" text-anchor="middle" font-weight="normal">30을 자르면 20은 두 번째 자식을 잃는다, 다시 10도</text>
+<line x1="450" y1="180" x2="490" y2="180" stroke="#5b6b7b" stroke-width="2.2" marker-end="url(#ar)"/>
+<text x="690" y="24" font-size="15" fill="#1b3a6b" text-anchor="middle" font-weight="bold">(나) 연쇄 자르기(cascading cut) 뒤</text>
+<circle cx="530" cy="90" r="17" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="530" y="95.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">7</text>
+<circle cx="590" cy="90" r="17" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="590" y="95.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">3</text>
+<line x1="547" y1="90" x2="573" y2="90" stroke="#1b3a6b" stroke-width="1.4"/>
+<circle cx="650" cy="90" r="17" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="650" y="95.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">18</text>
+<line x1="607" y1="90" x2="633" y2="90" stroke="#1b3a6b" stroke-width="1.4"/>
+<circle cx="720" cy="90" r="17" fill="#2e86c1" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="720" y="95.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">1</text>
+<line x1="667" y1="90" x2="703" y2="90" stroke="#1b3a6b" stroke-width="1.4"/>
+<circle cx="790" cy="90" r="17" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="790" y="95.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">20</text>
+<line x1="737" y1="90" x2="773" y2="90" stroke="#1b3a6b" stroke-width="1.4"/>
+<circle cx="850" cy="90" r="17" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="850" y="95.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">10</text>
+<line x1="807" y1="90" x2="833" y2="90" stroke="#1b3a6b" stroke-width="1.4"/>
+<circle cx="790" cy="170" r="17" fill="#ffffff" stroke="#1b3a6b" stroke-width="1.8"/>
+<text x="790" y="175.04" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">35</text>
+<line x1="790.0" y1="107.0" x2="790.0" y2="153.0" stroke="#5b6b7b" stroke-width="1.6"/>
+<text x="720" y="60" font-size="12" fill="#14a38b" text-anchor="middle" font-weight="bold">min</text>
+<text x="530" y="230" font-size="13" fill="#1b3a6b" text-anchor="start" font-weight="normal">1) 30을 잘라 뿌리로(키 1이 새 min)</text>
+<text x="530" y="254" font-size="13" fill="#1b3a6b" text-anchor="start" font-weight="normal">2) 20은 이미 표시됨: 잘라 뿌리로, 표시 해제</text>
+<text x="530" y="278" font-size="13" fill="#1b3a6b" text-anchor="start" font-weight="normal">3) 10도 이미 표시됨: 잘라 뿌리로</text>
+<text x="530" y="302" font-size="13" fill="#1b3a6b" text-anchor="start" font-weight="normal">4) 3은 뿌리라서 멈춘다</text>
+<text x="530" y="340" font-size="13" fill="#d9611c" text-anchor="start" font-weight="normal">표시가 풀리는 만큼 잠재 함수가 줄어 상각 O(1)</text>
+</svg>

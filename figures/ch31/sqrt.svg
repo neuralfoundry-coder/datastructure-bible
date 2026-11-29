@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" font-family="Pretendard, sans-serif">
+  <rect width="800" height="300" fill="#ffffff"/>
+  <text x="400" y="28" font-size="18" text-anchor="middle" fill="#1b3a6b" font-weight="bold">제곱근 분할: n = 16, B = 4 에서 구간 [2, 13) 에 +5</text>
+  <g font-size="14" text-anchor="middle" font-family="Menlo, monospace">
+    <!-- 16 cells, x from 40 step 45 -->
+    <rect x="40" y="70" width="180" height="44" fill="none" stroke="#1b3a6b" stroke-width="2"/>
+    <rect x="220" y="70" width="180" height="44" fill="#d4efe9" stroke="#1b3a6b" stroke-width="2"/>
+    <rect x="400" y="70" width="180" height="44" fill="#d4efe9" stroke="#1b3a6b" stroke-width="2"/>
+    <rect x="580" y="70" width="180" height="44" fill="none" stroke="#1b3a6b" stroke-width="2"/>
+    <rect x="130" y="70" width="90" height="44" fill="#fdebd9"/>
+    <rect x="580" y="70" width="45" height="44" fill="#fdebd9"/>
+    <g stroke="#5b6b7b" stroke-width="0.8">
+      <line x1="85" y1="70" x2="85" y2="114"/><line x1="130" y1="70" x2="130" y2="114"/><line x1="175" y1="70" x2="175" y2="114"/>
+      <line x1="265" y1="70" x2="265" y2="114"/><line x1="310" y1="70" x2="310" y2="114"/><line x1="355" y1="70" x2="355" y2="114"/>
+      <line x1="445" y1="70" x2="445" y2="114"/><line x1="490" y1="70" x2="490" y2="114"/><line x1="535" y1="70" x2="535" y2="114"/>
+      <line x1="625" y1="70" x2="625" y2="114"/><line x1="670" y1="70" x2="670" y2="114"/><line x1="715" y1="70" x2="715" y2="114"/>
+    </g>
+    <text x="62" y="98">0</text><text x="107" y="98">1</text><text x="152" y="98">2</text><text x="197" y="98">3</text>
+    <text x="242" y="98">4</text><text x="287" y="98">5</text><text x="332" y="98">6</text><text x="377" y="98">7</text>
+    <text x="422" y="98">8</text><text x="467" y="98">9</text><text x="512" y="98">10</text><text x="557" y="98">11</text>
+    <text x="602" y="98">12</text><text x="647" y="98">13</text><text x="692" y="98">14</text><text x="737" y="98">15</text>
+  </g>
+  <g font-size="14" text-anchor="middle">
+    <text x="130" y="140" fill="#5b6b7b">블록 0</text><text x="310" y="140" fill="#5b6b7b">블록 1</text>
+    <text x="490" y="140" fill="#5b6b7b">블록 2</text><text x="670" y="140" fill="#5b6b7b">블록 3</text>
+    <text x="130" y="170" fill="#d9611c">a[2], a[3] 직접 +5</text>
+    <text x="130" y="190" fill="#d9611c">sum[0] += 10</text>
+    <text x="310" y="170" fill="#0e6e5e">lazy[1] += 5</text>
+    <text x="490" y="170" fill="#0e6e5e">lazy[2] += 5</text>
+    <text x="670" y="170" fill="#d9611c">a[12] 직접 +5</text>
+    <text x="670" y="190" fill="#d9611c">sum[3] += 5</text>
+  </g>
+  <rect x="40" y="220" width="720" height="60" rx="6" fill="#eef2f9"/>
+  <text x="400" y="245" font-size="15" text-anchor="middle" fill="#1b3a6b">가장자리 조각은 원소 하나씩(최대 2B번), 가운데 블록은 꼬리표 하나씩(최대 n/B번)</text>
+  <text x="400" y="268" font-size="15" text-anchor="middle" fill="#1b3a6b">B = √n 이면 두 비용이 같아져 연산당 O(√n)</text>
+</svg>

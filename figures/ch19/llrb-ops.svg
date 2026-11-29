@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" font-family="Pretendard, sans-serif"><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs><rect width="900" height="250" fill="white"/><text x="450" y="24" font-size="15" fill="#1b3a6b" text-anchor="middle" font-weight="bold">LLRB의 세 가지 기본 연산</text>
+<text x="150" y="55" font-size="14" fill="#d9611c" text-anchor="middle" font-weight="bold">왼쪽 회전</text>
+<circle cx="70" cy="90" r="17" fill="#222831" stroke="white" stroke-width="1.5"/>
+<text x="70" y="95.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">h</text>
+<line x1="79.99891886047578" y1="103.7485134331542" x2="100.00108113952422" y2="131.25148656684578" stroke="#c0392b" stroke-width="3"/>
+<circle cx="110" cy="145" r="17" fill="#c0392b" stroke="white" stroke-width="1.5"/>
+<text x="110" y="150.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">x</text>
+<line x1="120" y1="130" x2="170" y2="130" stroke="#5b6b7b" stroke-width="2.5" marker-end="url(#ar)"/>
+<circle cx="230" cy="90" r="17" fill="#222831" stroke="white" stroke-width="1.5"/>
+<text x="230" y="95.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">x</text>
+<line x1="220.00108113952422" y1="103.7485134331542" x2="199.99891886047578" y2="131.25148656684578" stroke="#c0392b" stroke-width="3"/>
+<circle cx="190" cy="145" r="17" fill="#c0392b" stroke="white" stroke-width="1.5"/>
+<text x="190" y="150.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">h</text>
+<text x="450" y="55" font-size="14" fill="#d9611c" text-anchor="middle" font-weight="bold">오른쪽 회전</text>
+<circle cx="400" cy="90" r="17" fill="#222831" stroke="white" stroke-width="1.5"/>
+<text x="400" y="95.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">h</text>
+<line x1="390.0010811395242" y1="103.7485134331542" x2="369.9989188604758" y2="131.25148656684578" stroke="#c0392b" stroke-width="3"/>
+<circle cx="360" cy="145" r="17" fill="#c0392b" stroke="white" stroke-width="1.5"/>
+<text x="360" y="150.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">x</text>
+<line x1="354.19036792752604" y1="160.97648819930342" x2="345.80963207247396" y2="184.02351180069658" stroke="#c0392b" stroke-width="3"/>
+<circle cx="340.0" cy="200" r="17" fill="#c0392b" stroke="white" stroke-width="1.5"/>
+<text x="340.0" y="205.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">a</text>
+<line x1="430" y1="150" x2="480" y2="150" stroke="#5b6b7b" stroke-width="2.5" marker-end="url(#ar)"/>
+<circle cx="540" cy="90" r="17" fill="#222831" stroke="white" stroke-width="1.5"/>
+<text x="540" y="95.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">x</text>
+<line x1="530.0010811395242" y1="103.7485134331542" x2="509.9989188604758" y2="131.25148656684578" stroke="#c0392b" stroke-width="3"/>
+<circle cx="500" cy="145" r="17" fill="#c0392b" stroke="white" stroke-width="1.5"/>
+<text x="500" y="150.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">a</text>
+<line x1="549.9989188604758" y1="103.7485134331542" x2="570.0010811395242" y2="131.25148656684578" stroke="#c0392b" stroke-width="3"/>
+<circle cx="580" cy="145" r="17" fill="#c0392b" stroke="white" stroke-width="1.5"/>
+<text x="580" y="150.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">h</text>
+<text x="760" y="55" font-size="14" fill="#d9611c" text-anchor="middle" font-weight="bold">색 뒤집기 (4-노드 분할)</text>
+<circle cx="690" cy="100" r="17" fill="#222831" stroke="white" stroke-width="1.5"/>
+<text x="690" y="105.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">h</text>
+<line x1="680.8731166327163" y1="114.34224529144583" x2="664.1268833672837" y2="140.65775470855417" stroke="#c0392b" stroke-width="3"/>
+<circle cx="655" cy="155" r="17" fill="#c0392b" stroke="white" stroke-width="1.5"/>
+<text x="655" y="160.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">a</text>
+<line x1="699.1268833672837" y1="114.34224529144583" x2="715.8731166327163" y2="140.65775470855417" stroke="#c0392b" stroke-width="3"/>
+<circle cx="725" cy="155" r="17" fill="#c0392b" stroke="white" stroke-width="1.5"/>
+<text x="725" y="160.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">b</text>
+<line x1="735" y1="180" x2="785" y2="180" stroke="#5b6b7b" stroke-width="2.5" marker-end="url(#ar)"/>
+<circle cx="840" cy="100" r="17" fill="#c0392b" stroke="white" stroke-width="1.5"/>
+<text x="840" y="105.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">h</text>
+<line x1="830.8731166327163" y1="114.34224529144583" x2="814.1268833672837" y2="140.65775470855417" stroke="#5b6b7b" stroke-width="2"/>
+<circle cx="805" cy="155" r="17" fill="#222831" stroke="white" stroke-width="1.5"/>
+<text x="805" y="160.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">a</text>
+<line x1="849.1268833672837" y1="114.34224529144583" x2="865.8731166327163" y2="140.65775470855417" stroke="#5b6b7b" stroke-width="2"/>
+<circle cx="875" cy="155" r="17" fill="#222831" stroke="white" stroke-width="1.5"/>
+<text x="875" y="160.04" font-size="14" fill="white" text-anchor="middle" font-weight="bold">b</text></svg>

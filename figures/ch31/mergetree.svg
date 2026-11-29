@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" font-family="Pretendard, sans-serif">
+  <rect width="800" height="360" fill="#ffffff"/>
+  <text x="400" y="28" font-size="18" text-anchor="middle" fill="#1b3a6b" font-weight="bold">머지 소트 트리: 각 노드가 자기 구간을 정렬해 둔다</text>
+  <g font-size="15" text-anchor="middle" font-family="Menlo, monospace">
+    <rect x="220" y="50" width="360" height="34" rx="5" fill="#eef2f9" stroke="#1b3a6b"/>
+    <text x="400" y="73" fill="#1b3a6b">1 2 3 4 5 6 7 9</text>
+    <rect x="60" y="120" width="300" height="34" rx="5" fill="#d4efe9" stroke="#14a38b" stroke-width="2"/>
+    <text x="210" y="143" fill="#0e6e5e">1 2 4 5</text>
+    <rect x="440" y="120" width="300" height="34" rx="5" fill="#eef2f9" stroke="#1b3a6b"/>
+    <text x="590" y="143" fill="#1b3a6b">3 6 7 9</text>
+    <rect x="40" y="190" width="150" height="34" rx="5" fill="#eef2f9" stroke="#1b3a6b"/><text x="115" y="213">1 5</text>
+    <rect x="230" y="190" width="150" height="34" rx="5" fill="#eef2f9" stroke="#1b3a6b"/><text x="305" y="213">2 4</text>
+    <rect x="420" y="190" width="150" height="34" rx="5" fill="#d4efe9" stroke="#14a38b" stroke-width="2"/><text x="495" y="213" fill="#0e6e5e">3 9</text>
+    <rect x="610" y="190" width="150" height="34" rx="5" fill="#eef2f9" stroke="#1b3a6b"/><text x="685" y="213">6 7</text>
+  </g>
+  <g font-size="15" text-anchor="middle" font-family="Menlo, monospace">
+    <rect x="40" y="260" width="70" height="34" fill="#ffffff" stroke="#5b6b7b"/><text x="75" y="283">5</text>
+    <rect x="120" y="260" width="70" height="34" fill="#ffffff" stroke="#5b6b7b"/><text x="155" y="283">1</text>
+    <rect x="230" y="260" width="70" height="34" fill="#ffffff" stroke="#5b6b7b"/><text x="265" y="283">4</text>
+    <rect x="310" y="260" width="70" height="34" fill="#ffffff" stroke="#5b6b7b"/><text x="345" y="283">2</text>
+    <rect x="420" y="260" width="70" height="34" fill="#ffffff" stroke="#5b6b7b"/><text x="455" y="283">3</text>
+    <rect x="500" y="260" width="70" height="34" fill="#ffffff" stroke="#5b6b7b"/><text x="535" y="283">9</text>
+    <rect x="610" y="260" width="70" height="34" fill="#fdebd9" stroke="#d9611c" stroke-width="2"/><text x="645" y="283" fill="#d9611c">7</text>
+    <rect x="690" y="260" width="70" height="34" fill="#ffffff" stroke="#5b6b7b"/><text x="725" y="283">6</text>
+  </g>
+  <g font-size="13" fill="#5b6b7b" text-anchor="middle">
+    <text x="75" y="312">a0</text><text x="155" y="312">a1</text><text x="265" y="312">a2</text><text x="345" y="312">a3</text>
+    <text x="455" y="312">a4</text><text x="535" y="312">a5</text><text x="645" y="312">a6</text><text x="725" y="312">a7</text>
+  </g>
+  <text x="400" y="345" font-size="15" text-anchor="middle" fill="#1b3a6b">질의 a[0..7) 에서 5 이하 개수: 초록 두 노드와 주황 잎에서 이분 탐색, 합은 4 + 1 + 0 = 5</text>
+</svg>

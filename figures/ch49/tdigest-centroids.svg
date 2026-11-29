@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" font-family="Pretendard, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs>
+<rect width="800" height="360" fill="white"/>
+<text x="400" y="28" font-size="18" fill="#1b3a6b" text-anchor="middle" font-weight="bold">t-다이제스트: 꼬리의 중심은 작게, 가운데 중심은 크게</text>
+<line x1="60" y1="250" x2="740" y2="250" stroke="#1b3a6b" stroke-width="2"/>
+<line x1="60" y1="250" x2="60" y2="256" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="60" y="274" font-size="12" fill="#5b6b7b" text-anchor="middle" font-weight="normal">q = 0</text>
+<line x1="230.0" y1="250" x2="230.0" y2="256" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="230.0" y="274" font-size="12" fill="#5b6b7b" text-anchor="middle" font-weight="normal">q = 0.25</text>
+<line x1="400.0" y1="250" x2="400.0" y2="256" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="400.0" y="274" font-size="12" fill="#5b6b7b" text-anchor="middle" font-weight="normal">q = 0.5</text>
+<line x1="570.0" y1="250" x2="570.0" y2="256" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="570.0" y="274" font-size="12" fill="#5b6b7b" text-anchor="middle" font-weight="normal">q = 0.75</text>
+<line x1="740" y1="250" x2="740" y2="256" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="740" y="274" font-size="12" fill="#5b6b7b" text-anchor="middle" font-weight="normal">q = 1</text>
+<circle cx="61.45048533333333" cy="243" r="3" fill="#d9611c" stroke="white" stroke-width="1"/>
+<circle cx="64.350368" cy="242.89807801516542" r="3.1019219848345636" fill="#d9611c" stroke="white" stroke-width="1"/>
+<circle cx="67.2488" cy="242.00350153259132" r="3.9964984674086894" fill="#d9611c" stroke="white" stroke-width="1"/>
+<circle cx="70.14578133333333" cy="241.28084188299084" r="4.719158117009149" fill="#d9611c" stroke="white" stroke-width="1"/>
+<circle cx="73.041312" cy="240.65984269894602" r="5.340157301053968" fill="#d9611c" stroke="white" stroke-width="1"/>
+<circle cx="75.93539200000001" cy="240.10827020307278" r="5.891729796927215" fill="#d9611c" stroke="white" stroke-width="1"/>
+<circle cx="78.82802133333334" cy="239.60812599206358" r="6.391874007936431" fill="#d9611c" stroke="white" stroke-width="1"/>
+<circle cx="81.7192" cy="239.14813893894512" r="6.851861061054873" fill="#d9611c" stroke="white" stroke-width="1"/>
+<circle cx="84.608928" cy="238.7206923406137" r="7.279307659386296" fill="#d9611c" stroke="white" stroke-width="1"/>
+<circle cx="87.77093874433365" cy="238.2836496728133" r="7.71635032718669" fill="#d9611c" stroke="white" stroke-width="1"/>
+<circle cx="91.32196111718385" cy="237.82488181322162" r="8.175118186778365" fill="#d9611c" stroke="white" stroke-width="1"/>
+<circle cx="95.30516536310743" cy="237.34421277059894" r="8.655787229401069" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="99.76724881535986" cy="236.84166918919797" r="9.158330810802019" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="104.75837440772881" cy="236.3175246592809" r="9.682475340719089" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="110.33199067156028" cy="235.77234932583627" r="10.22765067416372" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="116.5445014228005" cy="235.20706452953365" r="10.792935470466352" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="123.4547497522047" cy="234.6230018274604" r="11.376998172539599" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="131.12327846865367" cy="234.02196523202934" r="11.978034767970646" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="139.61132862049794" cy="233.40629486253582" r="12.59370513746419" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="148.97954015270295" cy="232.77892942293306" r="13.221070577066952" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="159.28632534897173" cy="232.14346401560053" r="13.856535984399459" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="170.5858977561902" cy="231.50419881261982" r="14.495801187380174" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="182.925958029799" cy="230.8661731047057" r="15.133826895294296" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="196.34506449422545" cy="230.23517834556665" r="15.764821654433335" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="210.86975043565928" cy="229.617743163385" r="16.382256836615007" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="226.511491388325" cy="229.02108312134476" r="16.97891687865525" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="243.26367153936894" cy="228.45300850480305" r="17.546991495196934" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="261.0987445423117" cy="227.92178482305349" r="18.078215176946514" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="279.96582414051215" cy="227.43594322165478" r="18.564056778345215" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="299.7889659925431" cy="227.00404168173856" r="18.995958318261458" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="320.4664051054927" cy="226.63438263307071" r="19.36561736692928" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="341.87098526991196" cy="226.33469808874412" r="19.665301911255884" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="363.8519527309888" cy="226.1118190189173" r="19.888180981082726" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="386.23818608936165" cy="225.97135058546138" r="20.028649414538627" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="408.84280508843386" cy="225.91737810189204" r="20.082621898107966" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="431.4689568787228" cy="225.9522292658047" r="20.04777073419531" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="453.916439874022" cy="226.076315722574" r="19.923684277425984" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="475.98871527204227" cy="226.2880712472179" r="19.711928752782075" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="497.49979520386495" cy="226.58399529023737" r="19.41600470976264" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="518.2804974049575" cy="226.9588004416753" r="19.041199558324713" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="538.1836212933017" cy="227.40565205750897" r="18.59434794249102" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="557.087719348902" cy="227.9164794849189" r="18.083520515081105" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="574.8992907423587" cy="228.48233236161406" r="17.517667638385944" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="591.5533860701826" cy="229.09375311761056" r="16.906246882389432" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="607.0127582031624" cy="229.74113812963805" r="16.258861870361965" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="621.265805706213" cy="230.415064360823" r="15.584935639176997" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="634.3236218637461" cy="231.10656470238206" r="14.893435297617932" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="646.2164831223915" cy="231.80734239725928" r="14.19265760274071" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="656.9900923704539" cy="232.50992175492325" r="13.490078245076738" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="666.7018461023288" cy="233.20773804715543" r="12.792261952844564" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="675.4173327308753" cy="233.89517356715697" r="12.10482643284303" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="683.2072034789467" cy="234.567549251194" r="11.432450748805977" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="690.1444960268176" cy="235.22108217983447" r="10.778917820165544" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="696.3024397778642" cy="235.85281902367444" r="10.147180976325565" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="701.7527325911796" cy="236.46055445553543" r="9.539445544464572" fill="#14a38b" stroke="white" stroke-width="1"/>
+<circle cx="706.5642521698463" cy="237.04274207181453" r="8.957257928185468" fill="#d9611c" stroke="white" stroke-width="1"/>
+<circle cx="710.8021495569448" cy="237.59840373664946" r="8.401596263350532" fill="#d9611c" stroke="white" stroke-width="1"/>
+<circle cx="714.5272652100945" cy="238.12704168753928" r="7.872958312460716" fill="#d9611c" stroke="white" stroke-width="1"/>
+<circle cx="717.7958075581474" cy="238.62855634481568" r="7.371443655184324" fill="#d9611c" stroke="white" stroke-width="1"/>
+<circle cx="720.6592376371926" cy="239.10317161009826" r="6.8968283899017555" fill="#d9611c" stroke="white" stroke-width="1"/>
+<circle cx="723.2082068822313" cy="239.55953735437728" r="6.44046264562271" fill="#d9611c" stroke="white" stroke-width="1"/>
+<circle cx="725.7557254606033" cy="240.05514931449903" r="5.9448506855009775" fill="#d9611c" stroke="white" stroke-width="1"/>
+<circle cx="728.3017933723087" cy="240.60080435717737" r="5.399195642822619" fill="#d9611c" stroke="white" stroke-width="1"/>
+<circle cx="730.8464106173474" cy="241.21358685032504" r="4.786413149674963" fill="#d9611c" stroke="white" stroke-width="1"/>
+<circle cx="733.3895771957194" cy="241.92365832852283" r="4.07634167147718" fill="#d9611c" stroke="white" stroke-width="1"/>
+<circle cx="735.9312931074248" cy="242.79504362912775" r="3.204956370872258" fill="#d9611c" stroke="white" stroke-width="1"/>
+<circle cx="738.4715583524635" cy="243" r="3" fill="#d9611c" stroke="white" stroke-width="1"/>
+<text x="100" y="80" font-size="13" fill="#d9611c" text-anchor="start" font-weight="normal">꼬리: 중심 하나에 점 1–2개</text>
+<text x="700" y="80" font-size="13" fill="#d9611c" text-anchor="end" font-weight="normal">꼬리: 중심 하나에 점 1–2개</text>
+<text x="400" y="105" font-size="13" fill="#14a38b" text-anchor="middle" font-weight="normal">가운데: 중심 하나가 수백 개 점을 대표</text>
+<text x="400" y="310" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="normal">중심 크기 한도 ≈ 4 · n · q(1 − q) / δ   →   p99, p99.9 같은 꼬리 분위수의 상대 오차가 작다</text>
+<text x="400" y="338" font-size="12" fill="#5b6b7b" text-anchor="middle" font-weight="normal">원 넓이 ∝ 중심 무게(개념도)</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 330" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker></defs>
+<rect width="820" height="330" fill="white"/>
+<text x="30" y="75" font-size="16" font-weight="bold" fill="#1b3a6b">P</text><line x1="55" y1="70" x2="790" y2="70" stroke="#1b3a6b" stroke-width="2" marker-end="url(#ar)"/>
+<text x="30" y="165" font-size="16" font-weight="bold" fill="#1b3a6b">Q</text><line x1="55" y1="160" x2="790" y2="160" stroke="#1b3a6b" stroke-width="2" marker-end="url(#ar)"/>
+<text x="30" y="255" font-size="16" font-weight="bold" fill="#1b3a6b">R</text><line x1="55" y1="250" x2="790" y2="250" stroke="#1b3a6b" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="260" y1="70" x2="336" y2="152" stroke="#d9611c" stroke-width="2" marker-end="url(#ao)"/>
+<line x1="150" y1="250" x2="496" y2="168" stroke="#d9611c" stroke-width="2" marker-end="url(#ao)"/>
+<line x1="340" y1="160" x2="436" y2="242" stroke="#d9611c" stroke-width="2" marker-end="url(#ao)"/>
+<circle cx="110" cy="70" r="8" fill="#14a38b"/>
+<text x="110" y="56" text-anchor="middle" font-size="13" font-weight="bold" fill="#14a38b">a [1,0,0]</text>
+<circle cx="260" cy="70" r="8" fill="#14a38b"/>
+<text x="260" y="56" text-anchor="middle" font-size="13" font-weight="bold" fill="#14a38b">b [2,0,0]</text>
+<circle cx="200" cy="160" r="8" fill="#14a38b"/>
+<text x="200" y="146" text-anchor="middle" font-size="13" font-weight="bold" fill="#14a38b">c [0,1,0]</text>
+<circle cx="340" cy="160" r="8" fill="#14a38b"/>
+<text x="340" y="186" text-anchor="middle" font-size="13" font-weight="bold" fill="#14a38b">d [2,2,0]</text>
+<circle cx="150" cy="250" r="8" fill="#14a38b"/>
+<text x="150" y="236" text-anchor="middle" font-size="13" font-weight="bold" fill="#14a38b">e [0,0,1]</text>
+<circle cx="500" cy="160" r="8" fill="#6c3483"/>
+<text x="500" y="146" text-anchor="middle" font-size="13" font-weight="bold" fill="#6c3483">f [2,3,1]</text>
+<circle cx="620" cy="70" r="8" fill="#6c3483"/>
+<text x="620" y="56" text-anchor="middle" font-size="13" font-weight="bold" fill="#6c3483">g [3,0,0]</text>
+<circle cx="440" cy="250" r="8" fill="#14a38b"/>
+<text x="440" y="276" text-anchor="middle" font-size="13" font-weight="bold" fill="#14a38b">h [2,2,2]</text>
+<circle cx="700" cy="250" r="8" fill="#14a38b"/>
+<text x="700" y="236" text-anchor="middle" font-size="13" font-weight="bold" fill="#14a38b">i [2,2,3]</text>
+<text x="410" y="300" text-anchor="middle" font-size="13" fill="#5b6b7b">주황 화살표는 메시지. a, b, d, h 순으로 경로가 있으면 벡터가 항목별로 작거나 같다.</text>
+<text x="410" y="320" text-anchor="middle" font-size="13" fill="#5b6b7b">g [3,0,0] 와 f [2,3,1] 은 어느 쪽도 다른 쪽보다 작지 않으므로 동시(concurrent)다.</text>
+</svg>

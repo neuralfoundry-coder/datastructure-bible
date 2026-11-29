@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" font-family="Pretendard, sans-serif">
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14a38b"/></marker></defs>
+<rect width="800" height="300" fill="#ffffff"/>
+<rect x="30" y="40" width="330" height="230" rx="10" fill="#eef2f9" stroke="#2e86c1" stroke-width="2"/>
+<text x="195" y="68" text-anchor="middle" font-size="15" font-weight="bold" fill="#2e86c1">표현 공간 (구체적인 Vec)</text>
+<g font-size="14" font-family="Menlo, monospace" fill="#1b3a6b">
+<text x="60" y="110">[5, 2, 8]</text><text x="60" y="150">[8, 5, 2]</text><text x="60" y="190">[2, 8, 5]</text>
+<text x="60" y="240" fill="#d9611c">[2, 2, 8]</text></g>
+<text x="190" y="240" font-size="12" fill="#d9611c">불변식 위반</text>
+<text x="190" y="255" font-size="12" fill="#d9611c">(중복), 의미 없음</text>
+<rect x="470" y="80" width="300" height="130" rx="10" fill="#14a38b" fill-opacity="0.1" stroke="#14a38b" stroke-width="2"/>
+<text x="620" y="108" text-anchor="middle" font-size="15" font-weight="bold" fill="#14a38b">추상 공간 (수학적 집합)</text>
+<text x="620" y="160" text-anchor="middle" font-size="20" fill="#1b3a6b">{2, 5, 8}</text>
+<line x1="150" y1="105" x2="545" y2="150" stroke="#14a38b" stroke-width="2" marker-end="url(#a)"/>
+<line x1="150" y1="145" x2="545" y2="156" stroke="#14a38b" stroke-width="2" marker-end="url(#a)"/>
+<line x1="150" y1="185" x2="545" y2="162" stroke="#14a38b" stroke-width="2" marker-end="url(#a)"/>
+<text x="620" y="240" text-anchor="middle" font-size="14" fill="#14a38b">추상화 함수 AF</text>
+<text x="620" y="262" text-anchor="middle" font-size="12" fill="#5b6b7b">여러 표현을 하나의 추상 값으로 (다대일)</text>
+</svg>

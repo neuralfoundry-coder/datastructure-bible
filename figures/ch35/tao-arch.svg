@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="Pretendard, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1b3a6b"/></marker>
+<marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker></defs>
+<rect width="800" height="400" fill="#fff"/>
+<rect x="20" y="40" width="370" height="320" rx="12" fill="#eef2f9" stroke="#1b3a6b"/>
+<text x="205" y="64" font-size="15" text-anchor="middle" fill="#1b3a6b" font-weight="bold">주 지역 (리더가 있는 곳)</text>
+<rect x="410" y="40" width="370" height="320" rx="12" fill="#f6f7f9" stroke="#5b6b7b"/>
+<text x="595" y="64" font-size="15" text-anchor="middle" fill="#5b6b7b" font-weight="bold">보조 지역</text>
+<g font-size="13" text-anchor="middle">
+<rect x="50" y="85" width="140" height="40" rx="6" fill="#fff" stroke="#1b3a6b"/><text x="120" y="110">웹 서버(클라이언트)</text>
+<rect x="440" y="85" width="140" height="40" rx="6" fill="#fff" stroke="#1b3a6b"/><text x="510" y="110">웹 서버(클라이언트)</text>
+<rect x="50" y="165" width="140" height="44" rx="6" fill="#d6eaf8" stroke="#2e86c1"/><text x="120" y="185">팔로워 캐시 계층</text><text x="120" y="201" font-size="11" fill="#5b6b7b">읽기 대부분 여기서 끝</text>
+<rect x="440" y="165" width="140" height="44" rx="6" fill="#d6eaf8" stroke="#2e86c1"/><text x="510" y="185">팔로워 캐시 계층</text><text x="510" y="201" font-size="11" fill="#5b6b7b">읽기 대부분 여기서 끝</text>
+<rect x="220" y="165" width="140" height="44" rx="6" fill="#e8f6f3" stroke="#14a38b"/><text x="290" y="185">리더 캐시</text><text x="290" y="201" font-size="11" fill="#5b6b7b">샤드당 하나, 쓰기 담당</text>
+<rect x="220" y="265" width="140" height="44" rx="6" fill="#fcf3cf" stroke="#b7950b"/><text x="290" y="285">MySQL 샤드(주)</text><text x="290" y="301" font-size="11" fill="#5b6b7b">영속 저장</text>
+<rect x="610" y="265" width="140" height="44" rx="6" fill="#fcf3cf" stroke="#b7950b"/><text x="680" y="285">MySQL 복제본</text><text x="680" y="301" font-size="11" fill="#5b6b7b">비동기 복제</text>
+<rect x="610" y="165" width="140" height="44" rx="6" fill="#e8f6f3" stroke="#14a38b"/><text x="680" y="185">리더 캐시(보조)</text><text x="680" y="201" font-size="11" fill="#5b6b7b">읽기 미스 처리</text>
+</g>
+<g stroke="#1b3a6b" stroke-width="2" marker-end="url(#a)" fill="none">
+<line x1="120" y1="125" x2="120" y2="163"/><line x1="510" y1="125" x2="510" y2="163"/>
+<line x1="190" y1="187" x2="218" y2="187"/><line x1="580" y1="187" x2="608" y2="187"/>
+<line x1="290" y1="209" x2="290" y2="263"/><line x1="680" y1="209" x2="680" y2="263"/>
+<line x1="360" y1="287" x2="608" y2="287"/>
+</g>
+<g stroke="#d9611c" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#o)" fill="none">
+<path d="M610,175 C520,140 420,140 362,175"/>
+<path d="M240,209 C200,240 150,240 125,212"/>
+</g>
+<text x="486" y="132" font-size="12" fill="#d9611c" text-anchor="middle"></text>
+<text x="600" y="140" font-size="12" fill="#d9611c">쓰기는 주 지역 리더로 전달</text>
+<text x="40" y="245" font-size="12" fill="#d9611c">무효화·갱신 메시지</text>
+<text x="485" y="280" font-size="12" fill="#5b6b7b" text-anchor="middle">복제</text>
+<text x="400" y="388" font-size="12.5" text-anchor="middle" fill="#5b6b7b">읽기: 클라이언트 → 팔로워 → (미스) 리더 → (미스) DB. 쓰기: 항상 샤드의 주 리더를 거쳐 DB로.</text>
+</svg>

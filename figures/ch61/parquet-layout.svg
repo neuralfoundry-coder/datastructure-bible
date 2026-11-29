@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" font-family="Pretendard, sans-serif"><defs><marker id="amain" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b3a6b"/></marker><marker id="aacc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14a38b"/></marker><marker id="aorg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker><marker id="ablue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e86c1"/></marker><marker id="ayel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b7950b"/></marker><marker id="apur" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6c3483"/></marker><marker id="abg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#eef2f9"/></marker><marker id="agray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs><rect width="900" height="520" fill="white"/>
+<text x="450.0" y="26" font-size="15" fill="#1b3a6b" text-anchor="middle" font-weight="bold">Parquet 파일의 구조</text>
+<rect x="40" y="50" width="90" height="30" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="85.0" y="69.2" font-size="12" fill="#1b3a6b" text-anchor="middle">"PAR1"</text>
+<rect x="40" y="90" width="520" height="130" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="60" y="110" font-size="12" fill="#1b3a6b" text-anchor="start" font-weight="bold">행 그룹 0  (예: 수십만~수백만 행)</text>
+<rect x="60" y="122" width="150" height="88" rx="6" fill="white" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="135" y="140" font-size="11" fill="#2e86c1" text-anchor="middle">칼럼 청크: 열 id</text>
+<rect x="68" y="148" width="134" height="20" rx="2" fill="#e5f0f9" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="135.0" y="161.5" font-size="10" fill="#2e86c1" text-anchor="middle">딕셔너리 페이지</text>
+<rect x="68" y="170" width="64" height="30" rx="2" fill="#e5f0f9" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="100.0" y="182.525" font-size="9" fill="#2e86c1" text-anchor="middle">데이터</text>
+<text x="100.0" y="193.775" font-size="9" fill="#2e86c1" text-anchor="middle">페이지</text>
+<rect x="138" y="170" width="64" height="30" rx="2" fill="#e5f0f9" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="170.0" y="182.525" font-size="9" fill="#2e86c1" text-anchor="middle">데이터</text>
+<text x="170.0" y="193.775" font-size="9" fill="#2e86c1" text-anchor="middle">페이지</text>
+<rect x="225" y="122" width="150" height="88" rx="6" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<text x="300" y="140" font-size="11" fill="#14a38b" text-anchor="middle">칼럼 청크: 열 도시</text>
+<rect x="233" y="148" width="134" height="20" rx="2" fill="#e6f6f2" stroke="#14a38b" stroke-width="1.5"/>
+<text x="300.0" y="161.5" font-size="10" fill="#14a38b" text-anchor="middle">딕셔너리 페이지</text>
+<rect x="233" y="170" width="64" height="30" rx="2" fill="#e6f6f2" stroke="#14a38b" stroke-width="1.5"/>
+<text x="265.0" y="182.525" font-size="9" fill="#14a38b" text-anchor="middle">데이터</text>
+<text x="265.0" y="193.775" font-size="9" fill="#14a38b" text-anchor="middle">페이지</text>
+<rect x="303" y="170" width="64" height="30" rx="2" fill="#e6f6f2" stroke="#14a38b" stroke-width="1.5"/>
+<text x="335.0" y="182.525" font-size="9" fill="#14a38b" text-anchor="middle">데이터</text>
+<text x="335.0" y="193.775" font-size="9" fill="#14a38b" text-anchor="middle">페이지</text>
+<rect x="390" y="122" width="150" height="88" rx="6" fill="white" stroke="#d9611c" stroke-width="1.5"/>
+<text x="465" y="140" font-size="11" fill="#d9611c" text-anchor="middle">칼럼 청크: 열 금액</text>
+<rect x="398" y="148" width="134" height="20" rx="2" fill="#fbe9df" stroke="#d9611c" stroke-width="1.5"/>
+<text x="465.0" y="161.5" font-size="10" fill="#d9611c" text-anchor="middle">딕셔너리 페이지</text>
+<rect x="398" y="170" width="64" height="30" rx="2" fill="#fbe9df" stroke="#d9611c" stroke-width="1.5"/>
+<text x="430.0" y="182.525" font-size="9" fill="#d9611c" text-anchor="middle">데이터</text>
+<text x="430.0" y="193.775" font-size="9" fill="#d9611c" text-anchor="middle">페이지</text>
+<rect x="468" y="170" width="64" height="30" rx="2" fill="#fbe9df" stroke="#d9611c" stroke-width="1.5"/>
+<text x="500.0" y="182.525" font-size="9" fill="#d9611c" text-anchor="middle">데이터</text>
+<text x="500.0" y="193.775" font-size="9" fill="#d9611c" text-anchor="middle">페이지</text>
+<rect x="40" y="230" width="520" height="130" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="60" y="250" font-size="12" fill="#1b3a6b" text-anchor="start" font-weight="bold">행 그룹 1  (예: 수십만~수백만 행)</text>
+<rect x="60" y="262" width="150" height="88" rx="6" fill="white" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="135" y="280" font-size="11" fill="#2e86c1" text-anchor="middle">칼럼 청크: 열 id</text>
+<rect x="68" y="288" width="134" height="20" rx="2" fill="#e5f0f9" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="135.0" y="301.5" font-size="10" fill="#2e86c1" text-anchor="middle">딕셔너리 페이지</text>
+<rect x="68" y="310" width="64" height="30" rx="2" fill="#e5f0f9" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="100.0" y="322.525" font-size="9" fill="#2e86c1" text-anchor="middle">데이터</text>
+<text x="100.0" y="333.775" font-size="9" fill="#2e86c1" text-anchor="middle">페이지</text>
+<rect x="138" y="310" width="64" height="30" rx="2" fill="#e5f0f9" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="170.0" y="322.525" font-size="9" fill="#2e86c1" text-anchor="middle">데이터</text>
+<text x="170.0" y="333.775" font-size="9" fill="#2e86c1" text-anchor="middle">페이지</text>
+<rect x="225" y="262" width="150" height="88" rx="6" fill="white" stroke="#14a38b" stroke-width="1.5"/>
+<text x="300" y="280" font-size="11" fill="#14a38b" text-anchor="middle">칼럼 청크: 열 도시</text>
+<rect x="233" y="288" width="134" height="20" rx="2" fill="#e6f6f2" stroke="#14a38b" stroke-width="1.5"/>
+<text x="300.0" y="301.5" font-size="10" fill="#14a38b" text-anchor="middle">딕셔너리 페이지</text>
+<rect x="233" y="310" width="64" height="30" rx="2" fill="#e6f6f2" stroke="#14a38b" stroke-width="1.5"/>
+<text x="265.0" y="322.525" font-size="9" fill="#14a38b" text-anchor="middle">데이터</text>
+<text x="265.0" y="333.775" font-size="9" fill="#14a38b" text-anchor="middle">페이지</text>
+<rect x="303" y="310" width="64" height="30" rx="2" fill="#e6f6f2" stroke="#14a38b" stroke-width="1.5"/>
+<text x="335.0" y="322.525" font-size="9" fill="#14a38b" text-anchor="middle">데이터</text>
+<text x="335.0" y="333.775" font-size="9" fill="#14a38b" text-anchor="middle">페이지</text>
+<rect x="390" y="262" width="150" height="88" rx="6" fill="white" stroke="#d9611c" stroke-width="1.5"/>
+<text x="465" y="280" font-size="11" fill="#d9611c" text-anchor="middle">칼럼 청크: 열 금액</text>
+<rect x="398" y="288" width="134" height="20" rx="2" fill="#fbe9df" stroke="#d9611c" stroke-width="1.5"/>
+<text x="465.0" y="301.5" font-size="10" fill="#d9611c" text-anchor="middle">딕셔너리 페이지</text>
+<rect x="398" y="310" width="64" height="30" rx="2" fill="#fbe9df" stroke="#d9611c" stroke-width="1.5"/>
+<text x="430.0" y="322.525" font-size="9" fill="#d9611c" text-anchor="middle">데이터</text>
+<text x="430.0" y="333.775" font-size="9" fill="#d9611c" text-anchor="middle">페이지</text>
+<rect x="468" y="310" width="64" height="30" rx="2" fill="#fbe9df" stroke="#d9611c" stroke-width="1.5"/>
+<text x="500.0" y="322.525" font-size="9" fill="#d9611c" text-anchor="middle">데이터</text>
+<text x="500.0" y="333.775" font-size="9" fill="#d9611c" text-anchor="middle">페이지</text>
+<rect x="40" y="370" width="520" height="60" rx="6" fill="#f1e8f5" stroke="#6c3483" stroke-width="1.5"/>
+<text x="300" y="392" font-size="12" fill="#6c3483" text-anchor="middle" font-weight="bold">푸터(footer): 파일 메타데이터 (Thrift)</text>
+<text x="300" y="414" font-size="11" fill="#6c3483" text-anchor="middle">스키마 · 행 그룹 위치 · 칼럼별 min/max 통계 · 부호화</text>
+<rect x="40" y="440" width="250" height="30" rx="6" fill="white" stroke="#6c3483" stroke-width="1.5"/>
+<text x="165.0" y="458.85" font-size="11" fill="#6c3483" text-anchor="middle">푸터 길이 (4바이트)</text>
+<rect x="300" y="440" width="90" height="30" rx="6" fill="#eef2f9" stroke="#1b3a6b" stroke-width="1.5"/>
+<text x="345.0" y="459.2" font-size="12" fill="#1b3a6b" text-anchor="middle">"PAR1"</text>
+<rect x="610" y="90" width="260" height="250" rx="6" fill="#eef2f9" stroke="#5b6b7b" stroke-width="1.5"/>
+<text x="740" y="115" font-size="13" fill="#1b3a6b" text-anchor="middle" font-weight="bold">읽는 순서</text>
+<text x="630" y="145" font-size="12" fill="#1b3a6b" text-anchor="start">① 파일 끝 8바이트를 읽는다</text>
+<text x="630" y="171" font-size="12" fill="#1b3a6b" text-anchor="start">② 푸터 길이만큼 거슬러 읽는다</text>
+<text x="630" y="197" font-size="12" fill="#1b3a6b" text-anchor="start">③ 통계로 행 그룹을 거른다</text>
+<text x="630" y="223" font-size="12" fill="#1b3a6b" text-anchor="start">   (금액 min/max가 조건 밖이면 건너뜀)</text>
+<text x="630" y="249" font-size="12" fill="#1b3a6b" text-anchor="start">④ 필요한 열의 칼럼 청크만</text>
+<text x="630" y="275" font-size="12" fill="#1b3a6b" text-anchor="start">   위치·길이로 읽는다</text>
+<text x="630" y="301" font-size="12" fill="#1b3a6b" text-anchor="start">⑤ 페이지 단위로 압축을 푼다</text>
+<path d="M 610 360 C 590 380 580 410 562 400" fill="none" stroke="#6c3483" stroke-width="1.6" marker-end="url(#apur)"/>
+<text x="740" y="370" font-size="11" fill="#6c3483" text-anchor="middle">파일 끝에서 시작해 거꾸로 찾아간다</text></svg>

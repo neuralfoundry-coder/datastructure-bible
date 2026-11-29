@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" font-family="Pretendard, sans-serif">
+<rect width="800" height="330" fill="#fff"/>
+<text x="20" y="28" font-size="18" font-weight="bold" fill="#1b3a6b">구조체의 배열(AoS)과 배열의 구조체(SoA): 질량만 더할 때</text>
+<text x="20" y="62" font-size="14" fill="#1b3a6b" font-weight="bold">AoS — 입자 하나가 64B 캐시 줄 하나</text>
+<g font-size="11" text-anchor="middle" fill="#fff">
+<g id="p">
+<rect x="20" y="72" width="22" height="30" fill="#2e86c1"/><rect x="42" y="72" width="22" height="30" fill="#2e86c1"/><rect x="64" y="72" width="22" height="30" fill="#2e86c1"/>
+<rect x="86" y="72" width="22" height="30" fill="#14a38b"/><rect x="108" y="72" width="22" height="30" fill="#14a38b"/><rect x="130" y="72" width="22" height="30" fill="#14a38b"/>
+<rect x="152" y="72" width="22" height="30" fill="#d9611c"/><rect x="174" y="72" width="22" height="30" fill="#5b6b7b"/>
+<text x="163" y="92">m</text>
+</g>
+<use href="#p" x="180"/><use href="#p" x="360"/><use href="#p" x="540"/>
+</g>
+<g stroke="#1b3a6b" stroke-width="2" fill="none"><rect x="19" y="70" width="178" height="34"/><rect x="199" y="70" width="178" height="34"/><rect x="379" y="70" width="178" height="34"/><rect x="559" y="70" width="178" height="34"/></g>
+<text x="20" y="128" font-size="13" fill="#5b6b7b">질량 4개를 읽으려고 캐시 줄 4개(256B)를 가져온다. 쓸모 있는 바이트는 32B, 효율 1/8.</text>
+<text x="20" y="172" font-size="14" fill="#1b3a6b" font-weight="bold">SoA — 필드마다 따로 연속 배열</text>
+<g font-size="12" fill="#fff" text-anchor="middle">
+<rect x="20" y="182" width="176" height="26" fill="#2e86c1"/><text x="108" y="200">pos.x[0..8]</text>
+<rect x="200" y="182" width="176" height="26" fill="#14a38b"/><text x="288" y="200">vel.x[0..8]</text>
+<rect x="20" y="214" width="176" height="26" fill="#d9611c"/><text x="108" y="232">mass[0..8]</text>
+<rect x="200" y="214" width="176" height="26" fill="#d9611c"/><text x="288" y="232">mass[8..16]</text>
+<rect x="20" y="246" width="176" height="26" fill="#5b6b7b"/><text x="108" y="264">id[0..8]</text>
+</g>
+<g stroke="#1b3a6b" stroke-width="2" fill="none"><rect x="19" y="212" width="178" height="30"/><rect x="199" y="212" width="178" height="30"/></g>
+<text x="420" y="214" font-size="13" fill="#5b6b7b">질량 16개를 캐시 줄 2개로 읽는다.</text>
+<text x="420" y="236" font-size="13" fill="#5b6b7b">쓸모 있는 바이트 100%, SIMD 한 번에 4–8개.</text>
+<text x="20" y="306" font-size="13" fill="#1b3a6b">대신 입자 하나를 통째로 다룰 때는 AoS가 줄 1개, SoA는 줄 8개를 건드린다. 접근 패턴이 배치를 정한다.</text>
+</svg>

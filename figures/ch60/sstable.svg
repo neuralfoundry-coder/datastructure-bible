@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" font-family="Pretendard, sans-serif">
+<rect width="800" height="380" fill="#fff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#d9611c"/></marker></defs>
+<text x="400" y="26" text-anchor="middle" font-size="17" font-weight="bold" fill="#1b3a6b">SSTable 파일 구조와 점 조회 get("kiwi")</text>
+<g font-size="13">
+<rect x="20" y="60" width="130" height="54" fill="#2e86c1"/><text x="85" y="82" text-anchor="middle" fill="#fff">데이터 블록 0</text><text x="85" y="102" text-anchor="middle" fill="#fff">apple..fig</text>
+<rect x="152" y="60" width="130" height="54" fill="#2e86c1"/><text x="217" y="82" text-anchor="middle" fill="#fff">데이터 블록 1</text><text x="217" y="102" text-anchor="middle" fill="#fff">grape..lime</text>
+<rect x="284" y="60" width="130" height="54" fill="#2e86c1"/><text x="349" y="82" text-anchor="middle" fill="#fff">데이터 블록 2</text><text x="349" y="102" text-anchor="middle" fill="#fff">mango..plum</text>
+<rect x="416" y="60" width="80" height="54" fill="#2e86c1"/><text x="456" y="92" text-anchor="middle" fill="#fff">...</text>
+<rect x="498" y="60" width="100" height="54" fill="#b7950b"/><text x="548" y="82" text-anchor="middle" fill="#fff">필터 블록</text><text x="548" y="102" text-anchor="middle" fill="#fff">블룸</text>
+<rect x="600" y="60" width="100" height="54" fill="#14a38b"/><text x="650" y="82" text-anchor="middle" fill="#fff">색인 블록</text><text x="650" y="102" text-anchor="middle" fill="#fff">블록별 키</text>
+<rect x="702" y="60" width="78" height="54" fill="#1b3a6b"/><text x="741" y="92" text-anchor="middle" fill="#fff">푸터</text>
+<text x="20" y="140" fill="#5b6b7b">한 번 쓰고 다시는 고치지 않는다. 블록은 보통 4 KiB 안팎, 압축·체크섬 단위</text>
+
+<rect x="20" y="170" width="760" height="190" rx="6" fill="#eef2f9"/>
+<text x="40" y="196" font-weight="bold" fill="#1b3a6b">조회 순서</text>
+<circle cx="52" cy="224" r="12" fill="#1b3a6b"/><text x="52" y="229" text-anchor="middle" fill="#fff">1</text>
+<text x="74" y="229" fill="#1b3a6b">푸터를 읽어 색인·필터 블록 위치를 안다 (보통 파일을 열 때 한 번, 캐시에 상주)</text>
+<circle cx="52" cy="256" r="12" fill="#b7950b"/><text x="52" y="261" text-anchor="middle" fill="#fff">2</text>
+<text x="74" y="261" fill="#1b3a6b">블룸 필터에 "kiwi"를 묻는다. 아니오면 이 파일은 끝 (디스크 읽기 0회)</text>
+<circle cx="52" cy="288" r="12" fill="#14a38b"/><text x="52" y="293" text-anchor="middle" fill="#fff">3</text>
+<text x="74" y="293" fill="#1b3a6b">색인 블록을 이진 탐색: "grape" 이상 "mango" 미만이므로 블록 1</text>
+<circle cx="52" cy="320" r="12" fill="#2e86c1"/><text x="52" y="325" text-anchor="middle" fill="#fff">4</text>
+<text x="74" y="325" fill="#1b3a6b">블록 1을 읽어(디스크 1회) 압축을 풀고 블록 안에서 탐색. 값, 묘비, 또는 없음</text>
+</g>
+</svg>

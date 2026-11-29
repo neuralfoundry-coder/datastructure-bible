@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="Pretendard, sans-serif">
+<rect width="800" height="400" fill="#fff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1b3a6b"/></marker>
+<marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#d9611c"/></marker></defs>
+<text x="400" y="26" text-anchor="middle" font-size="17" font-weight="bold" fill="#1b3a6b">Bw-트리: 매핑 테이블과 델타 사슬</text>
+<g font-size="13">
+<text x="80" y="62" text-anchor="middle" font-weight="bold" fill="#1b3a6b">매핑 테이블</text>
+<rect x="40" y="72" width="80" height="34" fill="#eef2f9" stroke="#1b3a6b"/><text x="80" y="94" text-anchor="middle" fill="#1b3a6b">PID 6</text>
+<rect x="40" y="106" width="80" height="34" fill="#1b3a6b"/><text x="80" y="128" text-anchor="middle" fill="#fff">PID 7</text>
+<rect x="40" y="140" width="80" height="34" fill="#eef2f9" stroke="#1b3a6b"/><text x="80" y="162" text-anchor="middle" fill="#1b3a6b">PID 8</text>
+<rect x="170" y="100" width="130" height="46" rx="5" fill="#d9611c"/><text x="235" y="120" text-anchor="middle" fill="#fff">새 델타</text><text x="235" y="138" text-anchor="middle" fill="#fff">삽입 k=42</text>
+<rect x="340" y="100" width="130" height="46" rx="5" fill="#2e86c1"/><text x="405" y="120" text-anchor="middle" fill="#fff">델타</text><text x="405" y="138" text-anchor="middle" fill="#fff">삭제 k=17</text>
+<rect x="510" y="100" width="130" height="46" rx="5" fill="#2e86c1"/><text x="575" y="120" text-anchor="middle" fill="#fff">델타</text><text x="575" y="138" text-anchor="middle" fill="#fff">삽입 k=9</text>
+<rect x="680" y="94" width="100" height="58" rx="5" fill="#14a38b"/><text x="730" y="118" text-anchor="middle" fill="#fff">기본 페이지</text><text x="730" y="138" text-anchor="middle" fill="#fff">3 9 17 30</text>
+<line x1="300" y1="123" x2="338" y2="123" stroke="#1b3a6b" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="470" y1="123" x2="508" y2="123" stroke="#1b3a6b" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="640" y1="123" x2="678" y2="123" stroke="#1b3a6b" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M120 123 L168 123" stroke="#d9611c" stroke-width="2.5" marker-end="url(#o)"/>
+<path d="M120 123 C 200 200, 300 200, 338 140" fill="none" stroke="#5b6b7b" stroke-dasharray="5 4"/>
+<text x="230" y="200" text-anchor="middle" fill="#5b6b7b">옛 포인터 (CAS 전)</text>
+<text x="400" y="232" text-anchor="middle" fill="#1b3a6b">갱신 = 새 델타가 옛 머리를 가리키게 만든 뒤, PID 7 칸을 CAS 한 번으로 바꾼다</text>
+<text x="400" y="254" text-anchor="middle" fill="#1b3a6b">조회 = 머리부터 읽어 처음 만나는 같은 키의 델타가 답, 없으면 기본 페이지</text>
+
+<text x="80" y="300" text-anchor="middle" font-weight="bold" fill="#1b3a6b">통합 후</text>
+<rect x="40" y="310" width="80" height="34" fill="#1b3a6b"/><text x="80" y="332" text-anchor="middle" fill="#fff">PID 7</text>
+<rect x="170" y="304" width="160" height="46" rx="5" fill="#14a38b"/><text x="250" y="332" text-anchor="middle" fill="#fff">3 9 30 42</text>
+<path d="M120 327 L168 327" stroke="#d9611c" stroke-width="2.5" marker-end="url(#o)"/>
+<text x="360" y="322" fill="#5b6b7b">사슬이 길어지면 새 기본 페이지를 만들어 CAS로 갈아 끼운다.</text>
+<text x="360" y="342" fill="#5b6b7b">옛 사슬은 읽는 스레드가 끝난 뒤 에포크 회수로 해제한다(56장)</text>
+</g>
+</svg>

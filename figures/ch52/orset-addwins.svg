@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 380" font-family="Pretendard, sans-serif"><defs><marker id="aP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1b3a6b"/></marker><marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14a38b"/></marker><marker id="aO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d9611c"/></marker><marker id="aB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e86c1"/></marker><marker id="aY" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b7950b"/></marker><marker id="aV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6c3483"/></marker><marker id="aL" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#eef2f9"/></marker><marker id="aK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs><rect width="860" height="380" fill="white"/><text x="430" y="30" font-size="17" fill="#1b3a6b" text-anchor="middle" font-weight="bold">OR-집합: 삭제는 "본" 꼬리표만 지운다, 그래서 동시 추가가 이긴다</text>
+<text x="60" y="95" font-size="18" fill="#2e86c1" text-anchor="middle" font-weight="bold">A</text>
+<line x1="80" y1="90" x2="820" y2="90" stroke="#2e86c1" stroke-width="2"/>
+<text x="60" y="255" font-size="18" fill="#d9611c" text-anchor="middle" font-weight="bold">B</text>
+<line x1="80" y1="250" x2="820" y2="250" stroke="#d9611c" stroke-width="2"/>
+<rect x="100" y="60" width="170" height="40" rx="6" fill="#eef2f9" stroke="#2e86c1" stroke-width="1.5"/>
+<text x="185.0" y="84.9" font-size="14" fill="#1b3a6b" text-anchor="middle">add(우유)#a1</text>
+<line x1="200" y1="100" x2="300" y2="240" stroke="#5b6b7b" stroke-width="1.6" marker-end="url(#aK)" stroke-dasharray="5,4"/>
+<text x="205" y="165" font-size="13" fill="#5b6b7b" text-anchor="middle">동기화</text>
+<rect x="330" y="60" width="190" height="40" rx="6" fill="#fdebe0" stroke="#d9611c" stroke-width="1.5"/>
+<text x="425.0" y="84.9" font-size="14" fill="#1b3a6b" text-anchor="middle">remove(우유): a1 묘비</text>
+<rect x="330" y="220" width="190" height="40" rx="6" fill="#eef2f9" stroke="#d9611c" stroke-width="1.5"/>
+<text x="425.0" y="244.9" font-size="14" fill="#1b3a6b" text-anchor="middle">add(우유)#b1</text>
+<line x1="520" y1="80" x2="640" y2="230" stroke="#5b6b7b" stroke-width="1.6" marker-end="url(#aK)" stroke-dasharray="5,4"/>
+<line x1="520" y1="240" x2="640" y2="100" stroke="#5b6b7b" stroke-width="1.6" marker-end="url(#aK)" stroke-dasharray="5,4"/>
+<rect x="650" y="60" width="160" height="60" rx="6" fill="#d5f2ec" stroke="#14a38b" stroke-width="1.5"/>
+<text x="730" y="85" font-size="13" fill="#14a38b" text-anchor="middle">살아있는 꼬리표 {b1}</text>
+<text x="730" y="108" font-size="14" fill="#14a38b" text-anchor="middle" font-weight="bold">우유는 집합에 있음</text>
+<rect x="650" y="220" width="160" height="60" rx="6" fill="#d5f2ec" stroke="#14a38b" stroke-width="1.5"/>
+<text x="730" y="245" font-size="13" fill="#14a38b" text-anchor="middle">살아있는 꼬리표 {b1}</text>
+<text x="730" y="268" font-size="14" fill="#14a38b" text-anchor="middle" font-weight="bold">우유는 집합에 있음</text>
+<text x="430" y="330" font-size="14" fill="#5b6b7b" text-anchor="middle">b1은 A가 삭제할 때 관찰하지 못한 꼬리표다. 그래서 묘비가 덮지 못한다.</text>
+<text x="430" y="355" font-size="14" fill="#1b3a6b" text-anchor="middle" font-weight="bold">원소 = 추가 꼬리표 − 묘비 꼬리표</text></svg>

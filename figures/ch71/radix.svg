@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" font-family="Pretendard, sans-serif">
+<rect width="800" height="340" fill="#fff"/>
+<text x="400" y="24" font-size="17" text-anchor="middle" fill="#1b3a6b">래딕스 트리 접두사 캐시: 공통 시스템 프롬프트를 한 번만 계산</text>
+<g stroke="#5b6b7b" stroke-width="1.5"><line x1="400" y1="70" x2="400" y2="115"/><line x1="400" y1="150" x2="200" y2="200"/><line x1="400" y1="150" x2="600" y2="200"/><line x1="600" y1="235" x2="500" y2="280"/><line x1="600" y1="235" x2="700" y2="280"/></g>
+<g font-size="14" text-anchor="middle">
+<circle cx="400" cy="58" r="14" fill="#1b3a6b"/><text x="440" y="63" fill="#5b6b7b">루트</text>
+<rect x="270" y="115" width="260" height="35" rx="6" fill="#14a38b"/><text x="400" y="138" fill="#fff">"너는 친절한 도우미다." (토큰 8개)</text>
+<rect x="100" y="200" width="200" height="35" rx="6" fill="#2e86c1"/><text x="200" y="223" fill="#fff">"서울 날씨 알려줘"</text>
+<rect x="500" y="200" width="200" height="35" rx="6" fill="#2e86c1"/><text x="600" y="223" fill="#fff">"이 문서를"</text>
+<rect x="420" y="280" width="160" height="35" rx="6" fill="#d9611c"/><text x="500" y="303" fill="#fff">"요약해줘"</text>
+<rect x="630" y="280" width="140" height="35" rx="6" fill="#eef2f9" stroke="#5b6b7b"/><text x="700" y="303">"번역해줘"</text>
+</g>
+<g font-size="13" fill="#1c2733">
+<text x="20" y="270">새 요청 "...도우미다. 이 문서를 요약해줘"</text>
+<text x="20" y="290">1. 루트에서 3개 간선을 따라 전부 일치</text>
+<text x="20" y="310">2. 앞부분 KV를 재사용, 새로 계산할 토큰 0개</text>
+<text x="590" y="335" fill="#5b6b7b">회색 잎: 가장 오래 안 쓴 잎, 축출 1순위</text>
+</g>
+</svg>

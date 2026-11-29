@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" font-family="Pretendard, sans-serif">
+<defs><marker id="a" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs>
+<rect width="800" height="380" fill="#ffffff"/>
+<text x="400" y="30" text-anchor="middle" font-size="20" fill="#1b3a6b" font-weight="bold">카프카 파티션: 세그먼트와 희소 오프셋 색인</text>
+<g font-size="14">
+<rect x="30" y="60" width="220" height="50" fill="#5b6b7b"/><text x="140" y="90" text-anchor="middle" fill="#fff">00000000.log (base 0)</text>
+<rect x="260" y="60" width="220" height="50" fill="#5b6b7b"/><text x="370" y="90" text-anchor="middle" fill="#fff">00001200.log (base 1200)</text>
+<rect x="490" y="60" width="280" height="50" fill="#14a38b"/><text x="630" y="90" text-anchor="middle" fill="#fff">00002400.log (활성, 덧붙이는 중)</text>
+<text x="30" y="140" fill="#1b3a6b" font-weight="bold">1단계: 세그먼트 base 오프셋 이분 탐색 -&gt; offset 1735는 00001200</text>
+<rect x="60" y="165" width="240" height="160" fill="#eef2f9" stroke="#2e86c1"/>
+<text x="180" y="188" text-anchor="middle" fill="#2e86c1" font-weight="bold">00001200.index (희소)</text>
+<text x="80" y="215" fill="#1b3a6b">상대 0   -&gt; 위치 0</text>
+<text x="80" y="240" fill="#1b3a6b">상대 260 -&gt; 위치 4110</text>
+<text x="80" y="265" fill="#d9611c" font-weight="bold">상대 523 -&gt; 위치 8204</text>
+<text x="80" y="290" fill="#1b3a6b">상대 790 -&gt; 위치 12290</text>
+<text x="80" y="313" fill="#5b6b7b">약 4KB마다 한 줄</text>
+<rect x="400" y="165" width="370" height="160" fill="#ffffff" stroke="#5b6b7b"/>
+<text x="585" y="188" text-anchor="middle" fill="#5b6b7b" font-weight="bold">00001200.log</text>
+<rect x="420" y="250" width="40" height="30" fill="#d9611c"/><rect x="465" y="250" width="40" height="30" fill="#2e86c1"/><rect x="510" y="250" width="40" height="30" fill="#2e86c1"/><rect x="555" y="250" width="40" height="30" fill="#b7950b"/>
+<text x="420" y="240" fill="#d9611c">8204</text>
+<text x="555" y="305" fill="#b7950b">1735 찾음</text>
+</g>
+<text x="30" y="358" font-size="14" fill="#1b3a6b" font-weight="bold">2단계: 색인 이분 탐색(535 이하 최대 = 523)   3단계: 위치 8204부터 짧게 순차 훑기</text>
+<g stroke="#5b6b7b" stroke-width="2" marker-end="url(#a)"><line x1="300" y1="260" x2="417" y2="262"/><line x1="465" y1="290" x2="552" y2="290"/></g>
+</svg>
